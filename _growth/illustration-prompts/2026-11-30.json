@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-11-28",
+  "used_for_run": "2026-11-30-2200",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: illustration-story. Asset type: original educational fashion blog illustration, landscape 3:2. Primary request: A polished fashion editorial triptych comparing THREE DIFFERENT ways to cover both arms while wearing the SAME plum-purple sleeveless square-neck top, charcoal straight trousers and black simple flats. Same adult woman repeated in three equal panels, same full-body standing viewpoint, head and shoes entirely visible. LEFT: ivory opaque long-sleeved lightweight button shirt worn fully open, full-length sleeves at wrists, plum top front visible. CENTER: soft rose opaque fine-knit short cardigan, fully open, full-length sleeves at wrists, plum top front visible. RIGHT: charcoal softly structured waist-length jacket worn open, full-length sleeves at wrists, plum top visible. Arms completely covered shoulder to wrist by each outer layer. Preserve the identical base outfit and figure across panels; only outer layer changes. Style: refined hand-painted fashion illustration, believable clothing drape and subtle fabric texture, warm ivory background, soft natural shadows, clean generously spaced comparison. No text, no labels, no numbers, no arrows, no logo, no phone or app UI, no jewelry clutter. This is a clothing comparison, not an advertisement or product UI.",
+  "master": "../seo-daily/2026-11-30/sleeveless-top-arm-coverage-master.png",
+  "production": "stylist_ai/blog/assets/illustrations/sleeveless-top-arm-coverage.webp"
+}

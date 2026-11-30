@@ -5,7 +5,7 @@
   "description": "Bored with an all-black wardrobe? Try navy, brown, olive and softer neutrals, with outfit examples and a practical way to use the clothes you already own.",
   "category": "Wardrobe colors",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-10-26",
+  "dateModified": "2026-11-30",
   "sortOrder": 10,
   "excerpt": "Black can be useful without being your default. Find another starting color for the outfits you actually wear.",
   "quickAnswer": "You can replace black gradually. Choose one alternative neutral that works with your most-worn trousers, shoes and outerwear, then test it in three complete outfits. Navy, chocolate, charcoal, olive and stone are useful candidates. Keep the black pieces you still enjoy; an interesting wardrobe does not require a clean sweep.",
@@ -24,6 +24,11 @@
       "id": "use-existing-black",
       "title": "How to keep black in the mix",
       "html": "<p>A black bag or pair of boots does not force the whole outfit to be black. Try your black trousers with a brown knit, or a navy jacket over an existing black dress. Look at the full combination before rejecting it because the neutrals differ.</p><p>If the outfit feels disconnected, repeat one color in a small detail: the black in a striped top can connect to black shoes, for example. Alternatively, let the shoes be the only black element and see whether you like that contrast. Repetition is an option, not a requirement.</p>"
+    },
+    {
+      "id": "one-color-accent",
+      "title": "What if I want to keep black and add just one color?",
+      "html": "<p>You can keep the dark base intact. Instead of replacing a coat or trousers, choose where you want the new color to appear: near your face, in something you carry, or below the hem of a skirt. That gives you three different experiments without changing your whole wardrobe.</p><table><thead><tr><th>Keep</th><th>Try one accent</th><th>Look for</th></tr></thead><tbody><tr><td>Black knit and trousers</td><td>Plum scarf</td><td>A color you enjoy near your face; check the scarf with your outdoor coat too.</td></tr><tr><td>Black dress and shoes</td><td>Cobalt bag</td><td>A clear accent you can add or remove without changing the clothing.</td></tr><tr><td>Black skirt, top and boots</td><td>Forest-green tights</td><td>How much color shows between the skirt and boots when standing and sitting.</td></tr></tbody></table><p>Use an accessory you already own for the first attempt. A small color sample held beside the outfit can help narrow a shopping choice, but the size and texture of the finished item will change the overall effect.</p><p>Silver or gold jewelry can be a separate choice. Neither is automatically the best answer because the clothes are black. Keep your usual metal in the first comparison, then change it only if that is the detail you want to explore. For a fuller hosiery comparison, see <a href=\"/stylist_ai/blog/choose-tights-color/\">choosing tights for an outfit</a>.</p>"
     },
     {
       "id": "three-outfit-check",

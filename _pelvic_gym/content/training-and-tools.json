@@ -381,6 +381,11 @@
         "html": "<p>Gym sessions are only part of the picture. Caring for a child, moving stock at work or carrying laundry may matter more to your day. Make a short list of the three lifting tasks you cannot easily avoid and discuss those first.</p><p>For each task, identify what can realistically change: load size, carrying distance, lifting height, equipment or help from another person. If you have a temporary lifting restriction, ask for examples relevant to those tasks and a review date. “Avoid heavy lifting” needs translating into instructions you can use at home.</p>"
       },
       {
+        "id": "long-term-limit",
+        "title": "What if I was given a lifelong lifting limit?",
+        "html": "<p>Ask the clinician to explain the reason, scope and review plan for the restriction. Follow the advice you have been given while seeking clarification; another person’s experience or an exercise app cannot clear you to exceed it. If written instructions and what you remember hearing differ, ask the team to reconcile them.</p><p>The <a href=\"https://www.nhs.uk/conditions/pelvic-organ-prolapse/\">NHS prolapse guidance</a> advises avoiding activities that put a lot of strain on the pelvic floor, including heavy lifting. It does not give a single weight threshold for every person. Your own assessment and any recovery restrictions still matter.</p><p>Bring three real tasks to the discussion. The examples below are questions for your clinician, not permission to carry out the task:</p><table><thead><tr><th>Task</th><th>Clarification to request</th></tr></thead><tbody><tr><td>Moving an item at work</td><td>Does the restriction cover one lift, repeated lifts and carrying? What equipment or assistance should be arranged?</td></tr><tr><td>Necessary lifting at home</td><td>What should I do when a task cannot easily be avoided, and who can help plan an alternative?</td></tr><tr><td>Returning to a gym exercise</td><td>Is the restriction temporary or ongoing? What assessment would guide a review, and who will make that decision?</td></tr></tbody></table><p>If you want a second opinion, bring the existing assessment, written restrictions, relevant procedure dates and a short description of the activities you hope to resume. Ask the clinicians to explain any difference in advice in terms of your circumstances. Do not test a heavier lift just to produce symptoms for the appointment.</p><p>Pelvic Gym can support a strengthening routine only when that routine is suitable for you and agreed with your care team. It cannot determine a lifting limit, replace an examination or authorize progression after surgery. Pain, difficulty relaxing or emptying problems call for assessment, not extra contractions.</p>"
+      },
+      {
         "id": "exercise-list",
         "title": "Which exercises should I avoid if I am worried about tightness?",
         "html": "<p>There is no exercise-name list that can diagnose what your pelvic floor tolerates. A squat, deadlift or abdominal exercise can involve different loads, positions and effort. If you already have pain or trouble relaxing, ask for an assessment before adding a pelvic floor squeeze to every repetition.</p><p>The <a href=\"https://www.pelvicfloorfirst.org.au/data/files/The_pelvic_floor_and_resistance_exercises.pdf\">Pelvic Floor First resistance guide</a> discusses reducing load, limiting fatigue, allowing rest and avoiding breath-holding. These are options for an individualized programme, not proof that one substitution will treat an overactive pelvic floor.</p><table><thead><tr><th>Situation</th><th>Useful next step</th></tr></thead><tbody><tr><td>Concern but no symptoms</td><td>Discuss technique and progression with a qualified trainer; follow any medical restrictions.</td></tr><tr><td>Pain, leakage or pressure with a movement</td><td>Pause that provoking task and arrange advice on suitable modifications.</td></tr><tr><td>Symptoms continue after the session</td><td>Record the duration and arrange a clinical review.</td></tr><tr><td>Recent surgery or childbirth restrictions</td><td>Use the individual return-to-activity plan rather than a generic exercise list.</td></tr></tbody></table><p>For the review, bring the actual exercise, load, repetitions and symptom timing. Ask which single change to try and when to reassess. Do not repeatedly test your heaviest lift to see whether symptoms return.</p>"
@@ -417,6 +422,10 @@
       {
         "title": "Wirral Community Health: Learn to breathe",
         "url": "https://www.wchc.nhs.uk/services/pelvic-health/learn-to-breathe/"
+      },
+      {
+        "title": "NHS: Pelvic organ prolapse",
+        "url": "https://www.nhs.uk/conditions/pelvic-organ-prolapse/"
       }
     ],
     "related": [
@@ -426,9 +435,9 @@
     ],
     "cta": "assessment",
     "keyword": "pelvic floor heavy lifting",
-    "researchNote": "Exercise-risk and symptom-adaptation intent. Primary crossover trial and professional guidance checked 2026-10-24. Explicitly limits extrapolation beyond young nulliparous experienced lifters; no blanket weight limit or promise of safety. New decision-support section checked 2026-10-27 against its linked primary sources; original publication and earlier source-check scope retained.",
-    "dateModified": "2026-10-27",
-    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. Sources supporting the new decision-support section were checked October 27, 2026."
+    "researchNote": "Exercise-risk and symptom-adaptation intent. Primary crossover trial and professional guidance checked 2026-10-24. Explicitly limits extrapolation beyond young nulliparous experienced lifters; no blanket weight limit or promise of safety. New decision-support section checked 2026-10-27 against its linked primary sources; original publication and earlier source-check scope retained. November 30 update adds a restriction-clarification resource without overriding individual advice or asserting a universal safe weight.",
+    "dateModified": "2026-11-30",
+    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. Sources supporting the new decision-support section were checked October 27, 2026. Long-term lifting-restriction discussion added November 30, 2026; NHS prolapse guidance checked the same day. Earlier source-check scope is retained."
   },
   {
     "slug": "breathing-during-kegel-exercises",

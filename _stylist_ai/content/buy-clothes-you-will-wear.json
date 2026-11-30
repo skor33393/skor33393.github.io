@@ -42,6 +42,11 @@
       "html": "<p>Turn “good-quality fabric” into requirements for the actual garment. For a simple skirt, that might mean the opacity you want, enough movement when you sit, a lining that stays comfortable and care you will realistically do. For a summer dress, it might mean a different weight and feel. One fiber name cannot answer all of those questions.</p><p><a href=\"https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling\">The US FTC explains that most textile labels identify fiber content and other required information, with separate care-label requirements</a>. Treat the fiber percentage as a description to investigate, not a quality grade. A natural-fiber label or a high price does not tell you whether this particular item will meet your needs.</p><table><thead><tr><th>Ask about</th><th>What to verify</th></tr></thead><tbody><tr><td>Fabric specification</td><td>Fiber percentages, knit or weave, and weight if available.</td></tr><tr><td>Coverage and movement</td><td>Lining details and photos or video showing how the garment hangs.</td></tr><tr><td>Construction</td><td>Close views of seams, hems, fastening and any pockets.</td></tr><tr><td>Care</td><td>The finished garment’s care label, including drying.</td></tr></tbody></table><p>Try a search such as “lined midi skirt fabric composition” plus the silhouette you want, then ask: “Could you share the shell and lining composition, care instructions and a close photo of the inside seam?” Do not assume that missing specifications prove poor quality; they mean the listing has not answered your question yet.</p><p>Use the indoor movement check above when it arrives. If practical pockets are a requirement, the <a href=\"/stylist_ai/blog/petite-trousers-real-pockets/\">petite-trouser pocket checklist</a> shows how to request measurements before ordering. Choose the color with your existing outfits only after the garment passes the practical checks.</p>"
     },
     {
+      "id": "thin-knit",
+      "title": "Does a thin wool-blend sweater mean poor quality?",
+      "html": "<p>Thinness by itself cannot settle whether a sweater is a useful purchase. First decide what you expected: a light layer beneath a jacket, an opaque top worn alone, or a substantial knit for a cold room. The same sweater could suit the first job and disappoint you at the other two.</p><p>Read the actual fiber label and care instructions. The <a href=\"https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts\">FTC’s textile-labeling guide</a> explains fiber-content disclosures; those percentages do not provide a complete assessment of how a finished garment will fit, feel or wear. A prestigious fiber name or a high price is not a substitute for inspecting the item.</p><table><thead><tr><th>Your intended use</th><th>Check on this sweater</th></tr></thead><tbody><tr><td>Layer under a jacket</td><td>Try both together: inspect sleeve bunching and whether the necklines sit comfortably.</td></tr><tr><td>Wear as a standalone top</td><td>Check coverage in ordinary light, including when you move. Account for an underlayer if you need one.</td></tr><tr><td>Wear often with little maintenance</td><td>Read the garment’s care label and decide whether that routine fits your week.</td></tr></tbody></table><p>Look for visible damage, uneven joins or areas already pulling before deciding. Do not deliberately stretch, rub or wash a new garment as a durability test while considering a return. Follow the seller’s return conditions. “It is well made but not the sweater I need” is a sufficient reason to pass; you do not have to prove that a whole brand has declined.</p>"
+    },
+    {
       "id": "care",
       "title": "Check the care routine while the decision is reversible",
       "html": "<p>Read the actual care label, including drying and ironing. The <a href=\"https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule\">FTC’s care-label guidance</a> explains that care instructions address the processes a garment needs. A fiber name alone does not replace the instructions for the finished item.</p><p>Compare that routine with what you are willing to do. If you avoid hand washing, a hand-wash item needs a clear reason to enter your everyday rotation. If professional cleaning is required, consider its practical cost and turnaround. This is a compatibility check, not a claim that one care method is always better.</p><p>For an online listing without care details, ask before ordering. When the garment arrives, check whether the label matches what you expected before removing tags or washing it.</p>"
@@ -97,6 +102,10 @@
     {
       "title": "UNIQLO UK: How to choose your size",
       "url": "https://faq-uk.uniqlo.com/articles/en_US/Knowledge/How-to-choose-your-size"
+    },
+    {
+      "title": "FTC: Textile and wool fiber labeling",
+      "url": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
     }
   ],
   "related": [
@@ -108,7 +117,7 @@
   "ctaTitle": "Check the color part of your next purchase.",
   "ctaText": "Use Stylist AI to explore a suggested palette, outfit color combinations and camera-based color comparison. Bring those ideas back to your real wardrobe before deciding.",
   "datePublished": "2026-10-31",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-11-30",
   "sourcesChecked": "2026-10-31",
   "sortOrder": -1,
   "seoTitle": "Will you actually wear it? A better clothing purchase checklist | Stylist AI",
@@ -119,5 +128,5 @@
     "height": 800,
     "alt": "A woman comparing a plum cardigan with an existing cream shirt, jeans and teal skirt at home."
   },
-  "sourceCheckNote": "Earlier source checks retain their recorded dates. The What if the rare piece is only available in the wrong size? section was checked on November 4, 2026. The Can an online photo settle whether a jacket fits your palette? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Added body-versus-garment measurement guidance and an original flat-width example. Checked November 13, 2026; this does not imply a new review of every earlier section."
+  "sourceCheckNote": "Earlier source checks retain their recorded dates. The What if the rare piece is only available in the wrong size? section was checked on November 4, 2026. The Can an online photo settle whether a jacket fits your palette? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Added body-versus-garment measurement guidance and an original flat-width example. Checked November 13, 2026; this does not imply a new review of every earlier section. Thin-knit purchase section added November 30, 2026; FTC fiber-labeling guidance checked November 28. Earlier source-check dates remain unchanged."
 }

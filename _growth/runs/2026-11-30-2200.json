@@ -1,0 +1,310 @@
+{
+  "run_id": "2026-11-30-2200",
+  "status": "ready_to_publish",
+  "started_at": "2026-11-30T18:30:01.860Z",
+  "timezone": "Asia/Dubai",
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "how-to-cover-arms-with-sleeveless-top",
+      "outcome": "new",
+      "question": "How can I wear a sleeveless top with my arms covered?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-26",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 1,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Cached original re-opened November30, question at line127. November28 indexed observation: comment +1, four visible replies, top reply +6; those scores were not reconfirmed live.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/how-to-cover-arms-with-sleeveless-top/",
+      "brief": {
+        "reader_decision": "Choose a usable outer layer that preserves the top’s front detail.",
+        "overlap_decision": "Distinct from concealed blouse underlayers and sweater-over-dress styling.",
+        "original_resource": "Original same-outfit three-layer illustration and movement/coverage checklist.",
+        "app_role": "Compare layer colors using the palette and clothing-color tools."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "work-holiday-party-no-dress-code",
+      "outcome": "updated",
+      "question": "Can a checked skirt and satin top work for festive attire?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-26",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 3,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original question re-opened November30 at line59. Indexed +3 observed November28; live score/total unavailable.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/work-holiday-party-no-dress-code/",
+      "brief": {
+        "reader_decision": "Decide whether existing separates can meet a clarified event requirement.",
+        "overlap_decision": "Extend existing ambiguous-party-dress-code guide instead of another party URL.",
+        "original_resource": "One checked-skirt outfit with two finishes and a texture/comfort decision table.",
+        "app_role": "Compare an accent top with existing skirt, shoes and layer."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "buy-clothes-you-will-wear",
+      "outcome": "updated",
+      "question": "Does a thin wool-blend sweater mean poor quality?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-26",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 3,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original question re-opened November30 at line86. Indexed +3 observed November28; no brand quality inference or live score.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/buy-clothes-you-will-wear/",
+      "brief": {
+        "reader_decision": "Keep or return a thin knit based on the job it must do.",
+        "overlap_decision": "Existing purchase checklist is the appropriate destination.",
+        "original_resource": "Light-layer versus standalone-top versus low-maintenance purchase table.",
+        "app_role": "Use color comparison after function, care and fit checks."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-shoe-color-for-dress",
+      "outcome": "updated",
+      "question": "What comfortable low shoes can I wear with a black velvet dress?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-27",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 1,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed November27 comment +1 observed during interrupted November28 scan. Not exposed in November30 cached original; retained dated observation only, not freshly verified engagement.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-shoe-color-for-dress/",
+      "brief": {
+        "reader_decision": "Choose low party shoes by wearability and desired color effect.",
+        "overlap_decision": "Add rich dark-fabric example to existing dress/shoe comparison.",
+        "original_resource": "Black, silver and burgundy low-shoe outfit table and indoor movement check.",
+        "app_role": "Compare shoe color directions; app cannot assess fit or comfort."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "black-wardrobe-alternatives",
+      "outcome": "updated",
+      "question": "How can I add one color accent while keeping a dark outfit?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-26",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 1,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Generalized from color-accessory question re-opened November30 at line104. Indexed +1 observed November28. Unseen outfit photo not interpreted; black base is our original example.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/black-wardrobe-alternatives/",
+      "brief": {
+        "reader_decision": "Choose accent placement instead of replacing all dark clothes.",
+        "overlap_decision": "Broaden existing black-wardrobe guide with a keep-black option.",
+        "original_resource": "Scarf, bag and tights comparison using three original outfit examples.",
+        "app_role": "Explore one accent from a palette alongside existing dark garments."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-and-heavy-lifting",
+      "outcome": "updated",
+      "question": "How can I clarify a long-term lifting restriction after a prolapse diagnosis?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xpo825/feeling_destroyed_after_prolapse_diagnosis/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-06",
+      "observed_at": "2026-11-30T18:35:30.070065+00:00",
+      "initial_observation_date": "2026-11-28",
+      "votes": 13,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Cached original re-opened November30 at lines23–28. Indexed November6 +13 observed November28; live totals unavailable. Personal health details excluded from records and article.",
+      "question_form": "Editorially generalized question; no personal anecdote or unseen image interpretation.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-heavy-lifting/",
+      "brief": {
+        "reader_decision": "Understand scope, written instructions and clinical review of a restriction.",
+        "overlap_decision": "Existing lifting guide covers the broader intent; add clarification and second-opinion preparation.",
+        "original_resource": "Three-task question table for work, home and exercise.",
+        "app_role": "Only support suitable clinician-agreed strengthening; no clearance or lifting-limit capability."
+      },
+      "selection_reason": "Relevant uncovered decision within the freshest usable window after checking existing coverage. Visible cached attention informs selection; not a claim of highest live popularity."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y453ql/grade_2_cystocele_diagnosis_9_weeks_postpartum/",
+      "posted_date": "2026-11-24",
+      "votes": 9,
+      "topic": "Pessary and follow-up expectations",
+      "reason": "Already treated November26; no duplicate update.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xzdp4x/please_tell_me_this_gets_better/",
+      "posted_date": "2026-11-18",
+      "votes": 6,
+      "topic": "Postpartum prolapse prognosis and physiotherapy",
+      "reason": "Existing recovery, prolapse and first-appointment guides address this; no new evidence for promised timetable.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/perimenopause_under45/comments/1xpn1nx/35_and_frequent_urination_is_it_peri/",
+      "posted_date": "2026-11-06",
+      "votes": 6,
+      "topic": "Frequency and possible early perimenopause",
+      "reason": "Existing urgency and menopause coverage; cannot diagnose a hormonal cause from age or symptoms.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Perimenopause/comments/1xzwa0h/help_ovulation_pain_and_weird_symptoms/",
+      "posted_date": "2026-11-19",
+      "votes": 1,
+      "topic": "Urinary frequency and burning",
+      "reason": "Existing assessment-first urgency and burning pages cover this; not an exercise-prescription question.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/breastcancer/comments/1y88fh0/bladder_blues/",
+      "posted_date": "2026-11-29",
+      "votes": 10,
+      "topic": "Bladder pressure during cancer-related treatment",
+      "reason": "Fresh and attended but specialist medication/oncology context is beyond an honest exercise-app article role.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/WomensPelvicHealth/comments/1xcrlep/pelvic_floor_and_periods/",
+      "posted_date": "2026-10-22",
+      "votes": 2,
+      "topic": "Painful periods and pelvic tension",
+      "reason": "Older than30days; November comments do not make the original new; existing guide covers intent.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/beyondthebump/comments/1x7vlzf/tips_for_vaginal_heaviness/",
+      "posted_date": "2026-10-16",
+      "votes": 5,
+      "topic": "Postpartum heaviness",
+      "reason": "Older than30days and covered.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y5vmdk/daily_questions_thread_november_26_2026/",
+      "posted_date": "2026-11-26",
+      "votes": null,
+      "topic": "Brand-only shopping, unseen garment images and inspiration feeds",
+      "reason": "Cannot verify brand durability or infer missing photos; existing palette/proportion guides cover remaining useful overlaps.",
+      "provenance": "Indexed/cached search evidence; live totals unavailable."
+    }
+  ],
+  "recovery": {
+    "previous_run": "2026-11-28-2200",
+    "status": "interrupted_before_content_edits_or_deployment",
+    "action": "Reassessed unpublished research in this run; reuses one previously generated original illustration. No backdated publication or duplicate quota credit."
+  },
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "since last successful complete scan",
+      "past7days: November24–30",
+      "expanded30days for remaining distinct health intent"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Reddit evidence is cached/indexed; no complete fresh feed, current votes or total comments. Older observed scores explicitly dated.",
+    "Quora robots restriction; no retries.",
+    "Direct Google returned automated-traffic challenge; stopped. No PAA observed. Web search only fallback discovery.",
+    "Google Trends429; stopped without Canada/30day/Top/Rising/seasonality. No qualified trend."
+  ],
+  "google_trends": {
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "observed_at": "2026-11-30T18:30:55.433Z",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "status": "rate_limited",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "observed_at": "2026-11-30T18:30:57.356Z",
+    "status": "automated_traffic_challenge",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-11-30-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-11-30-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Four health slots unfilled: accessible newer questions overlap existing content or require specialist care outside app scope. No filler."
+  },
+  "review_status": "No clinician engaged; no independent review claimed; draft diary remains private.",
+  "notification": {
+    "channel": "existing_chat",
+    "telegram": "Confirmed destination in private memory; send one completion status after live verification."
+  },
+  "validation": {
+    "builds": "passed",
+    "validators": "passed",
+    "analytics_consent_tests": "passed",
+    "city_checks": "passed",
+    "desktop_mobile_layouts": 12,
+    "layout_status": "passed",
+    "protected_files_unchanged": 199,
+    "original_publication_dates_unchanged": 142,
+    "public_forum_mentions": 0,
+    "new_illustration_bytes": 45458,
+    "working_file_bytes": 52427360,
+    "git_object_bytes": 88491008,
+    "private_evidence": "../seo-daily/2026-11-30/"
+  }
+}
