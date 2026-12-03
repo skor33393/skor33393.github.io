@@ -1,6 +1,6 @@
 {
   "run_id": "2026-12-03-2200",
-  "status": "in_progress",
+  "status": "completed",
   "started_at": "2026-12-03T18:03:44.609Z",
   "timezone": "Asia/Dubai",
   "selected": [
@@ -212,6 +212,13 @@
     "private_evidence": "../seo-daily/2026-12-03/"
   },
   "deployment": {
-    "status": "prepared"
-  }
+    "status": "built_and_verified",
+    "commit": "386c516ec23c8293bf48ce10744c99caf17a0e8d",
+    "workflow_run_id": 47170930466,
+    "pages_built_at": "2026-12-03T18:12:08Z",
+    "verified_at": "2026-12-03T18:14:14.955904+00:00",
+    "checked": 420,
+    "passed": 420
+  },
+  "completed_at": "2026-12-03T18:14:14.955904+00:00"
 }
