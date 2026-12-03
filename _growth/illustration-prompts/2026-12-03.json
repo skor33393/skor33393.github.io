@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "slug": "find-tops-for-long-torso",
+      "prompt": "Use case: infographic-diagram. Asset type: original editorial illustration for an English clothing guide about choosing tops that cover a long torso. Landscape 3:2 composition, warm off-white background, clean sophisticated fashion illustration with subtle paper texture. Show three women's tops laid flat in a neat row: a teal straight-hem long T-shirt, a muted rose curved-hem long blouse, a navy longer button-up with side slits. Each garment must be fully visible. Beside the teal tee include a simple measuring tape running vertically from the highest shoulder point beside the neckline to the front hem, with small neutral tick marks but no numeric claims. Under each top, add exactly one short legible label: 'Straight hem', 'Curved hem', 'Side slits'. The side slits must be visible and show why side coverage needs checking. No people, bodies, faces, logos, app screens, watermarks or extra text. Clear practical comparison, generous white space, garments evenly sized and aligned at the shoulder. This illustrates garment details, not a promised fit.",
+      "production_asset": "stylist_ai/blog/assets/illustrations/find-tops-for-long-torso.webp",
+      "inspection": "Three hem types visible; labels correct; no app UI or forum imagery."
+    }
+  ]
+}

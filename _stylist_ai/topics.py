@@ -30,6 +30,7 @@ TOPICS = [
                 ('Care for dark denim', 'keep-dark-jeans-dark'),
                 ('Choose a layer under a blouse', 'what-to-wear-under-blouses'),
                 ('Add sleeves to a favorite top', 'how-to-cover-arms-with-sleeveless-top'),
+                ('Find tops with enough torso coverage', 'find-tops-for-long-torso'),
                 ('Try relaxed petite proportions', 'petite-oversized-outfit-proportions'),
                 ('Decide whether to alter a vintage skirt', 'should-you-alter-a-vintage-skirt'),
                 ('Build comfortable home outfits', 'comfortable-home-outfits-without-dresses'),

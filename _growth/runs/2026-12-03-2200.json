@@ -1,0 +1,217 @@
+{
+  "run_id": "2026-12-03-2200",
+  "status": "in_progress",
+  "started_at": "2026-12-03T18:03:44.609Z",
+  "timezone": "Asia/Dubai",
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "find-tops-for-long-torso",
+      "outcome": "new",
+      "question": "How can I find tops that cover a long torso?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xx3q8k/places_to_buy_shirts_for_long_torso/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "observed_at": "2026-12-03T18:09:55.659413+00:00",
+      "votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Question text accessible in cached new-feed, crawl labeled two weeks ago. Original open unavailable; exact date, votes and comment totals unknown. Relative feed ordering is not an exact publication date.",
+      "question_form": "Generalized editorial wording; no personal case details or unseen photo interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/find-tops-for-long-torso/",
+      "brief": {
+        "reader_decision": "Choose a longer top without unwanted width or relying on high-rise trousers.",
+        "overlap_decision": "Distinct from petite loose proportions and concealed underlayers; new destination.",
+        "original_resource": "Original hem illustration, garment-measurement worksheet and movement check.",
+        "app_role": "Suggested clothing colors after fit and coverage checks."
+      },
+      "selection_reason": "Useful uncovered decision within the freshest accessible cached evidence. Known question-comment attention considered separately from post attention; unknown scores not invented."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "build-a-wardrobe-color-palette",
+      "outcome": "updated",
+      "question": "Do I need a physical swatch wallet as well as a digital palette?",
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1y0hhbw/official_result/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-22",
+      "observed_at": "2026-12-03T18:09:55.659413+00:00",
+      "votes": 1,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed November22 question comment +1 and reply +4 in November19 post +48. Units kept separate; current totals unknown. Reopened original and indexed text December3.",
+      "question_form": "Generalized editorial wording; no personal case details or unseen photo interpretation.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/build-a-wardrobe-color-palette/",
+      "brief": {
+        "reader_decision": "Decide whether another palette reference solves an actual shopping gap.",
+        "overlap_decision": "Existing practical wardrobe palette owns this task; add comparison, not another broad palette URL.",
+        "original_resource": "Three-task digital/physical reference table and rose-top/navy-trouser example.",
+        "app_role": "Digital palette and clothing-color suggestions; no exact screen-to-fabric matching claim."
+      },
+      "selection_reason": "Useful uncovered decision within the freshest accessible cached evidence. Known question-comment attention considered separately from post attention; unknown scores not invented."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-and-constipation",
+      "outcome": "updated",
+      "question": "Why might anorectal manometry be suggested after other bowel tests?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xyq8bl/really_need_advice_suspect_rectocele_anorectal/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "observed_at": "2026-12-03T18:09:55.659413+00:00",
+      "votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original question accessible in cached page, crawl labeled last week; relative4d label not converted to exact date. Current votes and comment totals unavailable. No intimate case history retained.",
+      "question_form": "Generalized editorial wording; no personal case details or unseen photo interpretation.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/",
+      "brief": {
+        "reader_decision": "Understand purpose, preparation and follow-up of proposed testing.",
+        "overlap_decision": "Replace existing reassuring-test follow-up section with clearer test distinctions and decision resource.",
+        "original_resource": "Four-question appointment table and short neutral booking message.",
+        "app_role": "Only suitable agreed strengthening after assessment; no constipation treatment or diagnostic claim."
+      },
+      "selection_reason": "Useful uncovered decision within the freshest accessible cached evidence. Known question-comment attention considered separately from post attention; unknown scores not invented."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y91m80/desperate_to_run_move_again/",
+      "topic": "Return to running when prolapse care has not restored desired activity",
+      "reason": "Original cached question inspected. Existing running guide and November27 prolapse treatment-choice section already answer the functional-goal and surgical-consultation decision; no duplicate update.",
+      "posted_date": null,
+      "votes": null
+    },
+    {
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xx6x74/favorite_style_quiz/",
+      "topic": "Style quiz as a shopping starting point",
+      "reason": "Already substantively addressed November26 in wardrobe palette guide.",
+      "posted_date": null,
+      "votes": null
+    },
+    {
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xyfw6f/where_do_you_find_inspiration_for_wide_pants_looks/",
+      "topic": "Wide trousers with relaxed tops",
+      "reason": "Already addressed November24; no further uncovered decision.",
+      "posted_date": "2026-11-17",
+      "votes": null
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1xxougj/i_get_told_im_multiple_different_seasons/",
+      "topic": "Conflicting deep seasonal labels",
+      "reason": "Original page unavailable on this run; no fresh verifiable question details. Existing deep-season comparison retained.",
+      "posted_date": null,
+      "votes": null
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/184u7ky/for_those_of_you_who_have_cured_or_mostly_cured_a/",
+      "topic": "Most helpful treatment for a tight pelvic floor",
+      "reason": "Original question from2023 despite later activity. Outside fresh window and unverified treatment anecdotes.",
+      "posted_date": "2023-11-27",
+      "votes": 70
+    },
+    {
+      "topic": "Cached new-feed personal color typing, jewelry comparisons and seasonal system translation",
+      "reason": "Existing guides cover these intents; no new firsthand evidence or distinct decision established."
+    },
+    {
+      "topic": "Male-specific urinary symptoms, old constipation cases and unrelated developer/business search results",
+      "reason": "Outside verified app audience, older than30days, or irrelevant. Excluded rather than filling slots."
+    }
+  ],
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "since last complete scan",
+      "past7days November27–December3",
+      "expanded30days; usable selected cached content chiefly November, exact dates sometimes unknown"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Reddit new feeds are stale cached pages; indexed date-filter searches returned mostly irrelevant results. No complete current question coverage or current engagement totals.",
+    "Quora search inaccessible; no retry.",
+    "Actual Google returned an automated-traffic challenge; stopped. No PAA observed; ordinary web search used only as labeled fallback.",
+    "Official Trends returned429 on firstUS7daycombinedseed request; stopped. Canada/30days/Top/Rising/seasonality unavailable. No trend claim."
+  ],
+  "google_trends": {
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "observed_at": "2026-12-03T18:04:30.295Z",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "status": "rate_limited",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "observed_at": "2026-12-03T18:04:31.578Z",
+    "status": "automated_traffic_challenge",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-03-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-03-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 1,
+      "unfilled": 3
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Seven slots unfilled: remaining accessible questions are already covered, stale, outside scope or insufficiently verifiable. Supporting contextual links do not count as selected question treatments."
+  },
+  "review_status": "No clinician engaged; no independent review claim; draft diary remains private.",
+  "notification": {
+    "channel": "existing_chat",
+    "telegram": "Confirmed destination; completion message after verified deployment."
+  },
+  "recovery": {
+    "december1_research": "Interrupted before article edits or deployment; relevant questions reassessed now, no backdated quota credit."
+  },
+  "validation": {
+    "builds": "passed:44 Pelvic articles,100 Stylist articles including34 city guides",
+    "content_validators": "passed",
+    "analytics_consent_tests": "passed",
+    "city_checks": "passed",
+    "desktop_mobile_layouts": 6,
+    "layout_status": "passed; screenshots and private charts inspected",
+    "protected_files_unchanged": 199,
+    "original_publication_dates_unchanged": 143,
+    "public_forum_mentions": 0,
+    "new_illustration_bytes": 47782,
+    "responsive_variants": 2,
+    "working_file_bytes": 52558139,
+    "git_object_bytes": 89166848,
+    "diff_check": "passed",
+    "private_evidence": "../seo-daily/2026-12-03/"
+  },
+  "deployment": {
+    "status": "prepared"
+  }
+}

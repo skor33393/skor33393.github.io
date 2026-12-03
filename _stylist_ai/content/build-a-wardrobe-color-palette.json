@@ -5,7 +5,7 @@
   "description": "Build a wardrobe color palette from clothes you already wear. Find useful base colors, add favorite accents, and check new purchases without rigid color rules.",
   "category": "Wardrobe colors",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-03",
   "sortOrder": 5,
   "excerpt": "Start with your worn outfits, not an empty shopping list. Your palette should make those outfits easier to repeat.",
   "quickAnswer": "Choose a wardrobe palette by looking at complete outfits you already enjoy. Identify recurring base colors, then add a few favorites that connect to those clothes. Test combinations with your actual shoes and outerwear. Keep the palette flexible enough for an occasional special piece and for shades you can realistically find.",
@@ -31,6 +31,11 @@
       "html": "<p>Before buying a garment, name a complete outfit you can make with it immediately. For an everyday piece, try finding another combination you would realistically repeat. For a special-occasion item, one well-planned outfit may be enough.</p><p>If it requires new shoes, a new bag and a new jacket, decide whether you want that larger project. A “perfect palette match” can still be an impractical purchase. Conversely, a different shade may be useful if you like it with the clothes you own.</p>"
     },
     {
+      "id": "digital-or-physical",
+      "title": "Do you need a physical swatch as well as a digital palette?",
+      "html": "<p>Choose the reference around the task. A digital palette is convenient for keeping color ideas together; a physical swatch lets you put two materials beside each other in the same light. Neither reference requires every purchase to be an exact match.</p><p><a href=\"https://helpx.adobe.com/creative-cloud/apps/colors/understand-color-modes.html\">Adobe explains that devices interpret color values through different color spaces and that screen and print can reproduce different ranges of color</a>. A home printout of a palette therefore should not be treated as an exact copy of its screen version.</p><table><thead><tr><th>Your task</th><th>A useful reference</th><th>What to check</th></tr></thead><tbody><tr><td>Shortlist colors while browsing online</td><td>Your digital palette and a note naming the existing outfit</td><td>Keep the actual garment try-on as the final color decision.</td></tr><tr><td>Find a top for a jacket in a shop</td><td>The jacket itself, when practical, or a physical fabric reference</td><td>Compare beside each other in the same light, including fabric finish.</td></tr><tr><td>Choose whether to buy a seasonal swatch wallet</td><td>A sample and description from its provider</td><td>Check that it corresponds to the palette you use and whether it is printed or fabric.</td></tr></tbody></table><p>For example, if you want a rose top for navy trousers, first shortlist rose shades on your phone. At try-on, decide whether the actual top works with the trousers. If a screen reference and a physical wallet disagree, keep a note of the garment you enjoy rather than repeatedly buying another reference to settle it.</p><p>Try your existing digital palette for one real shopping task before paying for an additional wallet. If the missing step is comparing fabric in person, a physical reference may fill that gap. Stylist AI can support the palette and color-combination step; the clothing comparison still matters.</p>"
+    },
+    {
       "id": "availability",
       "title": "When your favorite shade disappears from shops",
       "html": "<p>Keep the role flexible. If your favorite plum top wears out and the current options are berry or aubergine, compare those alternatives with your base pieces. You are looking for a useful relationship, not an exact screen swatch.</p><p>Try our <a href=\"/stylist_ai/blog/how-to-find-colorful-clothes/\">colorful-clothing search guide</a> for shade vocabulary and more specific searches. Revisit your palette when your clothes or daily needs change, rather than discarding useful pieces at the start of every season.</p>"
@@ -51,8 +56,13 @@
       "answer": "No. Focus on complete outfits you will wear. A coherent wardrobe can include separate work and weekend combinations, as well as occasional statement pieces."
     }
   ],
-  "sources": [],
-  "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
+  "sources": [
+    {
+      "title": "Adobe: Color models and color spaces",
+      "url": "https://helpx.adobe.com/creative-cloud/apps/colors/understand-color-modes.html"
+    }
+  ],
+  "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness. Digital-versus-physical reference section added December 3, 2026; its Adobe source was checked that day. Earlier source dates remain unchanged.",
   "ctaTitle": "Keep your color ideas close.",
   "ctaText": "Explore a suggested personal palette and color combinations in Stylist AI, and use them alongside your own list of favorite outfits.",
   "keyword": "how to build a practical wardrobe color palette",

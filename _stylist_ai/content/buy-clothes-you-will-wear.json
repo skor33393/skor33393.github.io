@@ -69,7 +69,7 @@
     {
       "id": "next-comparison",
       "title": "A specific color-shopping example",
-      "html": "<p>Buying a pink garment? The <a href=\"/stylist_ai/blog/choose-pink-for-winter-palette/\">Winter-palette pink checklist</a> shows how to compare a product image, your own palette and three practical outfit options.</p><p>If the exact garment you wanted has disappeared from sale, use our <a href=\"/stylist_ai/blog/find-discontinued-clothes/\">guide to finding discontinued clothes</a> to identify it, set a focused search and check a secondhand match.</p>"
+      "html": "<p>Buying a pink garment? The <a href=\"/stylist_ai/blog/choose-pink-for-winter-palette/\">Winter-palette pink checklist</a> shows how to compare a product image, your own palette and three practical outfit options.</p><p>If the exact garment you wanted has disappeared from sale, use our <a href=\"/stylist_ai/blog/find-discontinued-clothes/\">guide to finding discontinued clothes</a> to identify it, set a focused search and check a secondhand match.</p><p>If tops fit in width but keep coming up short, use the <a href=\"/stylist_ai/blog/find-tops-for-long-torso/\">long-torso top checklist</a> to compare garment lengths, hems and movement before sizing up.</p>"
     }
   ],
   "faqs": [
@@ -117,7 +117,7 @@
   "ctaTitle": "Check the color part of your next purchase.",
   "ctaText": "Use Stylist AI to explore a suggested palette, outfit color combinations and camera-based color comparison. Bring those ideas back to your real wardrobe before deciding.",
   "datePublished": "2026-10-31",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-03",
   "sourcesChecked": "2026-10-31",
   "sortOrder": -1,
   "seoTitle": "Will you actually wear it? A better clothing purchase checklist | Stylist AI",
