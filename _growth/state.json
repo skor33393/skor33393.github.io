@@ -32,7 +32,7 @@
     "2026-11-27-2200": "completed",
     "2026-11-30-2200": "completed",
     "2026-12-03-2200": "completed",
-    "2026-12-04-2200": "deployment_pending"
+    "2026-12-04-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -854,6 +854,13 @@
         "run_id": "2026-12-03-2200",
         "status": "updated",
         "verified_at": "2026-12-03T18:14:14.955904+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y89apg/daily_questions_thread_november_29_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+        "run_id": "2026-12-04-2200",
+        "status": "new",
+        "verified_at": "2026-12-04T18:09:19.672989+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1556,6 +1563,13 @@
         "run_id": "2026-12-03-2200",
         "status": "updated",
         "verified_at": "2026-12-03T18:14:14.955904+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PregnancyUK/comments/1y92azt/pelvic_floor_misery/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-urine-when-coughing/",
+        "run_id": "2026-12-04-2200",
+        "status": "updated",
+        "verified_at": "2026-12-04T18:09:19.672989+00:00"
       }
     ]
   },
