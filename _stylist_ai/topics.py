@@ -46,6 +46,7 @@ TOPICS = [
                 ('Track down a discontinued garment', 'find-discontinued-clothes'),
                 ('Build an outfit around a navy skirt', 'navy-pleated-skirt-outfits'),
                 ('Choose wedding-guest color and style', 'wedding-guest-dress-color'),
+                ('Choose a dress hem with your shoes', 'choose-dress-hem-length'),
                 ('Plan a work party outfit', 'work-holiday-party-no-dress-code')]),
     dict(slug='hair-jewelry-and-accessories', title='Choose the details around your face',
          description='Explore hair color, jewelry and accessories through practical comparisons that account for your current wardrobe, preferences and daily routine.',

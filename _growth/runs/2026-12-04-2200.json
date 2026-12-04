@@ -1,0 +1,217 @@
+{
+  "run_id": "2026-12-04-2200",
+  "status": "deployment_pending",
+  "started_at": "2026-12-04T17:57:12.987Z",
+  "timezone": "Asia/Dubai",
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "choose-dress-hem-length",
+      "outcome": "new",
+      "question": "How much should I hem a formal dress, and will shortening it affect an asymmetric waist?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y89apg/daily_questions_thread_november_29_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-29",
+      "observed_at": "2026-12-04T18:05:16.171405+00:00",
+      "votes": 1,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed question comment +1; parent daily thread +4. Separate units; total comments and live scores unknown.",
+      "original_access": "Direct original open unavailable; indexed original question and dated discussion text inspected. No unseen images interpreted.",
+      "question_form": "Generalized editorial wording; private case details omitted.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+      "brief": {
+        "reader_decision": "Choose and communicate a finished dress length with event shoes before cutting.",
+        "overlap_decision": "New intent: event fitting and hem choice; vintage-skirt guide concerns whether to alter an original piece, shoe-color guide concerns color. Link these rather than duplicate them.",
+        "original_resource": "Original three-length illustration, fitting/movement checklist and worked appointment note.",
+        "app_role": "Color combinations after fit and hem decisions; no tailoring or sizing claim."
+      },
+      "selection_reason": "Uncovered useful decision in the most recent seven-day window. Higher-attention candidates already have directly relevant coverage; scores are cached discovery evidence, not current popularity."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "leaking-urine-when-coughing",
+      "outcome": "updated",
+      "question": "What should I do if cough-related urine leaks worsen during pregnancy?",
+      "question_url": "https://www.reddit.com/r/PregnancyUK/comments/1y92azt/pelvic_floor_misery/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-30",
+      "observed_at": "2026-12-04T18:05:16.171405+00:00",
+      "votes": 5,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed post +5; question in discussion +3. Exact current comments and votes unavailable. Related Nov20 post +16 is older and supplies corroboration, not a combined score.",
+      "original_access": "Direct original open unavailable; indexed original question and dated discussion text inspected. No unseen images interpreted.",
+      "question_form": "Generalized editorial wording; private case details omitted.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-urine-when-coughing/",
+      "brief": {
+        "reader_decision": "Choose maternity contact and assessment rather than escalating generic contractions.",
+        "overlap_decision": "Existing cough-leak article owns this intent; add a pregnancy-specific decision resource, no duplicate URL.",
+        "original_resource": "Maternity-care questions and worked booking message; uncertain-fluid triage from NHS.",
+        "app_role": "Only suitable agreed strengthening after assessment; no diagnostic or pregnancy-care role."
+      },
+      "selection_reason": "Uncovered useful decision in the most recent seven-day window. Higher-attention candidates already have directly relevant coverage; scores are cached discovery evidence, not current popularity."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1xvd1jw/autumn_vs_summer_will_lipstick_help_with_typing/",
+      "posted_date": "2026-11-13",
+      "votes": 68,
+      "topic": "Lipstick to distinguish Autumn and Summer",
+      "reason": "Existing choose-lipstick-color#lipstick-typing section already answers this exact intent, added November13. No duplicate."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1y576yf/i_did_a_lipstick_test_previously_but_i_got_mixed/",
+      "posted_date": "2026-11-25",
+      "votes": 34,
+      "topic": "Mixed lipstick opinions followed by drapes",
+      "reason": "Covered by lipstick and photo/setup comparisons; no uncovered decision beyond personal typing."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/endometriosis/comments/1ybu1wl/pelvic_floor_therapy/",
+      "posted_date": "2026-12-03",
+      "votes": 29,
+      "topic": "Fear of invasive first pelvic physiotherapy examination",
+      "reason": "First-appointment guide already contains staged booking, external options, consent and stopping examination. No material new gap."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y7yy34/what_were_your_symptoms/",
+      "posted_date": "2026-11-28",
+      "votes": 4,
+      "topic": "Heaviness and uncertainty about prolapse symptoms",
+      "reason": "Heaviness and prolapse guides already advise assessment without diagnosis from symptoms."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xrnms5/coughing_with_a_prolapse/",
+      "posted_date": "2026-11-09",
+      "votes": 3,
+      "topic": "Whether coughing permanently worsened prolapse",
+      "reason": "Cannot establish an individual change from a discussion. Existing prolapse guide covers reassessment and symptom-led activity."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PregnancyUK/comments/1y1e0hz/i_peed_myself_today/",
+      "posted_date": "2026-11-20",
+      "votes": 16,
+      "topic": "Pregnancy cough-related leaks",
+      "reason": "Corroborates selected pregnancy update; older and same intent, not a second article."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y89apg/daily_questions_thread_november_29_2026/",
+      "posted_date": "2026-11-29",
+      "votes": null,
+      "topic": "Other questions on jewelry, coats, dress shoes and restrictive palettes",
+      "reason": "Existing jewelry/coat/shoe-color/palette guides cover these decisions. Brand durability and fast delivery cannot be inferred from anecdotes; clothing label identification has weak verified app role."
+    },
+    {
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xyepfp/daily_questions_thread_november_17_2026/",
+      "posted_date": "2026-11-17",
+      "votes": null,
+      "topic": "Personal style at work, quarter-zips, dress layers and medical temperature concerns",
+      "reason": "Work-style and layering guides cover practical outfit decisions; medical temperature-management question is outside app scope. Late comment date does not make the original question new."
+    },
+    {
+      "topic": "Older personal typing, product anecdotes and unrelated developer results",
+      "reason": "Publication dates precede usable30day window, insufficient evidence, or irrelevant. No quota filler."
+    }
+  ],
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since last complete scan",
+      "Past7days November28–December4",
+      "Expanded30days November5–December4 to evaluate indexed older candidates"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Original Reddit opens unavailable; indexed questions retain actual dates and cached votes; live comment totals unknown. No complete current coverage.",
+    "Quora color-analysis search inaccessible and pelvic-floor search robots-blocked; no bypass or retry.",
+    "Actual Google returned automated-traffic challenge; stopped. PAA unavailable; ordinary web search is labeled discovery fallback.",
+    "Official Trends returned429 on firstUS7daycombinedseed request; stopped. Canada/30days/Top/Rising/seasonality unavailable."
+  ],
+  "google_trends": {
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "observed_at": "2026-12-04T17:58:04.338Z",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "status": "rate_limited",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "observed_at": "2026-12-04T17:58:08.468Z",
+    "status": "automated_traffic_challenge",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-04-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-04-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 0,
+      "unfilled": 4
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Eight slots unfilled: other accessible questions already covered, older than the usable window, outside scope or insufficiently verifiable. Supporting links do not count as question treatments."
+  },
+  "review_status": "No clinician engaged; no independent review claim; draft diary private.",
+  "notification": {
+    "channel": "existing_chat",
+    "telegram": "Confirmed destination; notify after live verification."
+  },
+  "validation": {
+    "builds": "passed",
+    "pelvic_pages": 51,
+    "stylist_pages": 108,
+    "metadata_links_sitemaps": "passed",
+    "analytics_consent_tests": "passed_both_apps",
+    "city_checks": "passed_34_city_pages",
+    "desktop_mobile_layouts": "passed_4_page_viewports",
+    "private_report": "historical_labels_and_charts_verified",
+    "protected_files_unchanged": 199,
+    "original_publication_dates_preserved": 144,
+    "new_image_bytes": 60094,
+    "responsive_variants": [
+      400,
+      800
+    ],
+    "capacity": {
+      "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+      "working_file_bytes": 52694512,
+      "git_object_bytes": 89936896,
+      "published_site_limit_bytes": 1000000000,
+      "illustration_stop_threshold_bytes": 800000000,
+      "can_add_illustrations": true,
+      "remaining_to_site_limit_bytes": 947305488,
+      "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+    }
+  }
+}

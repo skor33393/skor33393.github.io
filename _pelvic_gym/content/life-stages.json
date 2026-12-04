@@ -19,6 +19,11 @@
         "html": "<p>When you cough, the pressure on your bladder rises. If the system that keeps urine in does not provide enough support or closure, urine may escape. This is called stress urinary incontinence. Here, “stress” refers to physical pressure. Pregnancy, childbirth and other changes can contribute. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">NIDDK explains the symptoms and causes.</a></p><p>The useful question is not whether your leak is big enough to count. If you are changing clothes, avoiding a class or planning every outing around it, it deserves attention. You do not need to wait until it happens daily before bringing it up.</p>"
       },
       {
+        "id": "pregnancy-leaks",
+        "title": "What if cough-related leaks are getting worse during pregnancy?",
+        "html": "<p>Tell your maternity team about recurring or worsening leaks now, including if you are already doing pelvic floor exercises. Ask what support is available during pregnancy. The <a href=\"https://www.pah.nhs.uk/services/maternity/perinatal-pelvic-health-service/\">Princess Alexandra Hospital perinatal pelvic health service</a>, for example, includes pregnancy-related bladder symptoms and access to physiotherapy. Its referral route has local eligibility rules; ask your own team how to access care where you live.</p><p><strong>If you are unsure whether the fluid is urine or your waters, contact your maternity team promptly.</strong> Do not try to settle that question with an app, a cough test or the fluid’s appearance alone. The <a href=\"https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/\">NHS notes that amniotic fluid and urine can be difficult to distinguish</a> and advises calling maternity care urgently if your waters break. Use a pad rather than a tampon while seeking their advice; do not delay the call to collect a perfect record. Bleeding or reduced baby movements also need an urgent maternity call.</p><p>For an appointment about established urinary leakage, bring a short, practical account:</p><table><thead><tr><th>Tell the team</th><th>Ask before changing practice</th></tr></thead><tbody><tr><td>When the leakage started and whether coughs, sneezes or urgency trigger it</td><td>Do these symptoms need a urine check or pelvic health assessment?</td></tr><tr><td>How it affects travel, work, sleep or clothing</td><td>What can help while I wait for the assessment?</td></tr><tr><td>Which exercises you already do, and whether they cause pain or are hard to release</td><td>Should I continue, change or pause this routine?</td></tr><tr><td>Any pregnancy restrictions and previous treatment</td><td>Who will coordinate the plan and when should we review it?</td></tr></tbody></table><p>For example: “I am leaking with coughing despite practicing. I need help checking the cause and whether my routine fits, rather than just adding repetitions.” You do not need to decide in advance that the problem is permanent or that you caused it by missing exercises.</p><p>The timing technique described below may be useful when a clinician confirms it suits you and you can contract and release comfortably. It is not a reason to hold a constant squeeze or override maternity restrictions. See the <a href=\"/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/\">pregnancy practice guide</a> for coordinating exercise advice. Pelvic Gym can support suitable, agreed strengthening; it cannot identify the fluid, assess pregnancy symptoms or replace maternity care.</p>"
+      },
+      {
         "id": "patterns",
         "title": "Notice the pattern before choosing a treatment",
         "html": "<p>A sudden, difficult-to-delay urge followed by a leak is a different pattern from leaking during a sneeze; both can happen in the same person. Tell your clinician about each pattern rather than choosing a label yourself. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">See NIDDK’s symptom guide.</a></p><p>For a few ordinary days, keep a simple note of:</p><ul><li>When you drink, what you drink and roughly how much.</li><li>Bathroom visits and, if practical, urine amounts.</li><li>Leaks, the activity at the time and whether urgency came first.</li></ul><p>This follows the approach in <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis\">NIDDK’s bladder diary guidance</a>. Include an ordinary workday and a different kind of day if possible. You are collecting a useful picture, not trying to produce perfect results.</p>"
@@ -70,6 +75,14 @@
       {
         "title": "Cambridge University Hospitals: Female pelvic floor muscle exercises",
         "url": "https://www.cuh.nhs.uk/patient-information/female-pelvic-floor-muscle-exercises/"
+      },
+      {
+        "title": "NHS: Signs that labour has begun and waters breaking",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+      },
+      {
+        "title": "Princess Alexandra Hospital: Perinatal pelvic health service",
+        "url": "https://www.pah.nhs.uk/services/maternity/perinatal-pelvic-health-service/"
       }
     ],
     "related": [
@@ -77,9 +90,11 @@
       "bladder-training-vs-kegels",
       "bladder-diary-for-women"
     ],
-    "cta": "routine",
+    "cta": "assessment",
     "keyword": "leaking urine when coughing",
-    "researchNote": "Researched 2026-10-24. Search intent: explanation and practical action for cough/sneeze leaks. Original appointment and diary framing; medical facts use NIDDK and CUH. No self-diagnosis, cure claim or blanket strengthening recommendation."
+    "researchNote": "Researched 2026-10-24. Search intent: explanation and practical action for cough/sneeze leaks. Original appointment and diary framing; medical facts use NIDDK and CUH. No self-diagnosis, cure claim or blanket strengthening recommendation.",
+    "dateModified": "2026-12-04",
+    "sourceCheckNote": " Pregnancy leakage section added December 4, 2026 using NHS and Princess Alexandra Hospital guidance. The practical appointment table is an original editorial resource. Earlier source-check scope is preserved; no independent clinical review is claimed."
   },
   {
     "slug": "postpartum-pelvic-floor-recovery",

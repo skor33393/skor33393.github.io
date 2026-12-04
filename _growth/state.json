@@ -31,7 +31,8 @@
     "2026-11-26-2200": "completed",
     "2026-11-27-2200": "completed",
     "2026-11-30-2200": "completed",
-    "2026-12-03-2200": "completed"
+    "2026-12-03-2200": "completed",
+    "2026-12-04-2200": "deployment_pending"
   },
   "articles": {
     "stylist_ai": [
