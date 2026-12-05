@@ -1,6 +1,6 @@
 {
   "run_id": "2026-12-05-2200",
-  "status": "deployment_pending",
+  "status": "completed",
   "started_at": "2026-12-05T18:00:32.753Z",
   "timezone": "Asia/Dubai",
   "scan": {
@@ -216,5 +216,17 @@
       "remaining_to_site_limit_bytes": 947172806,
       "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
     }
+  },
+  "completed_at": "2026-12-05T18:11:41.196055+00:00",
+  "deployment": {
+    "status": "built_and_verified",
+    "commit": "fde264da0c5881672f07ef6b78efbf0f32c5a55b",
+    "workflow_run_id": 47551958816,
+    "pages_built_at": "2026-12-05T18:09:43Z",
+    "workflow_confirmed_at": "2026-12-05T18:10:13.193048+00:00",
+    "workflow_status_method": "Existing authenticated GitHub CLI; exact head verified",
+    "verified_at": "2026-12-05T18:11:41.196055+00:00",
+    "checked": 428,
+    "passed": 428
   }
 }
