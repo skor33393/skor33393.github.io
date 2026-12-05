@@ -1,0 +1,220 @@
+{
+  "run_id": "2026-12-05-2200",
+  "status": "deployment_pending",
+  "started_at": "2026-12-05T18:00:32.753Z",
+  "timezone": "Asia/Dubai",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since previous complete scan",
+      "Past7days November29–December5",
+      "Expanded30days November6–December5; cached November evidence with exact date unknown for winter-staples question"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "December date-constrained searches mostly irrelevant; recency-filter searches often returned old posts. Actual publication dates checked where exposed.",
+    "Reddit new feeds are cached two weeks to one month old; current engagement unavailable. Winter question original text accessible, exact timestamp unknown. Pessary question indexed only.",
+    "Quora pelvic-floor search inaccessible; color-analysis search robots-blocked; no bypass.",
+    "Actual Google automated-traffic challenge and Trends429; stopped. No PAA or qualifying Rising/Top queries observed."
+  ],
+  "google_trends": {
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "observed_at": "2026-12-05T18:01:22.051Z",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "status": "rate_limited",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "observed_at": "2026-12-05T18:01:23.392Z",
+    "status": "automated_traffic_challenge",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-05-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-05-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 0,
+      "unfilled": 4
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Eight slots unfilled: remaining questions already covered, older than usable window, irrelevant or lacking verifiable new value. One new Stylist article and one Pelvic update; incoming links do not count toward quota."
+  },
+  "review_status": "No clinician engaged; no independent review claim; draft diary private.",
+  "notification": {
+    "channel": "existing_chat",
+    "telegram": "Confirmed destination; notify after live verification."
+  },
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "winter-outfits-indoors-and-outdoors",
+      "outcome": "new",
+      "question": "Which winter wardrobe staples are comfortable and useful?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xxva0c/what_are_your_favorite_winter_staples/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "observed_at": "2026-12-05T18:07:35.134753+00:00",
+      "votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original cached question accessible; crawl labeled two weeks ago and relative post label1d. Exact publication date and votes/comment totals unavailable. Feed context contains November16–17 entries; this is context, not a verified timestamp.",
+      "question_form": "Original question generalized into an editorial reader decision; no photos or private case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/winter-outfits-indoors-and-outdoors/",
+      "brief": {
+        "reader_decision": "Choose useful winter additions by testing the outfit indoors and outdoors.",
+        "overlap_decision": "Existing coat and hat guides cover individual items; new task is planning removable layers across daily settings.",
+        "original_resource": "Original three-stage outfit illustration, try-on exercise and shopping-gap table.",
+        "app_role": "Palette and color-combination ideas after the functional layering and fit checks."
+      },
+      "selection_reason": "Uncovered useful task after existing-intent review. Latest searches largely returned unrelated or already-covered questions; expanded to usable November cached evidence. Unknown attention and dates not imputed; no claim of internet-wide popularity."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-exercises-with-pessary",
+      "outcome": "updated",
+      "question": "Can using a pessary for a year support exercise and mean I no longer need it?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y5n5b7/pessary_question/",
+      "platform": "Reddit",
+      "posted_date": "2026-11-26",
+      "observed_at": "2026-12-05T18:07:35.134753+00:00",
+      "votes": 6,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed post +6, publishedNovember26; direct original open unavailable. Current votes and total comments unknown.",
+      "question_form": "Original question generalized into an editorial reader decision; no photos or private case details reused.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/",
+      "brief": {
+        "reader_decision": "Set review expectations without assuming a fixed treatment duration or cure.",
+        "overlap_decision": "Existing pessary article owns the task; add time-horizon and review discussion rather than a duplicate page.",
+        "original_resource": "Four-question review table separating function, exercise, duration decisions and device care.",
+        "app_role": "Suitable clinician-agreed strengthening only; no prediction of recovery or device removal."
+      },
+      "selection_reason": "Uncovered useful task after existing-intent review. Latest searches largely returned unrelated or already-covered questions; expanded to usable November cached evidence. Unknown attention and dates not imputed; no claim of internet-wide popularity."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y91m80/desperate_to_run_move_again/",
+      "topic": "Returning to exercise with persistent prolapse symptoms",
+      "posted_date": null,
+      "votes": null,
+      "reason": "Previously evaluated December3; existing running guide and prolapse activity-goal section cover the decision."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y453ql/grade_2_cystocele_diagnosis_9_weeks_postpartum/",
+      "topic": "New postpartum diagnosis and support options",
+      "posted_date": "2026-11-24",
+      "votes": 9,
+      "reason": "Already evaluated November26 and30; existing follow-up and postpartum guidance answer the next-step questions."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xpltge/needing_encouragement/",
+      "topic": "Persistent symptoms despite several treatment attempts",
+      "posted_date": "2026-11-06",
+      "votes": 7,
+      "reason": "Covered by reassessment and symptom-led activity guidance; anecdotes do not establish a new treatment recommendation."
+    },
+    {
+      "url": "https://www.reddit.com/r/WomensPelvicHealth/comments/1xcrlep/pelvic_floor_and_periods/",
+      "topic": "Painful periods and pelvic floor tension",
+      "posted_date": "2026-10-22",
+      "votes": 2,
+      "reason": "Outside expanded30day publication window; existing painful-periods guide covers intent. Later replies do not make a fresh question."
+    },
+    {
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1uklbmm/which_blush_is_best/",
+      "topic": "Choosing among blush colors",
+      "posted_date": "2026-07-01",
+      "votes": 19,
+      "reason": "Old question despite recency-filter search. Do not infer season or product performance from unseen face photos."
+    },
+    {
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1gbk5is/can_we_talk_about_scarves_whats_in_and_whats_not/",
+      "topic": "Which scarves are fashionable?",
+      "posted_date": "2024-10-25",
+      "votes": 100,
+      "reason": "High historical attention but outside usable window; cannot present as current trend evidence."
+    },
+    {
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1xyhlb0/hair_makeup_skincare_fitness_and_fragrance_thread/",
+      "topic": "Party hairstyles for fine hair",
+      "posted_date": "2026-11-17",
+      "votes": null,
+      "reason": "Specific hairstyle selection requires more reliable styling evidence and has a weaker verified app role; existing hair-accessory guide covers adjacent decisions."
+    },
+    {
+      "topic": "Cached color-analysis new feed: repeated conflicting seasonal assessments",
+      "reason": "Existing season comparisons, photo setup and professional-analysis comparison already cover these decisions; do not manufacture another typing answer."
+    },
+    {
+      "topic": "Cached fashion new feed: work party attire, style quizzes and long-torso tops",
+      "reason": "Already covered in recent November and December3 articles."
+    },
+    {
+      "topic": "2025 prolapse surgery exercise restrictions and 2022 exercise anecdotes",
+      "reason": "Outside30day window and cannot establish individual postoperative clearance."
+    },
+    {
+      "topic": "Date-constrained December searches returning Reddit business/developer pages or unrelated communities",
+      "reason": "Irrelevant discovery results; not question demand or search volume."
+    }
+  ],
+  "validation": {
+    "builds": "passed",
+    "pelvic_pages": 51,
+    "stylist_pages": 109,
+    "metadata_links_sitemaps": "passed",
+    "analytics_consent_tests": "passed_both_apps",
+    "city_checks": "passed_34_city_pages_no_duplicate_body_paragraphs",
+    "desktop_mobile_layouts": "passed_4_page_viewports",
+    "private_report": "historical_labels_and_charts_verified",
+    "protected_files_unchanged": 199,
+    "original_publication_dates_preserved": 145,
+    "new_image_bytes": 56338,
+    "responsive_variants": [
+      400,
+      800
+    ],
+    "capacity": {
+      "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+      "working_file_bytes": 52827194,
+      "git_object_bytes": 90399744,
+      "published_site_limit_bytes": 1000000000,
+      "illustration_stop_threshold_bytes": 800000000,
+      "can_add_illustrations": true,
+      "remaining_to_site_limit_bytes": 947172806,
+      "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+    }
+  }
+}

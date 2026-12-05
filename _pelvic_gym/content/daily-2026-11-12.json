@@ -24,6 +24,11 @@
         "html": "<p>Not automatically. <a href=\"https://www.whittington.nhs.uk/mini-apps/leaflet/?id=602\">Whittington Health’s prolapse leaflet says pelvic floor exercises can be done with a pessary in place</a>. Follow the instructions for your own device and care plan rather than creating a new removal routine because you are about to exercise.</p><p>If a physiotherapist prescribed exercises before you were fitted, tell them about the pessary and ask whether any instructions need changing. If you received the pessary without an exercise assessment, ask whether training is suitable for you and who can check your technique.</p><p>The permission to exercise with a device in place does not establish the number of repetitions, the strength of the effort or which other activities are suitable for you. Those are separate decisions.</p>"
       },
       {
+        "id": "how-long",
+        "title": "Will I only need the pessary for a year?",
+        "html": "<p>A planned review after a period of use is different from a promise that the pessary will no longer be needed. <a href=\"https://www.nice.org.uk/guidance/ng210/chapter/Recommendations\">NICE’s published pessary recommendations</a> explain that prolapse symptom relief from a pessary depends on it being in place; symptoms return when that support is removed. The guidance also says a pessary may not help every urinary or bowel symptom. Feeling better while wearing it does not establish a permanent change to the prolapse.</p><p><a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/\">RCOG describes treatment as a choice based on symptoms and individual circumstances</a>. Instead of choosing a fixed deadline yourself, agree what a review should assess. You can keep the wish to exercise more comfortably as a goal without turning it into a guaranteed date for stopping the device.</p><table><thead><tr><th>Question for the review</th><th>Useful information to bring</th></tr></thead><tbody><tr><td>Is the pessary helping the activity we chose?</td><td>A brief description of the activity, comfort and any continuing symptoms.</td></tr><tr><td>Is the exercise plan still appropriate?</td><td>What you practice, whether you can release comfortably and any symptoms during or afterward.</td></tr><tr><td>What would guide a change in pessary use?</td><td>Your goals and questions about continuing, changing or stopping it; ask who should supervise any change.</td></tr><tr><td>When is the next device-care check?</td><td>The written care schedule and the contact for earlier concerns.</td></tr></tbody></table><p>A useful opening is: “I hoped to use it while rebuilding confidence with activity. What would you check before deciding whether my plan should change?” Do not skip scheduled device care while waiting for an exercise milestone, or remove the pessary just to test a prediction unless your care team has taught and advised that approach.</p><p>Keep the device’s job and the workout’s job separate. Pelvic Gym can support an agreed strengthening routine when suitable. It cannot predict when you will no longer need support, assess healing or set a pessary-removal schedule. New pain, bleeding or emptying difficulty belongs with the fitting service or appropriate medical care, as described below.</p>"
+      },
+      {
         "id": "intimacy",
         "title": "Can the pessary stay in during sex?",
         "html": "<p>The answer depends on the device you were fitted with. Do not transfer advice about one shape to another. <a href=\"https://www.ouh.nhs.uk/patient-guide/leaflets/files/95514pessary.pdf\">Oxford University Hospitals’ pessary leaflet</a> explains that vaginal intercourse can be possible with a ring pessary, while a shelf pessary is not compatible with vaginal intercourse while in place. It also describes teaching some people to remove and replace a ring pessary themselves. Do not assume a shelf or another device can be removed at home. Your own clinician should confirm what applies to your device and circumstances.</p><p>If you were given a brief “yes” but still do not understand the instructions, ask for clarification before experimenting with removal or orientation. You can use this message:</p><blockquote><p>Could you confirm the name and type of my pessary, whether it can remain in during vaginal intercourse, and whether I should be taught to remove and replace it? I also need to know whom to contact if it becomes uncomfortable or falls out.</p></blockquote><p>Bring the device information or appointment paperwork if you have it. Ask the clinic to demonstrate any self-management it recommends and check that you can do it comfortably. Written instructions should match the fitted device; another person’s removal schedule or online demonstration may not.</p><p>Pain is not something to push through to test whether a device fits. Contact the fitting service about discomfort, repeated slipping or unclear instructions, using the <a href=\"#symptom-review\">symptom-review guidance below</a> for problems needing prompt care. Pelvic Gym cannot check a pessary’s position, teach its insertion or replace that clinical advice. Its role remains an agreed strengthening routine when that is suitable.</p>"
@@ -70,6 +75,10 @@
       {
         "title": "Oxford University Hospitals: Vaginal pessary",
         "url": "https://www.ouh.nhs.uk/patient-guide/leaflets/files/95514pessary.pdf"
+      },
+      {
+        "title": "NICE NG210: Pessaries for symptomatic pelvic organ prolapse",
+        "url": "https://www.nice.org.uk/guidance/ng210/chapter/Recommendations"
       }
     ],
     "related": [
@@ -80,7 +89,7 @@
     "cta": "assessment",
     "keyword": "Can I do pelvic floor exercises with a pessary?",
     "datePublished": "2026-11-12",
-    "dateModified": "2026-11-27",
+    "dateModified": "2026-12-05",
     "sourcesChecked": "2026-11-12",
     "illustration": {
       "src": "/pelvic_gym/assets/illustrations/pelvic-floor-exercises-with-pessary.webp",
@@ -88,6 +97,6 @@
       "height": 800,
       "alt": "A woman discussing a calendar and care plan with a clinician, with a simple ring pessary on a tray."
     },
-    "sourceCheckNote": " The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged."
+    "sourceCheckNote": " The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged. The duration-and-review section was added December 5, 2026 using published NICE NG210 recommendations available in the official indexed text and RCOG patient information. The original review questions do not prescribe a stopping date; earlier source checks remain unchanged."
   }
 ]

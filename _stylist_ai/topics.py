@@ -23,6 +23,7 @@ TOPICS = [
                 ('Choose yarn for a sweater', 'choose-yarn-color-for-sweater'),
                 ('Plan a warm-weather date outfit', 'hot-weather-date-night-outfits'),
                 ('Compare winter coat colors', 'choose-winter-coat-color'),
+                ('Build winter outfits for indoors too', 'winter-outfits-indoors-and-outdoors'),
                 ('Choose tights for a dress', 'choose-tights-color'),
                 ('Keep personal style at the office', 'personal-style-casual-office'),
                 ('Choose shoes for a walking commute', 'comfortable-alternatives-to-sneakers'),
