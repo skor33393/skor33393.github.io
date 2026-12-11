@@ -34,7 +34,7 @@
     "2026-12-03-2200": "completed",
     "2026-12-04-2200": "completed",
     "2026-12-05-2200": "completed",
-    "2026-12-11-2200": "in_progress"
+    "2026-12-11-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -870,6 +870,41 @@
         "run_id": "2026-12-05-2200",
         "status": "new",
         "verified_at": "2026-12-05T18:11:41.196055+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yf7qn2/fabric_texture/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/unexpected-outfit-color-combinations/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/how-to-find-colorful-clothes/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-tights-color/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/style-bright-maxi-dress/",
+        "run_id": "2026-12-11-2200",
+        "status": "new",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1586,6 +1621,20 @@
         "run_id": "2026-12-05-2200",
         "status": "updated",
         "verified_at": "2026-12-05T18:11:41.196055+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ybxs1s/just_found_out_i_have_3_prolapseswhat_to_do/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ye9gl2/sudden_prolapseneed_encouragement/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/support-someone-with-pelvic-organ-prolapse/",
+        "run_id": "2026-12-11-2200",
+        "status": "updated",
+        "verified_at": "2026-12-11T21:25:47.981509+00:00"
       }
     ]
   },
