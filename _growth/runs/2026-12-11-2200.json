@@ -1,0 +1,359 @@
+{
+  "run_id": "2026-12-11-2200",
+  "status": "in_progress",
+  "started_at": "2026-12-11T21:08:09.332Z",
+  "timezone": "Asia/Dubai",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since previous complete scan",
+      "Freshest usable past7days December5–11; expanded30days November12–December11 for health follow-up"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Public discovery and original cached pages used; current engagement totals unavailable. Thread totals kept distinct from individual question scores.",
+    "Quora original search pages inaccessible for both niches.",
+    "Actual Google unusual-traffic challenge; no People also ask observed. Official Trends429; stopped without alternate endpoints or bypass.",
+    "Several date-filtered searches returned old or irrelevant results. Actual publication dates checked where exposed; no internet-wide popularity or search-volume claim."
+  ],
+  "google_trends": {
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "observed_at": "2026-12-11T21:10:09.577Z",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "status": "rate_limited",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "observed_at": "2026-12-11T21:10:11.533Z",
+    "status": "automated_traffic_challenge",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-11-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-11-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 2,
+      "unfilled": 3
+    },
+    "note": "Three health slots unfilled: further usable candidates duplicate existing answers, are old, or require specialist treatment decisions outside verified app scope. Two supporting incoming-link edits do not count toward quota."
+  },
+  "review_status": "No clinician engaged; no independent review claim; draft diary private.",
+  "notification": {
+    "channel": "existing_chat",
+    "telegram": "Confirmed destination; notify after live verification."
+  },
+  "scheduled_for": "2026-12-11T22:00:00+04:00",
+  "actual_publication_date": "2026-12-12",
+  "late_execution": true,
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "hate-your-color-season-palette",
+      "outcome": "updated",
+      "question": "How can I keep wearing black when a seasonal palette recommends other colors?",
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yf7qn2/fabric_texture/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-07",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": 25,
+      "thread_votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed original +25; direct page unavailable. Feed and indexed text accessible. Editorial question derived from a discussion, not a literal posted question.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+      "brief": {
+        "reader_decision": "Choose a texture change without abandoning a preferred black wardrobe.",
+        "overlap_decision": "Existing palette-preference page owns the decision.",
+        "original_resource": "Three-version black outfit comparison with one surface changed.",
+        "app_role": "Optional color ideas only if the reader wants an accent."
+      },
+      "selection_reason": "Highest visible original-post attention among the selected recent style topics; independent of thread totals."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "unexpected-outfit-color-combinations",
+      "outcome": "updated",
+      "question": "What can I wear with a cobalt bag besides black, white and gray?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-05",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": null,
+      "thread_votes": 6,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original cached thread contains the specific bag question and replies; thread indexed +6 is not the question score. Question score and current comment total unknown.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/unexpected-outfit-color-combinations/",
+      "brief": {
+        "reader_decision": "Build a complete outfit around a fixed blue accessory.",
+        "overlap_decision": "Existing color-combinations page includes cobalt/brown briefly; expand into a practical three-outfit resource.",
+        "original_resource": "Warm-neutral, related-blue and green-dress outfit table.",
+        "app_role": "Suggest a color partner to test with existing clothes."
+      },
+      "selection_reason": "Concrete unanswered next step within a recent accessible question; no stock or brand recommendation needed."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "how-to-find-colorful-clothes",
+      "outcome": "updated",
+      "question": "How can I find a colorful patterned sweater in cotton rather than the fabric in my reference?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-05",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": null,
+      "thread_votes": 6,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original cached thread contains a cotton-versus-polyester shopping question and replies; thread indexed +6, individual attention unknown.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/how-to-find-colorful-clothes/",
+      "brief": {
+        "reader_decision": "Keep a fabric requirement while broadening visual search terms.",
+        "overlap_decision": "Existing colorful-shopping guide owns intent; add fabric-first workflow.",
+        "original_resource": "Essential-versus-flexible search and label-check table.",
+        "app_role": "Explore color pairing after composition and fit checks."
+      },
+      "selection_reason": "Specific purchase constraint with clear primary labeling evidence; no unverified retailer inventory."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-tights-color",
+      "outcome": "updated",
+      "question": "Do I need socks or different tights with chunky boots and a midi skirt?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-08",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": null,
+      "thread_votes": 7,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Cached original thread includes exact ankle-coverage question and reply; thread indexed +7, individual votes and current total unknown.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-tights-color/",
+      "brief": {
+        "reader_decision": "Separate warmth and footwear fit from ankle color transitions.",
+        "overlap_decision": "Existing tights guide owns decision; extend boots/midi-skirt use case.",
+        "original_resource": "Three-situation fit and coverage table plus navy/charcoal/burgundy comparison.",
+        "app_role": "Shortlist an accent; no warmth or fit assessment."
+      },
+      "selection_reason": "Fresh practical wardrobe task distinct from fabric shopping and bag colors."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "style-bright-maxi-dress",
+      "outcome": "new",
+      "question": "How can I finish an outfit around a bright loose maxi dress?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-08",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": null,
+      "thread_votes": 7,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Cached original contains bright-blue long-dress styling question and several replies. Thread indexed +7; selected comment score unavailable. Personal details excluded.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/style-bright-maxi-dress/",
+      "brief": {
+        "reader_decision": "Choose accessories, a layer or an optional belt without hiding a dress.",
+        "overlap_decision": "Loose-trouser, shoe and sweater guides are adjacent; none owns the complete bright long-dress decision.",
+        "original_resource": "Original three-outfit illustration, belt/fit checks and practical outfit record.",
+        "app_role": "Provide candidate colors to compare, not fit or body judgments."
+      },
+      "selection_reason": "A distinct useful task with an accessible recent question and strong visual explanation."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-exercises-with-pessary",
+      "outcome": "updated",
+      "question": "What should I discuss and check at my first pessary fitting?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ybxs1s/just_found_out_i_have_3_prolapseswhat_to_do/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-03",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": 9,
+      "thread_votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Original cached question accessible; indexed original +9 with multiple replies including +12. Current totals unavailable. No personal history, quoted surgery percentages or unverified advice reused.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/",
+      "brief": {
+        "reader_decision": "Leave a first fitting with comfort, bladder-function and follow-up questions resolved.",
+        "overlap_decision": "Existing pessary article owns intent; add first-visit-specific checks rather than another page.",
+        "original_resource": "Four-point appointment question table based on OUH fitting information.",
+        "app_role": "Suitable clinician-agreed exercise practice only; no device fitting."
+      },
+      "selection_reason": "Recent question with visible attention and a concrete gap in existing appointment guidance."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "support-someone-with-pelvic-organ-prolapse",
+      "outcome": "updated",
+      "question": "How can I respond supportively when a new prolapse diagnosis feels upsetting or embarrassing?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ye9gl2/sudden_prolapseneed_encouragement/",
+      "platform": "Reddit",
+      "posted_date": "2026-12-06",
+      "observed_at": "2026-12-11T21:17:15.610889+00:00",
+      "votes": 10,
+      "thread_votes": null,
+      "comments": null,
+      "live_votes": null,
+      "engagement_provenance": "Indexed original +10, replies visible including +6; direct original unavailable. General emotional-support intent only; personal clinical history not reused.",
+      "question_form": "Editorially phrased reader task; not a quotation, diagnosis or reuse of personal case details.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/support-someone-with-pelvic-organ-prolapse/",
+      "brief": {
+        "reader_decision": "Choose a supportive response without taking over treatment decisions.",
+        "overlap_decision": "Existing supporter guide owns intent; add new-diagnosis conversation examples.",
+        "original_resource": "Three response scripts, privacy boundaries and separation of reassurance from assessment.",
+        "app_role": "Optional support later for a wanted, agreed routine; no treatment for distress."
+      },
+      "selection_reason": "Recent visible support need; useful original resource without making a new clinical treatment claim."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic": "Pessary discomfort and sex questions in early December",
+      "reason": "Current pessary guide already covers pain, slipping, emptying, device-specific sex guidance and care; no separate duplicate page."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y5n5b7/pessary_question/",
+      "posted_date": "2026-11-26",
+      "topic": "Stopping pessary use after one year",
+      "reason": "Substantially addressed December5; newer replies do not create a new publication."
+    },
+    {
+      "url": "https://www.reddit.com/r/eds/comments/1yc2xcj/hypermobility_and_prolapse_and_pelvic_floor/",
+      "posted_date": "2026-12-03",
+      "votes": 4,
+      "reason": "Specialist hypermobility and treatment decisions; no verified distinct app-led benefit or reviewed clinical resource to add today."
+    },
+    {
+      "topic": "December3 surgery-versus-nonsurgical treatment percentages",
+      "reason": "Existing prolapse guide already explains outcome definitions, recurrence and alternatives. Anecdotal percentages not republished."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/184u7ky/for_those_of_you_who_have_cured_or_mostly_cured_a/",
+      "posted_date": "2023-11-27",
+      "votes": 70,
+      "reason": "Old despite recency discovery; anecdotes cannot establish treatment."
+    },
+    {
+      "topic": "March2026 urgency and older urgency posts",
+      "reason": "Outside30day window and existing urinary-urgency guide covers next steps."
+    },
+    {
+      "topic": "December5 graduation boots and petticoat length",
+      "reason": "Weaker verified app role or requires more specific garment context; selected tasks provide clearer color-related value."
+    },
+    {
+      "topic": "December8 office holiday-party outfits",
+      "reason": "Existing party guide already covers formality, coverage and small outfit changes."
+    },
+    {
+      "topic": "December8 product quality, exact swimwear sizing and image-only top/shoe questions",
+      "reason": "Cannot establish stock, fit or product quality without verified evidence; no fabricated recommendation."
+    },
+    {
+      "url": "https://www.reddit.com/r/DressForYourBody/comments/zerbrf/advice_for_wearing_black_as_a_soft_autumn/",
+      "posted_date": "2022-12-07",
+      "votes": 25,
+      "reason": "Old; select current December7 2026 discussion instead."
+    }
+  ],
+  "recovery_note": "Workspace access restored. December7 blocked attempt remains incomplete and does not count as this batch; no pending deployment existed.",
+  "validation": {
+    "status": "passed",
+    "builds": [
+      "Pelvic Gym",
+      "Stylist AI"
+    ],
+    "automated": [
+      "article and sitemap validators",
+      "JavaScript syntax",
+      "analytics consent regressions",
+      "city guide inclusion and duplication checks",
+      "git diff --check"
+    ],
+    "browser": {
+      "viewports": [
+        390,
+        1440
+      ],
+      "selected_articles": 7,
+      "page_viewport_checks": 14,
+      "image_loading": "passed",
+      "overflow": "none",
+      "official_badges": "present",
+      "smart_app_metadata": "present",
+      "forum_mentions": "none"
+    },
+    "preservation": {
+      "protected_files": 199,
+      "existing_articles": 146,
+      "failures": []
+    },
+    "private_report": {
+      "charts_loaded": true,
+      "historical_label_present": true,
+      "overflow": false
+    }
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 53035575,
+    "git_object_bytes": 90825728,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 946964425,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "illustration": {
+    "slug": "style-bright-maxi-dress",
+    "mode": "built-in image_gen",
+    "production_bytes": 84258,
+    "responsive_variants": [
+      400,
+      800
+    ],
+    "master_outside_publishing_repository": true,
+    "layout_inspected": true
+  }
+}

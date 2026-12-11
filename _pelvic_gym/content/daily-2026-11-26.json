@@ -7,8 +7,8 @@
     "category": "Everyday habits",
     "excerpt": "Offer useful help with daily tasks and appointments while keeping the person in charge of their care.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
-    "sourcesChecked": "2026-11-26",
+    "dateModified": "2026-12-12",
+    "sourcesChecked": "2026-12-12",
     "quickAnswer": "Ask what kind of help the person wants, then offer something specific: a household task, transport, appointment notes or simply time to listen. Let them lead decisions about treatment and information sharing. Encourage a clinical review of new or changing symptoms instead of prescribing exercises or comparing their recovery with someone else’s.",
     "takeaways": [
       "Offer a concrete task and an easy way to decline.",
@@ -20,6 +20,11 @@
         "id": "ask-first",
         "title": "Start by asking what support would feel useful",
         "html": "<p>A parent, partner or friend may want practical help, reassurance, privacy or a break from discussing symptoms. Ask before choosing for them. “Would it help if I took care of the shopping, came to the appointment, or just listened?” gives them a few real options without requiring a long explanation.</p><p>Accept a no. You can offer again at an agreed time without turning every conversation into a progress check. Avoid asking for intimate details to prove the problem is serious enough for support. The person can tell you what they need without describing an examination or sharing photographs.</p><p>Try reflecting the difficulty they describe: “That sounds frustrating. Which part of tomorrow would be easiest for me to take off your list?” This acknowledges the problem and makes the next action manageable.</p>"
+      },
+      {
+        "id": "new-diagnosis",
+        "title": "What can I say when a new diagnosis leaves them feeling ashamed?",
+        "html": "<p>Listen to the feeling before suggesting a treatment. You do not need to debate their description of their body or promise that everything will return to how it was. A response can be simple: “I'm sorry this feels so upsetting. You don't have to make every decision today. Would you like me to listen or help with one practical next step?”</p><p>Use the person's own language and ask what they want shared. They may welcome reassurance from a partner while wanting privacy from other relatives. A diagnosis does not create permission to discuss their symptoms, sex life or treatment choices with others.</p><table><thead><tr><th>If they say…</th><th>An optional response</th></tr></thead><tbody><tr><td>“I'm embarrassed to talk about it.”</td><td>“You can tell me as much or as little as you want. Would help arranging an appointment be useful?”</td></tr><tr><td>“Everyone is telling me which treatment to choose.”</td><td>“We can write down your questions for the clinician. I won't choose for you.”</td></tr><tr><td>“I don't want another conversation about symptoms today.”</td><td>“Okay. We can do something else, and you can tell me when you want to talk.”</td></tr></tbody></table><p>These are conversation suggestions, not a treatment for distress. If worry is affecting everyday life, offer help telling their healthcare professional how they are feeling. For new physical symptoms, the <a href=\"https://www.nhs.uk/conditions/pelvic-organ-prolapse/\">NHS recommends medical assessment</a>; reassurance from a friend does not replace that visit.</p><p>Keep exercise suggestions out of the first response unless the person asks. A reminder to download an app or do more repetitions may miss the help they wanted. If they later want support with a clinician-agreed routine, discuss that separately and let them decide whether an app is useful.</p>"
       },
       {
         "id": "practical-help",
@@ -83,7 +88,7 @@
     "cta": "assessment",
     "keyword": "how to support someone with pelvic organ prolapse",
     "researchNote": "Family/supporter task; personal case details excluded. Practical help menu and example conversations are original editorial resources. No independent clinician review is claimed.",
-    "sourceCheckNote": "Clinical statements checked against the linked NHS, RCOG and NIDDK sources on November 26, 2026. The support menu is practical editorial guidance, not an individualized treatment plan.",
+    "sourceCheckNote": "The added conversation resource is original practical guidance, not psychotherapy. NHS advice to seek assessment for prolapse symptoms was checked December 12, 2026. No clinician review is claimed.",
     "illustration": {
       "src": "/pelvic_gym/assets/illustrations/support-someone-with-pelvic-organ-prolapse.webp",
       "width": 1200,

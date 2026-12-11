@@ -5,7 +5,7 @@
   "description": "Struggling to find colorful clothes in shapes you like? Use better shade searches, garment details and outfit checks to find bright pieces you will actually wear.",
   "category": "Shopping",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-10-26",
+  "dateModified": "2026-12-12",
   "sortOrder": 7,
   "excerpt": "Search for the color and the garment you want. A bright item is only useful if you like wearing it.",
   "quickAnswer": "Search by shade, garment and cut together instead of browsing a broad “colorful clothing” category. Try several shade names, inspect the actual fabric, and check the piece with your existing outfits. If current collections do not offer your combination of color and shape, saved searches and secondhand listings can widen the search without forcing a compromise.",
@@ -19,6 +19,11 @@
       "id": "search-language",
       "title": "Use a small set of shade and garment searches",
       "html": "<p>Retailers use different names for similar colors. Search one broad family, one common shade and one nearby alternative. For a purple cardigan, try purple, lilac and violet separately; for a strong blue skirt, try blue, cobalt and royal blue.</p><ul><li>“cobalt midi skirt pockets cotton”</li><li>“lilac cardigan cropped wool”</li><li>“red wide leg trousers high waist”</li><li>“green wrap dress sleeves”</li></ul><p>Adapt those examples to your own requirements. Overly specific wording can hide useful results, so remove one optional detail if the search is empty. On a shop’s website, check both the color filter and individual product color options: the main product photograph may show only one version.</p>"
+    },
+    {
+      "id": "fabric-first",
+      "title": "What if I want the colorful design in a different fabric?",
+      "html": "<p>Keep the fabric requirement separate from the visual reference. A sweater photograph can help you describe a neckline, sleeve or pattern, but it cannot establish the fiber composition. If cotton is essential to you, make that the first filter rather than the last detail you check.</p><p>The <a href=\"https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling\">US Federal Trade Commission explains that most textile and wool products carry fiber-content labels</a>. Read the composition for the specific garment and color you are considering. On a resale listing, ask for a clear label photo when the description is incomplete. A name such as “cotton feel” is not a substitute for the composition you need.</p><table><thead><tr><th>Keep fixed</th><th>Try different search wording</th><th>Check before buying</th></tr></thead><tbody><tr><td>Your required fiber composition</td><td>“cotton patterned sweater” or “cotton multicolor knit”</td><td>The listed fibers and percentages, rather than the product title alone</td></tr><tr><td>The neckline you enjoy</td><td>“wide neck,” “boat neck” or “off shoulder,” according to the actual shape</td><td>Whether the neckline stays where you want when you move</td></tr><tr><td>The color direction</td><td>“abstract,” “geometric,” “striped” or the two main colors</td><td>Whether the pattern and colors work with a bottom you own</td></tr></tbody></table><p>Broaden one optional detail at a time. You might accept a different pattern while keeping cotton and a wide neckline; you might prefer to wait if all three are essential. Do not assume a different fiber will reproduce the reference garment's texture or drape. Check the real item, its care instructions and the seller's return conditions.</p><p>Use Stylist AI to explore the color pairing once a garment meets your fabric and fit requirements. It cannot verify a seller's fiber claim or tell you how a knit will feel against your skin.</p>"
     },
     {
       "id": "where-to-look",
@@ -50,13 +55,17 @@
     {
       "title": "Adobe: White balance and photographed color",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "FTC: Apparel and labeling",
+      "url": "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling"
     }
   ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
   "ctaTitle": "Take your palette shopping.",
   "ctaText": "Explore your suggested colors in Stylist AI and use its camera-based color comparison as one reference when checking a garment in person.",
   "keyword": "how to find colorful clothes beyond basic t-shirts",
-  "sourcesChecked": "2026-10-26",
+  "sourcesChecked": "2026-12-12",
   "illustration": {
     "src": "/stylist_ai/blog/assets/illustrations/how-to-find-colorful-clothes.webp",
     "width": 1200,

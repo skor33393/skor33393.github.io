@@ -19,6 +19,11 @@
         "html": "<p><a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/\">RCOG describes a vaginal support pessary</a> as a plastic or silicone device that helps support the pelvic organs. A clinician selects a suitable type and size; finding a comfortable fit can take more than one attempt.</p><p>A muscle-training plan has a different purpose. You practise an action selected for your needs, while a pessary provides support while it is in place. Do not treat the device as a weight to squeeze harder around, or use its presence as proof that your contraction technique is correct.</p><p>Our <a href=\"/pelvic_gym/articles/kegel-weights-and-trainers/\">guide to pelvic floor devices</a> explains why support, resistance, stimulation and feedback should not be treated as interchangeable.</p>"
       },
       {
+        "id": "first-fitting",
+        "title": "What should I check at my first pessary fitting?",
+        "html": "<p>Make the first visit about comfort and everyday function as well as choosing a device. <a href=\"https://www.ouh.nhs.uk/media/feqdfy21/95514pessary.pdf\">Oxford University Hospitals' pessary leaflet</a> describes a clinical examination, sometimes more than one fitting attempt, and a check that the person can walk around and pass urine with the pessary in place. It says a properly fitted pessary should not cause pain. Your service should explain its own process and follow-up arrangements.</p><p>You can take this short question list to the appointment:</p><table><thead><tr><th>Before leaving</th><th>Ask or tell the fitting clinician</th></tr></thead><tbody><tr><td>Comfort during the visit</td><td>“This feels comfortable,” or describe any pain rather than assuming you should tolerate it.</td></tr><tr><td>Movement and bladder function</td><td>“How will we check that it stays in place during ordinary movement and that I can pass urine?”</td></tr><tr><td>Written device details</td><td>“Please write down the type, size, care instructions and who manages removal.”</td></tr><tr><td>What happens next</td><td>“Who should I contact if it slips, hurts or does not help, and when is the review?”</td></tr></tbody></table><p>The purpose is to leave with a plan you understand, not to decide the fit yourself. If the first option is unsuitable, ask what another fitting would involve. Do not change the size, insert an improvised substitute or add stronger contractions to keep it in place.</p><p>An exercise plan is a separate part of care. Ask whether your existing routine remains appropriate and which symptoms should make you pause and seek advice. Pelvic Gym can support suitable, agreed strengthening practice; it cannot perform the fitting or assess the response. Use the <a href=\"#symptom-review\">symptom guidance below</a> if problems develop after the appointment.</p>"
+      },
+      {
         "id": "exercise-in-place",
         "title": "Must I remove it for every exercise session?",
         "html": "<p>Not automatically. <a href=\"https://www.whittington.nhs.uk/mini-apps/leaflet/?id=602\">Whittington Health’s prolapse leaflet says pelvic floor exercises can be done with a pessary in place</a>. Follow the instructions for your own device and care plan rather than creating a new removal routine because you are about to exercise.</p><p>If a physiotherapist prescribed exercises before you were fitted, tell them about the pessary and ask whether any instructions need changing. If you received the pessary without an exercise assessment, ask whether training is suitable for you and who can check your technique.</p><p>The permission to exercise with a device in place does not establish the number of repetitions, the strength of the effort or which other activities are suitable for you. Those are separate decisions.</p>"
@@ -79,6 +84,10 @@
       {
         "title": "NICE NG210: Pessaries for symptomatic pelvic organ prolapse",
         "url": "https://www.nice.org.uk/guidance/ng210/chapter/Recommendations"
+      },
+      {
+        "title": "Oxford University Hospitals: Vaginal pessary for prolapse",
+        "url": "https://www.ouh.nhs.uk/media/feqdfy21/95514pessary.pdf"
       }
     ],
     "related": [
@@ -89,14 +98,14 @@
     "cta": "assessment",
     "keyword": "Can I do pelvic floor exercises with a pessary?",
     "datePublished": "2026-11-12",
-    "dateModified": "2026-12-05",
-    "sourcesChecked": "2026-11-12",
+    "dateModified": "2026-12-12",
+    "sourcesChecked": "2026-12-12",
     "illustration": {
       "src": "/pelvic_gym/assets/illustrations/pelvic-floor-exercises-with-pessary.webp",
       "width": 1200,
       "height": 800,
       "alt": "A woman discussing a calendar and care plan with a clinician, with a simple ring pessary on a tray."
     },
-    "sourceCheckNote": " The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged. The duration-and-review section was added December 5, 2026 using published NICE NG210 recommendations available in the official indexed text and RCOG patient information. The original review questions do not prescribe a stopping date; earlier source checks remain unchanged."
+    "sourceCheckNote": "The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged. The duration-and-review section was added December 5, 2026 using published NICE NG210 recommendations available in the official indexed text and RCOG patient information. The original review questions do not prescribe a stopping date; earlier source checks remain unchanged. The new first-fitting section was checked against Oxford University Hospitals’ published pessary leaflet on December 12, 2026. The appointment questions are an original practical resource; no independent medical review is claimed. Earlier source-check scope is unchanged."
   }
 ]

@@ -5,7 +5,7 @@
   "description": "Want to wear more color? Try six unexpected outfit combinations, learn how to adjust their proportions, and test new pairings with clothes you already own.",
   "category": "Outfit ideas",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-10-26",
+  "dateModified": "2026-12-12",
   "sortOrder": 9,
   "excerpt": "You do not need a wardrobe full of statement pieces. Start with two colors and one outfit you already like.",
   "quickAnswer": "Try a familiar outfit with one new color partner: cobalt with chocolate, lavender with olive, or peach with burgundy. Keep the silhouette comfortable and change the amount of each color before deciding a pairing fails. A small accent is a useful first experiment, and enjoying the result matters more than following a formula.",
@@ -19,6 +19,11 @@
       "id": "six-pairings",
       "title": "Six pairings to explore",
       "html": "<ul><li><strong>Cobalt and chocolate:</strong> Try a cobalt shirt with brown trousers. For a smaller step, wear a blue bag with a brown jacket and denim.</li><li><strong>Lavender and olive:</strong> Put a lavender knit over an olive skirt, or add a lilac scarf to an olive overshirt. Compare a pale lavender with a deeper purple before choosing.</li><li><strong>Peach and burgundy:</strong> Try a peach blouse with burgundy trousers. If you prefer a dark outfit, use peach only in a scarf or small printed detail.</li><li><strong>Tomato red and pale blue:</strong> Start with a pale blue shirt and a red bag. A red cardigan over the same shirt makes the contrast a larger part of the outfit.</li><li><strong>Teal and rust:</strong> Try a teal dress with a rust cardigan, or a teal top above dark trousers with rust-colored shoes.</li><li><strong>Pink and forest green:</strong> Wear a pink shirt with a dark green skirt. To soften the overall effect, test a dusty pink instead of a vivid one.</li></ul><p>Color names are broad. A pair you dislike in one shop may appeal in a different depth, finish or fabric. Use these as directions to investigate, not exact matches to buy.</p>"
+    },
+    {
+      "id": "cobalt-bag",
+      "title": "How can I wear a cobalt bag beyond black, white and gray?",
+      "html": "<p>Start with the blue bag as the fixed item. Choose one outfit you already wear and change its color partner before adding new accessories. The bag does not need a matching shoe to belong in the outfit.</p><table><thead><tr><th>Direction</th><th>Outfit to try</th><th>Keep the test small</th></tr></thead><tbody><tr><td>Warm neutrals</td><td>Camel knit, brown trousers and the cobalt bag</td><td>Keep your brown shoes; compare the bag with the whole outfit.</td></tr><tr><td>Related blues</td><td>Pale blue shirt, dark denim and the cobalt bag</td><td>Notice whether you enjoy the three blues together without trying to match them.</td></tr><tr><td>Two clear colors</td><td>Forest-green dress, familiar neutral shoes and the cobalt bag</td><td>Leave other accessories simple while you decide whether you like the pairing.</td></tr></tbody></table><p>These are our outfit suggestions, not requirements from a season chart. If a combination seems too busy, keep the blue bag and reduce the second color to one garment. If the result feels too quiet, try a larger area of the partner color before buying a brighter bag.</p><p>A useful wardrobe note is “cobalt bag with camel and brown,” followed by the names of the actual pieces. That gives you an outfit to repeat. Stylist AI's color-combination ideas can help you find a second partner to test, while your existing shoes, comfort and plans for the day remain the starting point.</p>"
     },
     {
       "id": "proportions",
@@ -56,7 +61,7 @@
   "ctaTitle": "Try a new color partner.",
   "ctaText": "Explore color combinations in Stylist AI and use your suggested palette as another source of outfit ideas.",
   "keyword": "unexpected outfit color combinations: 6 ideas",
-  "sourcesChecked": "2026-10-26",
+  "sourcesChecked": "2026-12-12",
   "illustration": {
     "src": "/stylist_ai/blog/assets/illustrations/unexpected-outfit-color-combinations.webp",
     "width": 1200,

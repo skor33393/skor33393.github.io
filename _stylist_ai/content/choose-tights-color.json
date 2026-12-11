@@ -5,8 +5,8 @@
   "description": "Choose tights with your dress and shoes as a complete outfit. Compare black, charcoal and burgundy, then check coverage, fit and the hem-to-shoe transition.",
   "category": "Everyday style",
   "datePublished": "2026-11-12",
-  "dateModified": "2026-11-12",
-  "sourcesChecked": "2026-11-12",
+  "dateModified": "2026-12-12",
+  "sourcesChecked": "2026-12-12",
   "excerpt": "Choose tights with your dress and shoes as a complete outfit. Compare black, charcoal and burgundy, then check coverage, fit and the hem-to-shoe transition.",
   "quickAnswer": "Start with the shoes you will actually wear. Tights close to the shoe color create one possible continuous dark line; contrasting tights make the legs a more noticeable color block. Compare the dress, tights and shoes together, and choose the coverage and comfort the day requires.",
   "sections": [
@@ -34,6 +34,11 @@
       "id": "palette-check",
       "title": "Use a palette to narrow the choices",
       "html": "<p>Stylist AI’s palette and color-combination suggestions can help you shortlist a neutral and an accent to try with the dress. Compare the real garments together before deciding, especially when two retailers use different names for navy or burgundy.</p><p>Keep a useful outfit note: “Navy dress, black shoes, charcoal tights for a lighter leg color.” That is easier to reuse than remembering that a particular color is supposedly always correct for your season.</p>"
+    },
+    {
+      "id": "boots-and-midi-skirts",
+      "title": "How do tights and socks work with boots under a midi skirt?",
+      "html": "<p>Separate the color decision from the coverage decision. First put on the skirt, tights and boots you plan to wear. Check the gap above the boot while standing, walking and sitting: the hem may move, and the visible strip of legwear may be larger than it was on the hanger.</p><table><thead><tr><th>What you notice</th><th>A practical comparison</th><th>Then choose the color</th></tr></thead><tbody><tr><td>The gap feels cold</td><td>Compare a more suitable leg layer or a taller boot you already own.</td><td>Try a legwear color close to the boot for continuity, or a deliberate contrast.</td></tr><tr><td>You want socks inside the boots</td><td>Try the actual socks with the tights and boots; check toe room, seams and bunching.</td><td>If the socks show, decide whether to repeat the boot color or one color from the skirt.</td></tr><tr><td>The outfit feels busy at the ankle</td><td>Remove an optional visible sock cuff and compare again.</td><td>Keep one clear color transition before introducing another pattern.</td></tr></tbody></table><p>Do not choose extra thickness if it makes the boots cramped. Likewise, an opaque-looking pair of tights is not a guaranteed warmth rating. <a href=\"https://www.rei.com/learn/expert-advice/layering-basics.html\">REI's layering guidance</a> explains that activity, weather and individual comfort matter together. Choose clothing for your actual journey and conditions rather than copying the coverage in an outfit photo.</p><p>For example, compare a navy skirt, charcoal tights and black boots with the same skirt and burgundy tights. Keep the coat and walking shoes unchanged. The first may give you a quieter join; the second makes the legwear a visible accent. Stylist AI can suggest that accent, but the walking and fit checks decide whether the combination is useful.</p>"
     }
   ],
   "faqs": [
@@ -50,6 +55,10 @@
     {
       "title": "Wolford: Tights guide",
       "url": "https://www.wolford.com/en-gb/our-tights-guide"
+    },
+    {
+      "title": "REI: Layering basics",
+      "url": "https://www.rei.com/learn/expert-advice/layering-basics.html"
     }
   ],
   "related": [
