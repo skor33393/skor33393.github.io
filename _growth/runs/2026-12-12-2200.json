@@ -1,6 +1,6 @@
 {
   "run_id": "2026-12-12-2200",
-  "status": "in_progress",
+  "status": "completed",
   "scheduled_for": "2026-12-12T22:00:00+04:00",
   "started_at": "2026-12-12T17:55:55.607Z",
   "timezone": "Asia/Dubai",
@@ -296,5 +296,17 @@
       800
     ],
     "master_in_repository": false
+  },
+  "completed_at": "2026-12-12T18:13:04.946414+00:00",
+  "deployment": {
+    "status": "built_and_verified",
+    "commit": "3983bf2b54e5e79e0a7058b0bd6856faddb013b5",
+    "workflow_run_id": 49008135193,
+    "pages_built_at": "2026-12-12T18:09:53Z",
+    "workflow_confirmed_at": "2026-12-12T18:10:34.783610+00:00",
+    "workflow_status_method": "Existing authenticated GitHub CLI; exact head verified",
+    "verified_at": "2026-12-12T18:13:04.946414+00:00",
+    "checked": 436,
+    "passed": 436
   }
 }
