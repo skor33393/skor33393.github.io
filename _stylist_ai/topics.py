@@ -37,6 +37,7 @@ TOPICS = [
                 ('Build comfortable home outfits', 'comfortable-home-outfits-without-dresses'),
                 ('Try combinations beyond the obvious', 'unexpected-outfit-color-combinations'),
                 ('Finish a bright maxi-dress outfit', 'style-bright-maxi-dress'),
+                ('Wear a shiny top more often', 'wear-satin-top-casually'),
                 ('Use deeper colors in everyday outfits', 'deep-autumn-outfit-ideas'),
                 ('Check a purchase before paying', 'buy-clothes-you-will-wear'),
                 ('Choose a pink garment for your outfit', 'choose-pink-for-winter-palette'),

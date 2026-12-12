@@ -5,7 +5,7 @@
   "description": "Build a winter outfit in three wearable stages. Compare removable layers, check the coat-off outfit and choose useful wardrobe additions before buying.",
   "category": "Everyday style",
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-12",
   "sourcesChecked": "2026-12-05",
   "excerpt": "Plan the outfit under your coat, then add removable layers that work with your clothes and daily routine.",
   "quickAnswer": "Start with an indoor outfit you are comfortable wearing on its own, then add a removable middle layer and outerwear suited to the conditions. Try all three stages before buying anything: coat on, coat off and middle layer off. Choose winter staples around a real gap in those stages rather than a universal shopping list.",
@@ -29,6 +29,11 @@
       "id": "fit",
       "title": "Check the layers together, not one at a time",
       "html": "<p>A coat that fits over a shop tee may behave differently over your usual knit. Wear the real combination, fasten it and reach forward. Notice tight upper arms, sleeves that bunch and layers you keep pulling back into place. Check sitting as well as standing.</p><p>Try the cardigan or overshirt both open and closed. Look at the shirt hem and neckline in each version. You might like a visible shirt hem; if you do not, compare the actual garment lengths before buying another piece. The <a href=\"/stylist_ai/blog/choose-winter-coat-color/\">coat selection guide</a> adds an outfit and construction check.</p><p>Also rehearse removing a layer. Does it fit in your bag, hang comfortably over your arm or have somewhere to stay at your destination? Practical storage can decide whether you use a layer regularly.</p>"
+    },
+    {
+      "id": "trousers-for-cold-walks",
+      "title": "How should I choose trousers for a cold walk?",
+      "html": "<p>Plan the leg layers for the route, not just the temperature shown on a weather app. A short walk followed by a heated train is different from standing outside for a long time. Wind, rain, activity and personal comfort affect what you need; <a href=\"https://www.rei.com/learn/expert-advice/layering-basics.html\">REI’s layering guide</a> explains why a weather number alone is not enough to choose clothing.</p><p>If you intend to wear a base layer under trousers, try the actual pair together before buying a larger trouser size. Sit, bend your knees and walk. Check whether the waistband presses, the inner layer twists or the two fabrics catch. Extra fabric is only useful if you can move comfortably.</p><table><thead><tr><th>Check</th><th>Question for the real outfit</th></tr></thead><tbody><tr><td>Route</td><td>How long will I be outside, how active will I be, and where can I get indoors?</td></tr><tr><td>Underlayer</td><td>Does it fit smoothly under these trousers and follow the product’s intended use?</td></tr><tr><td>Outer fabric</td><td>What does the manufacturer say about wind or wet-weather performance?</td></tr><tr><td>Shoes and hem</td><td>Can I walk without a dragging hem or an ankle gap I find uncomfortable?</td></tr><tr><td>Arrival</td><td>Will I be comfortable in the complete combination at my destination?</td></tr></tbody></table><p>Neither a thick-looking fabric nor a fleece-lined label establishes a universal safe temperature. For demanding outdoor conditions, choose clothing intended for that use and follow appropriate outdoor guidance. This checklist is an everyday wardrobe check, not a substitute for that planning.</p><p>After function and fit are settled, compare the visible colors. Charcoal trousers can sit quietly under a navy coat; olive trousers add another color direction. Stylist AI can help shortlist those combinations, but it cannot evaluate insulation or weather protection.</p>"
     },
     {
       "id": "gap",
@@ -74,5 +79,6 @@
     "width": 1200,
     "height": 800,
     "alt": "One ivory-top and navy-trouser outfit shown alone, with a plum cardigan, and with a charcoal coat and teal scarf."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-05. The trousers-for-cold-walks section was checked against REI’s layering guide on December 12, 2026. Its outfit checklist is an original resource, not a temperature rating. Earlier source-check dates remain unchanged."
 }

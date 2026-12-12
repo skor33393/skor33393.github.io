@@ -5,7 +5,7 @@
   "description": "If warm and cool labels both seem partly right, compare clothing in smaller steps and build a useful palette before forcing a seasonal answer.",
   "category": "Color analysis",
   "datePublished": "2026-10-29",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-12",
   "sourcesChecked": "2026-10-29",
   "sortOrder": 0,
   "excerpt": "If warm and cool labels both seem partly right, compare clothing in smaller steps and build a useful palette before forcing a seasonal answer.",
@@ -30,6 +30,11 @@
       "id": "light",
       "title": "Keep the scene steady",
       "html": "<p>Compare in the mirror in steady daylight, then repeat with another color pair. If you photograph the options, keep the lighting and camera settings consistent. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains that white balance changes how warm or cool an image appears</a>.</p><p>Do not compare one filtered selfie with another photo from a different room and expect the skin color to resolve the question. Our <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">photo setup guide</a> helps make repeat comparisons more useful.</p>"
+    },
+    {
+      "id": "freckles",
+      "title": "Should freckles decide which colors I can wear?",
+      "html": "<p>You do not need to make freckles disappear, stand out or look a particular color to justify an outfit. Those can be personal visual preferences, but choosing a whole seasonal palette from one facial detail turns a small observation into a much larger conclusion.</p><p>Keep three questions separate when a comparison feels confusing:</p><table><thead><tr><th>What you notice</th><th>What to check next</th></tr></thead><tbody><tr><td>You prefer how one top looks with your face overall</td><td>Try the complete outfit in the mirror and record the garment you would wear.</td></tr><tr><td>Freckles seem different only between photographs</td><td>Check whether the light, background or image settings changed too.</td></tr><tr><td>You like different effects on different days</td><td>Keep both options; a wardrobe does not need one permanent visual goal.</td></tr></tbody></table><p>For a practical comparison, use two tops you already own, the same light and the same arrangement of hair and makeup. Look at the whole outfit before zooming into one feature. Write “I prefer the teal top with these trousers” rather than “this proves every warmer color is wrong.” A second outfit can lead to a different preference without invalidating the first.</p><p><a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains that white balance changes all the colors in a photograph</a>. That supports checking the image setup; it does not validate a freckles-based seasonal typing test. If the pictures keep changing, use the <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">consistent-photo guide</a> or leave the label unresolved.</p><p>Stylist AI can suggest more colors to try. Treat its profile as an aid to finding useful combinations, while keeping your preferred appearance and real clothing choices central.</p>"
     },
     {
       "id": "jewelry",
@@ -78,5 +83,5 @@
     "height": 800,
     "alt": "A fan of paired warm and cool fabric swatches beside a small oval mirror on ivory linen."
   },
-  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions."
+  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions. The freckles comparison section was added December 12, 2026. Adobe was checked for the narrow photography claim; the garment exercise is original styling guidance, not a biological or diagnostic test. Earlier source-check scope is unchanged."
 }

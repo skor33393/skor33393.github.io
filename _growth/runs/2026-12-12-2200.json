@@ -1,0 +1,300 @@
+{
+  "run_id": "2026-12-12-2200",
+  "status": "in_progress",
+  "scheduled_for": "2026-12-12T22:00:00+04:00",
+  "started_at": "2026-12-12T17:55:55.607Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-12",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since previous complete scan",
+      "Freshest usable past7days December6–12; expanded30days November13–December12 when distinct recent questions unavailable",
+      "Unknown-date cached discussions recorded separately; crawl age is not publication date"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Date-constrained and recency-filter searches returned many old or irrelevant pages. Exact dates not inferred from crawl age.",
+    "Current Reddit vote/comment totals unavailable; visible replies are not complete engagement counts.",
+    "Both Quora public search pages inaccessible.",
+    "Actual Google traffic challenge and official Trends429; stopped without bypass. Canada/30day/Top/Rising/seasonality unattempted after stop."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "observed_at": "2026-12-12T17:56:54.013Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-12T17:56:55.535Z",
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-12-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-12-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "wear-satin-top-casually",
+      "outcome": "new",
+      "question": "How can I wear a shiny top casually?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": "2026-12-08",
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Thread title dates December 8; specific question and several replies accessible in cached original. Individual comment date, score and total replies unavailable. Individual permalink inaccessible.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/wear-satin-top-casually/",
+      "brief": {
+        "reader_decision": "Build a daytime outfit around a shiny top already owned.",
+        "overlap_decision": "No existing page owns dressing down a shiny top; work-party and underlayer pages are adjacent.",
+        "original_resource": "Original two-outfit illustration and one-change try-on comparison.",
+        "app_role": "Explore a color partner after choosing the outfit context."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "petite-oversized-outfit-proportions",
+      "outcome": "updated",
+      "question": "What can I try instead of jeans when I dislike their proportions?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": "2026-12-08",
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Original thread contains a clarified trousers/skirts alternative question. Replies visible; individual votes and exact comment timestamp unavailable.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/petite-oversized-outfit-proportions/",
+      "brief": {
+        "reader_decision": "Find an alternative bottom by checking rise, fabric and movement.",
+        "overlap_decision": "Existing proportions page owns the fit-versus-outline decision.",
+        "original_resource": "Three alternatives and a one-top try-on record.",
+        "app_role": "Color connection after the fit decision."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "winter-outfits-indoors-and-outdoors",
+      "outcome": "updated",
+      "question": "What trousers can I wear for cold walks, with a layer underneath?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": "2026-12-08",
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Specific cold-walking trousers question and reply visible in original cached thread. No reliable individual score or current total.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/winter-outfits-indoors-and-outdoors/",
+      "brief": {
+        "reader_decision": "Choose a lower-body layering combination for a real route.",
+        "overlap_decision": "Existing winter-layering page lacks a leg-layer and footwear check.",
+        "original_resource": "Route/underlayer/trouser checklist; no temperature rating.",
+        "app_role": "Choose visible trouser and coat colors after function."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "wedding-guest-dress-color",
+      "outcome": "updated",
+      "question": "How do I interpret a playful wedding theme without buying a costume?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": "2026-12-05",
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Original themed-wedding question and replies accessible. Thread date known from title; individual comment timestamp and score unavailable. Expanded 30-day window.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/",
+      "brief": {
+        "reader_decision": "Separate formality, thematic detail and venue requirements.",
+        "overlap_decision": "Existing wedding color page owns event-appropriate color selection.",
+        "original_resource": "Three-column invitation brief and original clarification message.",
+        "app_role": "Suggest colors within clarified host requirements."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "neutral-undertone-color-season",
+      "outcome": "updated",
+      "question": "Should freckles decide which colors I can wear?",
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yefgi8/imo_freckles_can_be_very_helpful_if_you_have_them/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": null,
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Original discussion and multiple replies accessible. Crawl labeled five days ago and relative post label18h; exact publication date, votes and current comment total unknown. No claim that this establishes a particular posting date.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/neutral-undertone-color-season/",
+      "brief": {
+        "reader_decision": "Avoid choosing a whole wardrobe by one facial feature.",
+        "overlap_decision": "Existing neutral-undertone page owns uncertainty in warm/cool judgments.",
+        "original_resource": "Separate personal preference, photograph change and garment decision; original two-top exercise.",
+        "app_role": "Supply candidate colors without making freckles a diagnostic test."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-organ-prolapse-exercise",
+      "outcome": "updated",
+      "question": "What should I do if symptoms return after an earlier course of pelvic floor care?",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xz55y1/has_anyone_experienced_a_bladder_prolapse/",
+      "platform": "Reddit",
+      "posted_date": null,
+      "thread_date": null,
+      "observed_at": "2026-12-12T18:02:19.151089+00:00",
+      "votes": null,
+      "thread_votes": null,
+      "comments": null,
+      "engagement_provenance": "Original post text accessible in cached public new-feed; direct original inaccessible. Feed crawled three weeks ago, publication date and current votes/comments unknown. Expanded usable cached evidence; no claim of a newly posted question.",
+      "question_form": "Editorial reader question; no quotations, photos or personal case details reused.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-organ-prolapse-exercise/",
+      "brief": {
+        "reader_decision": "Prepare a fresh review rather than automatically restarting an old exercise plan.",
+        "overlap_decision": "Existing activity guide owns symptom review; improve its record section instead of a second relapse page.",
+        "original_resource": "Then/current/change handover table and a concrete review request.",
+        "app_role": "Suitable current clinician-agreed strengthening only, never assessment of relapse."
+      },
+      "selection_reason": "Distinct useful gap after overlap review. Attention totals unavailable; visible discussion and task relevance used without inventing a popularity ranking."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "topic": "Recent black/texture, cobalt bag, cotton sweater, boots/tights and bright maxi-dress questions",
+      "reason": "Already materially addressed in December 11 batch; no repeat treatment today."
+    },
+    {
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1y0hhbw/official_result/",
+      "posted_date": "2026-11-19",
+      "indexed_votes": 48,
+      "topic": "Physical versus digital palette reference, November22 comment",
+      "reason": "Higher visible original-post attention, but wardrobe-palette guide already fully answers reference choice. Comment score is not the original score."
+    },
+    {
+      "topic": "Soft Summer/True Summer photo-only garment assessment",
+      "reason": "Original inaccessible; no verified distinct resource to add without guessing at the image."
+    },
+    {
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1psksyn/whats_everyone_wearing_for_new_years_eve_this_year/",
+      "reason": "Original is archived and labeled1yearold. Recent crawl and seasonal relevance do not make it a fresh question."
+    },
+    {
+      "topic": "Brand quality, current stock and ice-grip footwear requests",
+      "reason": "Require verified product testing or inventory; no suitable app role established."
+    },
+    {
+      "url": "https://www.reddit.com/r/eds/comments/1yc2xcj/hypermobility_and_prolapse_and_pelvic_floor/",
+      "posted_date": "2026-12-03",
+      "indexed_votes": 4,
+      "reason": "Specialist treatment choices beyond verified app scope; not used to recommend exercises."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1y453ql/grade_2_cystocele_diagnosis_9_weeks_postpartum/",
+      "posted_date": "2026-11-24",
+      "indexed_votes": 9,
+      "reason": "Support/first fitting concerns covered by December11 updates; no new duplicate."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xzdp4x/please_tell_me_this_gets_better/",
+      "posted_date": "2026-11-18",
+      "indexed_votes": 6,
+      "reason": "Postpartum heaviness/return to work and review already covered; no guarantee about recovery timing."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/184u7ky/for_those_of_you_who_have_cured_or_mostly_cured_a/",
+      "posted_date": "2023-11-27",
+      "indexed_votes": 70,
+      "reason": "Old original; recent search filter returned it incorrectly. Not a current question or clinical evidence."
+    },
+    {
+      "topic": "Bowel manometry, pessary sex/fitting and first-appointment anxiety",
+      "reason": "Existing pages already address these specific tasks; no substantive new gap today."
+    },
+    {
+      "topic": "Pessary self-sizing commercial posts and invasive specialist procedures",
+      "reason": "Not independent question demand; inappropriate basis for self-treatment advice or app claims."
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Four health slots unfilled: other usable questions already covered, old or require specialist input. Supporting incoming links do not count."
+  },
+  "review_status": "approved_template_content_validated_ready_for_publication",
+  "validation": {
+    "builds": "Both passed",
+    "content": "51 Pelvic pages and 111 Stylist pages; links, metadata, sitemaps and canonical checks passed",
+    "scripts": "Both site and analytics scripts parse; both consent test suites passed",
+    "city_collection": "34 guides; exclusion and editorial duplication checks passed",
+    "browser": "Six selected pages at 390 and 1440 pixels; no overflow or broken images; app destinations/badges/banner metadata and no-forum leakage checks passed",
+    "visual_review": "New outfit comparison, mobile and desktop article, representative update sections, private report and both charts inspected",
+    "preservation": "199 protected files unchanged; all 147 prior publication dates preserved",
+    "diff_check": "passed"
+  },
+  "capacity": {
+    "working_file_bytes": 53204619,
+    "git_object_bytes": 91624448,
+    "can_add_illustrations": true,
+    "new_illustration_bytes": 64174,
+    "responsive_variants": [
+      400,
+      800
+    ],
+    "master_in_repository": false
+  }
+}
