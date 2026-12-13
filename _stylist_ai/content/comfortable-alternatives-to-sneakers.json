@@ -5,7 +5,7 @@
   "description": "Compare lace-up shoes, low boots and strapped flats, then test fit and plan colors around the trousers you actually wear.",
   "category": "Everyday style",
   "datePublished": "2026-11-09",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-12-13",
   "sourcesChecked": "2026-11-09",
   "sortOrder": -3,
   "excerpt": "Compare lace-up shoes, low boots and strapped flats, then test fit and plan colors around the trousers you actually wear.",
@@ -40,6 +40,11 @@
       "html": "<p>Put the candidate beside two or three complete outfits. With navy trousers, dark brown makes a quiet combination; burgundy adds a visible accent. With charcoal, black keeps the lower half simple while a softer gray changes the contrast. These are outfit ideas, not rules about which colors a person must wear.</p><p>Repeat one existing color in the bag, belt or knit if that helps the outfit feel connected. You do not need to buy a matching set. For a dress-specific choice, use our <a href=\"/stylist_ai/blog/choose-shoe-color-for-dress/\">shoe-color comparison</a>.</p>"
     },
     {
+      "id": "winter-trip",
+      "title": "Should I pack another pair for a winter city trip?",
+      "html": "<p>Before adding a pair, assign a job to the shoes you already plan to take. A sneaker, a tall boot and a warm casual boot may overlap on some days and leave a different need unanswered. The number of pairs matters less than whether they cover the actual route, conditions and indoor plans.</p><table><thead><tr><th>Part of the trip</th><th>Check against an existing pair</th></tr></thead><tbody><tr><td>Longest walking day</td><td>Have I worn this pair comfortably for comparable walking, with the socks I will pack?</td></tr><tr><td>Expected weather</td><td>What does the maker actually state about weather protection? Am I assuming a winter appearance means suitable performance?</td></tr><tr><td>Indoor meal or event</td><td>Does one comfortable pair meet the venue’s requirements with the planned outfit?</td></tr><tr><td>Travel bag</td><td>Does the extra pair solve a distinct need worth its space and weight?</td></tr></tbody></table><p>A sensible packing note might be: “Dark walking shoes with both trouser outfits; boots for a separately checked weather need; no extra dress pair because the walking shoes work with dinner clothes.” That is an example of making roles explicit, not a packing prescription for every city or forecast.</p><p>Try the socks or insoles you will use. <a href=\"https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain\">Guy’s and St Thomas’ advises checking shoes with your usual hosiery and not relying on breaking in a pair that feels wrong</a>. A trip is an awkward time to discover that a shoe only felt good during a brief fitting. No silhouette or color comparison establishes grip on ice or a safe temperature rating.</p><p>Once the practical shortlist works, compare each pair with the clothes in your bag. Stylist AI can help explore those color combinations. A second black pair that performs exactly the same job may add less than a comfortable existing option in a different shade. If a new pair still has no clear role, leave the purchase undecided.</p>"
+    },
+    {
       "id": "two-pairs",
       "title": "Let the whole day determine the final choice",
       "html": "<p>If the comfortable option still looks too casual for one part of the day, separate the commute from the indoor outfit. Keep a second pair at work where practical, or build a more deliberate outfit around sneakers you already enjoy wearing. The trousers, knit and outer layer can carry much of the style.</p><p>Try one candidate with your real wardrobe before replacing several pairs. Our <a href=\"/stylist_ai/blog/personal-style-casual-office/\">casual-office guide</a> helps keep that choice consistent with your workplace.</p>"
@@ -66,5 +71,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Three shoe shapes with navy trousers: a brown lace-up derby, low brown ankle boot and burgundy strapped flat."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-09. Winter-trip packing section added December 13, 2026; Guy’s and St Thomas’ fitting guidance checked. Original packing matrix, no footwear or weather-performance testing claimed."
 }

@@ -1,0 +1,290 @@
+{
+  "run_id": "2026-12-13-2200",
+  "status": "in_progress",
+  "scheduled_for": "2026-12-13T22:00:00+04:00",
+  "started_at": "2026-12-13T18:01:47.055Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-13",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since previous complete scan",
+      "December7–13; expanded November14–December13 when usable nonduplicate questions unavailable",
+      "Unknown-date cached results logged separately"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Recency and exact-date searches often returned old or irrelevant results. Crawl age not treated as post date.",
+    "Reddit originals inspected where accessible; indexed-only portions and unknown current engagement explicitly labeled.",
+    "Both Quora public search pages inaccessible.",
+    "Google search traffic challenge; official Trends429. Stopped without bypass; no PAA or rising-query evidence."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "observed_at": "2026-12-13T18:02:49.245Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-13T18:02:51.045Z",
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-13-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-13-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "choose-first-blazer",
+      "outcome": "new",
+      "question": "How do I choose a first blazer I can wear for presentations and other occasions?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xyepfp/daily_questions_thread_november_17_2026/",
+      "posted_date": "2026-11-17",
+      "evidence": "Full question and dated +1 score in indexed Reddit result checked today. Original thread opens but its shorter cached rendering omits this comment. Thread score +8 is separate. December1 reply is activity, not the question publication date.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": 1,
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-first-blazer/",
+      "brief": {
+        "reader_decision": "Choose a first blazer by actual uses, movement, care and color partners.",
+        "overlap_decision": "Office-style and buying-checklist guides are adjacent; neither owns the first-blazer decision.",
+        "original_resource": "Original three-color outfit illustration and a keep/change/ask fitting sheet.",
+        "app_role": "Shortlist blazer colors with existing clothes; no fit or quality diagnosis."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-dress-hem-length",
+      "outcome": "updated",
+      "question": "Should a petticoat be the same length as the dress?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+      "posted_date": null,
+      "thread_date": "2026-12-05",
+      "evidence": "Question and a reply visible in original cached thread. Specific timestamp and score unavailable. Expanded30day window.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": null,
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+      "brief": {
+        "reader_decision": "Decide visible trim versus hidden support before measuring or altering.",
+        "overlap_decision": "Existing hem guide owns the finished-length decision; add an underlayer-specific check.",
+        "original_resource": "Visible-edge decision table and full-outfit measurement/try-on sequence.",
+        "app_role": "Coordinate any visible trim with the dress and accessories after physical fit."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "gold-or-silver-jewelry",
+      "outcome": "updated",
+      "question": "Can I wear gold or silver earrings in a swimming pool?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+      "posted_date": "2026-12-06",
+      "evidence": "Dated question +1 and two +2 replies visible in indexed thread excerpt; original page opened but shorter cache does not show this later comment. Current live totals unavailable. Do not repeat replies claiming gold is pool-safe.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": 1,
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/gold-or-silver-jewelry/",
+      "brief": {
+        "reader_decision": "Separate a preferred metal color from whether the piece belongs in chlorinated water.",
+        "overlap_decision": "Jewelry comparison page lacks activity/care boundary; update instead of another metal-choice URL.",
+        "original_resource": "Before swimming / after swimming / uncertain-material checklist.",
+        "app_role": "Compare metal-color styling outside the pool; app cannot evaluate materials or chlorine resistance."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "one-and-done-eyeshadow",
+      "outcome": "updated",
+      "question": "How do I compare neutral eyeshadow palettes when most shades look too bronzy?",
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1ye2r7p/seeking_neutral_eyeshadow_pallet_recommendations/",
+      "posted_date": null,
+      "evidence": "Full original question and four replies accessible. Cached page says1d ago and crawl6daysago; no exact posting date inferred. Scores/current total comments unavailable.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": null,
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/one-and-done-eyeshadow/",
+      "brief": {
+        "reader_decision": "Compare usable shades and finishes in a palette before buying many redundant pans.",
+        "overlap_decision": "Existing everyday-shadow guide owns tone/depth/finish and Winter examples; extend it with a palette-level audit.",
+        "original_resource": "Three-role shade inventory and compare-two-palettes example; no untested brand recommendation.",
+        "app_role": "Use suggested palette direction to shortlist colors, not certify formula performance."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "comfortable-alternatives-to-sneakers",
+      "outcome": "updated",
+      "question": "Should I pack another shoe option for a winter city trip?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "posted_date": null,
+      "thread_date": "2026-12-08",
+      "evidence": "Original cached question about winter travel and clarification listing sneakers/boots visible. Image-dependent verdict not attempted. Editorial question addresses the explicitly described packing decision; individual date and votes unavailable.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": null,
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/comfortable-alternatives-to-sneakers/",
+      "brief": {
+        "reader_decision": "Decide whether another pair adds a real job to the travel wardrobe.",
+        "overlap_decision": "Existing walking-shoe page owns practical footwear choices; extend with travel packing rather than a second generic shoe guide.",
+        "original_resource": "Route, weather, indoor event and bag-space packing matrix.",
+        "app_role": "Compare shoe colors across actual packed outfits after function and fit."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "urinary-hesitancy-in-women",
+      "outcome": "updated",
+      "question": "Should I aim to pee for a certain number of seconds?",
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yb2oka/your_daily_routine_might_be_influencing_your/",
+      "posted_date": null,
+      "evidence": "Original public discussion contains explicit reader question about seconds per void, conflicting numeric replies and many visible responses. Exact date/current scores unavailable; cached relative time14h with last-week crawl. Main author promotes own service, so neither credentials nor treatment claims adopted. Reader confusion is inspiration only.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-13T18:08:30.645810+00:00",
+      "votes": null,
+      "comments": null,
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+      "brief": {
+        "reader_decision": "Distinguish stream duration, interval between visits and measured emptying; avoid self-imposed timing targets.",
+        "overlap_decision": "Existing hesitancy guide owns flow/emptying; add a precise timing glossary instead of a separate generic symptoms page.",
+        "original_resource": "Three-measure comparison and concise clinician question.",
+        "app_role": "Appropriate prescribed strengthening only; app cannot assess flow or residual urine."
+      },
+      "selection_reason": "Useful distinct gap after overlap review. Visible dated scores retained where available; no cross-thread popularity ranking invented. Recent usable material prioritized, then expanded30days."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "url": "https://www.reddit.com/r/BabyBumps/comments/1yhppix/favorite_pelvic_floor_strengthening_exercises/",
+      "posted_date": "2026-12-10",
+      "visible_post_votes": 9,
+      "visible_top_reply_votes": 48,
+      "reason": "Fresh/highest visible relevant attention, full question in indexed result, original direct page inaccessible. Pregnancy guide already explicitly covers individualized strengthening versus release, prevention evidence, appointments and no delivery guarantees. No meaningful new gap."
+    },
+    {
+      "url": "https://www.reddit.com/r/BabyBumps/comments/1ydqg7r/whats_so_amazing_about_pelvic_floor_physio/",
+      "posted_date": null,
+      "visible_reply_date": "2026-12-06",
+      "visible_reply_votes": 163,
+      "reason": "High discussion attention; direct original inaccessible, indexed question/comments available. Appointment guide already contains treatment purpose, demonstrate-back, dose, review point, second-opinion and consent sections. No duplicated quality-of-care update."
+    },
+    {
+      "topic": "Shiny top, jeans alternatives, walking trousers, themed wedding and freckles",
+      "reason": "Addressed December12; no repeat update."
+    },
+    {
+      "topic": "Colorful cotton sweaters, cobalt bag, black textures, maxi dress, boots/tights",
+      "reason": "Addressed December11; no repeat update."
+    },
+    {
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1y0hhbw/official_result/",
+      "posted_date": "2026-11-19",
+      "visible_votes": 48,
+      "reason": "Physical/digital swatches already covered; current search re-finds same question."
+    },
+    {
+      "url": "https://www.reddit.com/r/SoftAutumn/comments/1ydz9l0/does_this_color_suit_me_be_honest/",
+      "posted_date": "2026-12-06",
+      "visible_votes": 1,
+      "reason": "Individual photo judgment; no garment verdict or identity inference without suitable evidence. Existing undertone comparison suffices."
+    },
+    {
+      "url": "https://www.reddit.com/r/PetiteFashionAdvice/comments/1ybz74m/holiday_party_nye_outfit_inspo_dilemmas_december/",
+      "posted_date": "2026-12-03",
+      "visible_votes": 1,
+      "reason": "Megathread invitation only; no distinct unanswered reader decision."
+    },
+    {
+      "topic": "Pessary fitting/sex, recurring prolapse, postpartum reassurance and healthcare-access questions",
+      "reason": "Already covered by existing guides and latest updates; do not reuse sensitive case details."
+    },
+    {
+      "topic": "Core gripping and breath cues",
+      "reason": "Existing breathing and relaxation guidance already separates cues, force and assessment; no further redundant instruction."
+    },
+    {
+      "topic": "Specialist procedures, hypermobility diagnosis, male prostate care and commercial self-sizing devices",
+      "reason": "Outside verified app scope or require specialist decisions; no unsupported medical recommendations."
+    },
+    {
+      "topic": "Specific shoe ice-grip claims, brand inventory and photo-only outfit assessments",
+      "reason": "No current product testing, stock verification or usable photo evidence."
+    },
+    {
+      "topic": "Older pelvic-floor recovery thread dated November27 2023",
+      "reason": "Old original despite recent search recency filter; not a fresh question."
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Four health slots unfilled because usable questions are already covered or require specialist decisions. Supporting links do not count."
+  },
+  "review_status": "Approved templates retained; source scope and medical assessment boundary checked. No independent clinical review claimed.",
+  "validation": {
+    "builds": "Both passed",
+    "content": "51 Pelvic pages and112 Stylist pages validated, including metadata, links, source dates and sitemaps",
+    "scripts": "Both site scripts and analytics scripts parse; both consent test suites passed",
+    "city_collection": "34 guides; exclusion, banner, locales and editorial duplication checks passed",
+    "browser": "Six selected pages at390 and1440px; all12 checks passed with no overflow, broken images or forum leakage; official badges and Safari metadata present",
+    "visual_review": "New cover and article at mobile/desktop, updated health timing and jewelry/petticoat sections, private report and both charts inspected",
+    "preservation": "199 protected files unchanged; all148 original publication dates preserved",
+    "incoming_links": "All six selected pages have contextual incoming links; new links added from office-style and bladder-training guides",
+    "diff_check": "passed"
+  },
+  "capacity": {
+    "working_file_bytes": 53347456,
+    "git_object_bytes": 92267520,
+    "can_add_illustrations": true,
+    "new_illustration_bytes": 42320,
+    "responsive_variants": [
+      400,
+      800
+    ],
+    "master_in_repository": false
+  }
+}

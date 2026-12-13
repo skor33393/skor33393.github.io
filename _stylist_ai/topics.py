@@ -26,6 +26,7 @@ TOPICS = [
                 ('Build winter outfits for indoors too', 'winter-outfits-indoors-and-outdoors'),
                 ('Choose tights for a dress', 'choose-tights-color'),
                 ('Keep personal style at the office', 'personal-style-casual-office'),
+                ('Choose your first blazer', 'choose-first-blazer'),
                 ('Choose shoes for a walking commute', 'comfortable-alternatives-to-sneakers'),
                 ('Compare greens for a softer palette', 'soft-summer-green'),
                 ('Care for dark denim', 'keep-dark-jeans-dark'),

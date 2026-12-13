@@ -5,7 +5,7 @@
   "description": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
   "category": "Everyday style",
   "datePublished": "2026-11-09",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-12-13",
   "sourcesChecked": "2026-11-09",
   "sortOrder": -3,
   "excerpt": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
@@ -33,6 +33,11 @@
       "id": "bright-winter",
       "title": "A Bright Winter example for everyday wear",
       "html": "<p>Suppose a deep taupe looks heavy, a gold looks warmer than you want, and silver feels too stark. Start with a lighter neutral-cool taupe or softly rosy taupe in a finish you like. These are candidates to try, not universal prescriptions for a season.</p><p>Keep the application comparable when checking two shades. If you apply one as a sheer wash and the other densely, you are also comparing coverage. Do not buy a whole palette merely to discover that you wanted a lighter layer of a color you already own.</p><p>A subtle eye can sit within a clearer outfit or beside a stronger lip. The season describes an overall styling direction; it does not require identical intensity in every detail.</p>"
+    },
+    {
+      "id": "palette-audit",
+      "title": "What if I want a palette but most shades look too bronzy?",
+      "html": "<p>Compare the pans you would use, not just the overall appearance of the case. A palette can be called neutral while containing several warm metallic colors you would rarely choose. Conversely, a cooler-looking palette may contain depths or finishes you do not enjoy wearing.</p><p>List three jobs before comparing products. They might be a light everyday wash, a deeper shade for definition and an optional reflective accent. You may only need the first job; buying more pans is not automatically better value.</p><table><thead><tr><th>Job</th><th>Question for each candidate palette</th></tr></thead><tbody><tr><td>Everyday wash</td><td>Is there a shade with the tone, depth and finish I actually want on an ordinary day?</td></tr><tr><td>Optional definition</td><td>Would I use this deeper shade, or does it duplicate something I own?</td></tr><tr><td>Optional accent</td><td>Do I enjoy the shimmer or color enough to use it beyond the first try?</td></tr></tbody></table><p>Imagine palette A has one useful rosy taupe and several golds you would ignore. Palette B has a similar taupe plus a deeper color you already enjoy. That makes B worth inspecting, but it still does not establish its formula or wear. A single shade might solve the task with less unused product.</p><p>Look for swatches of the exact product and check the maker’s intended eye-area use. If sampling in a shop, follow <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA guidance on avoiding shared eye cosmetics and using single-use applicators</a>. Do not put a shared tester directly on your eyelid.</p><p>Use Stylist AI’s suggested color direction as a starting shortlist, then judge the actual product. A Winter label does not require an all-gray palette or make every bronze forbidden. The useful result is knowing which shades you want to wear and why.</p>"
     },
     {
       "id": "wear-check",
@@ -66,5 +71,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Three powder-swatch pairs compare eyeshadow depth, rosy versus golden tone, and matte versus satin finish."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-09. Palette-audit section added December 13, 2026; FDA sampling guidance checked. Hypothetical palette comparison is original; no brand, formula or wear testing claimed."
 }

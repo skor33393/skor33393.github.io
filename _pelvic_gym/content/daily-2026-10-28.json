@@ -7,7 +7,7 @@
     "category": "Bladder & symptoms",
     "excerpt": "A slow start or weak stream is a symptom to explain before choosing pelvic floor exercises.",
     "datePublished": "2026-10-28",
-    "dateModified": "2026-11-04",
+    "dateModified": "2026-12-13",
     "sourcesChecked": "2026-10-28",
     "quickAnswer": "Urinary hesitancy means difficulty starting or maintaining urine flow. Pelvic floor coordination can contribute, but it is only one possible cause. Arrange assessment for a new or persistent change instead of adding Kegels. If you cannot urinate or have severe abdominal pain, seek immediate medical care.",
     "takeaways": [
@@ -20,6 +20,11 @@
         "id": "meaning",
         "title": "Separate a slow start from incomplete emptying",
         "html": "<p><a href=\"https://my.clevelandclinic.org/health/diseases/urinary-hesitancy\">Cleveland Clinic describes urinary hesitancy</a> as difficulty starting or maintaining urine flow. You may notice a delay before urine starts, a consistently weak stream or stopping while you still feel you need to go. Contact a clinician when this is new or persistent.</p><p>The sensation of being incompletely empty does not tell you how much urine remains. If retention is a concern, a clinician can measure the amount left after urinating. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">NIDDK explains this postvoid residual measurement</a>, which can use ultrasound or a catheter.</p><p>Explain the change from your own usual pattern. “It takes longer to start in the morning and my stream is weaker” is more useful than deciding that a muscle must be too weak.</p>"
+      },
+      {
+        "id": "timing",
+        "title": "Should I aim to pee for a certain number of seconds?",
+        "html": "<p>Do not use a stopwatch target to decide that your bladder is empty or your pelvic floor is working correctly. A short or long stream is an observation to explain in context, not a stand-alone diagnosis. If your usual flow has changed, describe the change and any accompanying symptoms to a clinician.</p><p>Three measurements can sound similar while answering different questions:</p><table><thead><tr><th>Measurement</th><th>What it describes</th><th>What it does not establish by itself</th></tr></thead><tbody><tr><td>Duration of the stream</td><td>How long urine is flowing on that visit.</td><td>How much remains afterward or why the stream changed.</td></tr><tr><td>Interval between visits</td><td>The time from one toilet visit to the next.</td><td>A target for how long you should keep a stream going.</td></tr><tr><td>Postvoid residual</td><td>The amount left in the bladder after urinating, measured by a clinician.</td><td>Something you can work out from a stopwatch at home.</td></tr></tbody></table><p><a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">NIDDK describes measuring residual urine with ultrasound or a catheter</a> as part of assessing retention. Separately, <a href=\"https://www.southtees.nhs.uk/resources/changing-bladder-habits/\">South Tees’ bladder-retraining guidance</a> discusses choosing an interval <em>between</em> visits with a physiotherapist after reviewing a diary. It is not an instruction to prolong each stream. A scheduled voiding plan also needs its own clear instructions; these terms should not be combined into a self-designed timing challenge.</p><p>Ask: “When you say timed, do you mean the interval between visits, a measurement you want me to record, or a test at the clinic? How will we check whether I empty adequately?” If you have difficulty starting or emptying, get that assessed before adopting a bladder-holding schedule.</p><p>Do not forcefully push, repeatedly interrupt the flow, drink extra to reach a number or prolong a toilet attempt to match someone else’s seconds. Keep any requested record factual. Pelvic Gym times exercise sessions; it cannot measure urine flow or decide whether you have emptied. Follow the urgent-care guidance below if you cannot pass urine or have severe pain.</p>"
       },
       {
         "id": "causes",
@@ -91,6 +96,10 @@
       {
         "title": "NHS: Pelvic pain and urgent warning signs",
         "url": "https://www.nhs.uk/symptoms/pelvic-pain/"
+      },
+      {
+        "title": "South Tees Hospitals: Changing bladder habits",
+        "url": "https://www.southtees.nhs.uk/resources/changing-bladder-habits/"
       }
     ],
     "related": [
@@ -107,6 +116,6 @@
       "height": 800,
       "alt": "A fully clothed woman discussing a symptom notebook with a health professional in a calm consultation room."
     },
-    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026."
+    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026. The timing section was checked against NIDDK assessment and South Tees interval-based bladder-retraining guidance on December 13, 2026. Original comparison table; no universal stream-duration target or independent clinical review claimed."
   }
 ]

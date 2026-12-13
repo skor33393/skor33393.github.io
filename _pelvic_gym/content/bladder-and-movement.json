@@ -277,7 +277,7 @@
       {
         "id": "progress",
         "title": "Judge the plan by daily life",
-        "html": "<p>Pick an outcome such as completing a short journey with less urgency or having fewer disruptive bathroom trips at work. Record changes without assuming improvement must arrive by a particular week. Training can require adjustments and follow-up. This educational comparison cannot select treatment for you, but it can help you ask for a clear, usable plan.</p>"
+        "html": "<p>Pick an outcome such as completing a short journey with less urgency or having fewer disruptive bathroom trips at work. Record changes without assuming improvement must arrive by a particular week. Training can require adjustments and follow-up. This educational comparison cannot select treatment for you, but it can help you ask for a clear, usable plan.</p><p>If the word timed is confusing, the <a href=\"/pelvic_gym/articles/urinary-hesitancy-in-women/#timing\">urine-flow and timing comparison</a> separates the interval between visits from stream duration and a clinical emptying measurement.</p>"
       }
     ],
     "faqs": [
@@ -320,7 +320,7 @@
     "cta": "assessment",
     "keyword": "bladder training vs kegels",
     "researchNote": "Researched 2026-10-24. Treatment-comparison intent. No universal hold interval or fluid target; infection and retention precautions precede training instructions.",
-    "dateModified": "2026-11-05",
+    "dateModified": "2026-12-13",
     "sourceCheckNote": "Earlier sections retain their recorded source-check dates. The What if the urge feels constant rather than coming in episodes? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources."
   },
   {
