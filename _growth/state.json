@@ -36,7 +36,7 @@
     "2026-12-05-2200": "completed",
     "2026-12-11-2200": "completed",
     "2026-12-12-2200": "completed",
-    "2026-12-13-2200": "in_progress"
+    "2026-12-13-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -942,6 +942,41 @@
         "run_id": "2026-12-12-2200",
         "status": "updated",
         "verified_at": "2026-12-12T18:13:04.946414+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1xyepfp/daily_questions_thread_november_17_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-first-blazer/",
+        "run_id": "2026-12-13-2200",
+        "status": "new",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+        "run_id": "2026-12-13-2200",
+        "status": "updated",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/gold-or-silver-jewelry/",
+        "run_id": "2026-12-13-2200",
+        "status": "updated",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1ye2r7p/seeking_neutral_eyeshadow_pallet_recommendations/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/one-and-done-eyeshadow/",
+        "run_id": "2026-12-13-2200",
+        "status": "updated",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/comfortable-alternatives-to-sneakers/",
+        "run_id": "2026-12-13-2200",
+        "status": "updated",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1679,6 +1714,13 @@
         "run_id": "2026-12-12-2200",
         "status": "updated",
         "verified_at": "2026-12-12T18:13:04.946414+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yb2oka/your_daily_routine_might_be_influencing_your/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+        "run_id": "2026-12-13-2200",
+        "status": "updated",
+        "verified_at": "2026-12-13T18:20:55.654513+00:00"
       }
     ]
   },
