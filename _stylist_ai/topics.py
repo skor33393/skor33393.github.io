@@ -34,6 +34,7 @@ TOPICS = [
                 ('Add sleeves to a favorite top', 'how-to-cover-arms-with-sleeveless-top'),
                 ('Find tops with enough torso coverage', 'find-tops-for-long-torso'),
                 ('Try relaxed petite proportions', 'petite-oversized-outfit-proportions'),
+                ('Add a waist detail', 'add-waist-detail-to-outfit'),
                 ('Decide whether to alter a vintage skirt', 'should-you-alter-a-vintage-skirt'),
                 ('Build comfortable home outfits', 'comfortable-home-outfits-without-dresses'),
                 ('Try combinations beyond the obvious', 'unexpected-outfit-color-combinations'),

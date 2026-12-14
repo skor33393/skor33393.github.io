@@ -5,7 +5,7 @@
   "description": "Separate dark from vivid and contrast from saturation when comparing clothes. Use simple fabric pairs to make color analysis more useful for everyday outfits.",
   "category": "Color analysis",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-07",
+  "dateModified": "2026-12-14",
   "sourcesChecked": "2026-10-26",
   "excerpt": "A dark color is not necessarily a bright color, and a high-contrast outfit does not have to be vivid.",
   "quickAnswer": "Depth means how light or dark a color looks. In seasonal styling, brightness usually refers to how clear or vivid it is, while contrast is the difference between colors placed together. Compare these separately before deciding that one successful garment proves a season.",
@@ -24,6 +24,11 @@
       "id": "light-spring-soft-summer",
       "title": "Light Spring or Soft Summer? Separate two changes",
       "html": "<p>This comparison mixes temperature and intensity. Light Spring points toward lighter, warmer, clearer colors; Soft Summer points toward cooler, more muted colors in <a href=\"https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/light-spring-a-comprehensive-guide\">The Concept Wardrobe’s Light Spring</a> and <a href=\"https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/soft-summer-a-comprehensive-guide\">Soft Summer</a> frameworks. Comparing one peach with one dusty blue changes the hue as well, so that single pair cannot tell you which quality drove the preference.</p><p>Use a four-fabric note if you already have suitable pieces. Keep them in a similar light-to-medium depth range and with comparable fabric finishes:</p><table><thead><tr><th></th><th>Clearer direction</th><th>More muted direction</th></tr></thead><tbody><tr><th>Warmer direction</th><td>A clearer peach</td><td>A grayer peach of similar depth</td></tr><tr><th>Cooler direction</th><td>A clearer cool pink</td><td>A dustier cool pink of similar depth</td></tr></tbody></table><p>First compare across each row to explore clarity. Then compare down a column to explore the warmer and cooler choices. These are practical approximations with real clothes, not calibrated diagnostic tests. If a fabric is much lighter or shinier, write down that extra difference.</p><p>Record a concrete result such as “I like the dustier versions in both rows” or “I like the clearer peach, but not the clearer pink.” A mixed result can still guide the next outfit. It does not require buying four new tops or forcing a seasonal answer. For two light palettes specifically, use <a href=\"/stylist_ai/blog/light-spring-or-light-summer/\">Light Spring versus Light Summer</a>; those are a different pair.</p>"
+    },
+    {
+      "id": "shiny-fabrics",
+      "title": "What if both garments are shiny?",
+      "html": "<p>Surface shine is another variable. It is not the same thing as a color being highly saturated. A bright reflection on a blouse can look much lighter than the fabric beside it, so judging the whole color from that highlight can mislead the comparison.</p><p>Suppose you like a blue blouse but feel unsure about burgundy trousers with a glossy finish. You could be reacting to the two colors, their light–dark relationship, the two reflective surfaces, or the complete silhouette. Naming the uncertainty is more useful than deciding that blue and burgundy can never work together.</p><table><thead><tr><th>Keep</th><th>Try changing</th><th>What to notice</th></tr></thead><tbody><tr><td>The blue blouse</td><td>A less reflective bottom in a similar color and cut, if available</td><td>Do you prefer having one prominent shiny surface?</td></tr><tr><td>The preferred finish</td><td>A lighter or darker bottom</td><td>Which light–dark relationship do you enjoy?</td></tr><tr><td>The chosen clothes</td><td>Your viewpoint in consistent light</td><td>Are you judging the garment or one reflected highlight?</td></tr></tbody></table><p>Real garments rarely differ in exactly one detail. Note any differences in cut, color or texture instead of calling this a controlled test. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how lighting and white balance affect photographed colors</a>; a photo is a useful record of that setup, not a fixed description of the fabric in every setting.</p><p>The <a href=\"/stylist_ai/blog/wear-satin-top-casually/\">satin-top guide</a> helps you compare the complete outfit. Use Stylist AI to explore color directions, then judge the finish and movement on the actual clothes.</p>"
     },
     {
       "id": "contrast",
@@ -73,6 +78,10 @@
     {
       "title": "The Concept Wardrobe: Soft Summer",
       "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/soft-summer-a-comprehensive-guide"
+    },
+    {
+      "title": "Adobe: Understanding white balance",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
     }
   ],
   "related": [
@@ -90,5 +99,5 @@
     "width": 1200,
     "height": 800
   },
-  "sourceCheckNote": "The Can a foundation scan tell me my contrast or color season? section was checked on November 7, 2026. Earlier source-check dates remain unchanged."
+  "sourceCheckNote": "The Can a foundation scan tell me my contrast or color season? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. Shiny-fabrics section added December 14, 2026; Adobe white-balance guidance checked. The blue-and-burgundy exercise is an original styling example, not a product test."
 }

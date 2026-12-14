@@ -5,7 +5,7 @@
   "description": "Choose dress shoes by comparing tonal color, a repeated neutral and a metallic. Includes a dusty-blue example, an outfit worksheet and a practical try-on plan.",
   "category": "Accessories",
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-14",
   "sourcesChecked": "2026-11-01",
   "sortOrder": -2,
   "excerpt": "Choose dress shoes by comparing tonal color, a repeated neutral and a metallic. Includes a dusty-blue example, an outfit worksheet and a practical try-on plan.",
@@ -30,6 +30,11 @@
       "id": "velvet-and-flats",
       "title": "What low shoes can I wear with a black velvet dress?",
       "html": "<p>Start with shoes you can actually wear through the event. You do not need to add heel height to make an outfit feel finished, and a flat or Mary Jane is not assigned to a particular age. Compare the shape, material and color with the dress you have.</p><table><thead><tr><th>Option to try</th><th>Color effect</th><th>Complete-outfit idea</th></tr></thead><tbody><tr><td>Plain black flats or low block heels</td><td>Keeps attention on the dress</td><td>Black velvet, black shoes and one earring or necklace you enjoy.</td></tr><tr><td>Silver flats</td><td>Adds a light accent below a dark dress</td><td>Keep the bag simple; compare with your usual jewelry rather than buying a matching set.</td></tr><tr><td>Burgundy Mary Janes</td><td>Adds another deep color</td><td>Try black tights if you want a dark base, then assess the strap and hem together.</td></tr></tbody></table><p>These are styling options, not comfort ratings for a shoe category. If you expect to dance, try gentle turns and a few ordinary steps indoors before choosing; notice rubbing, slipping and pressure. Keep within the retailer’s return conditions. A shoe that hurts in the try-on should not win simply because its color looks good.</p><p>Use the same tights and dress for each comparison. If you change the shoes, hosiery and jewelry together, it is harder to tell which change you prefer.</p>"
+    },
+    {
+      "id": "graduation",
+      "title": "Can I wear heeled boots to a winter graduation?",
+      "html": "<p>Check your ceremony’s clothing requirements first. Then separate the decision into the route, the gown and the shoes themselves. A pair that looks right with the dress may feel different when you add a long gown or spend time standing outside.</p><table><thead><tr><th>Part of the day</th><th>What to check</th></tr></thead><tbody><tr><td>Arrival and ceremony route</td><td>Ask about steps, walking distances, standing time and indoor or outdoor waiting.</td></tr><tr><td>Gown and dress</td><td>Try the actual combination with the shoes; check the hems while walking and sitting.</td></tr><tr><td>Boot fit</td><td>Use your planned tights or socks and check for rubbing or restriction.</td></tr><tr><td>Alternative</td><td>Compare a comfortable lower boot or flat shoe if it meets the event’s requirements.</td></tr></tbody></table><p><a href=\"https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain\">Guy’s and St Thomas’ recommends checking shoes with your usual hosiery and not relying on breaking in a pair that feels wrong</a>. Test a new pair indoors while you can still follow the seller’s return conditions. An outfit photo cannot establish whether a heel or sole is suitable for your route.</p><p>Once the practical options work, compare their colors with the visible dress hem and any bag you will carry. A dark boot can make a quieter combination; a contrasting shade can be a deliberate feature. There is no general requirement to wear heels. Use the organizer’s actual guidance, your access needs and the full outfit to choose.</p>"
     },
     {
       "id": "comparison-note",
@@ -60,6 +65,10 @@
     {
       "title": "Adobe: White balance",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Guy’s and St Thomas’ NHS Foundation Trust: Choosing shoes to reduce foot pain",
+      "url": "https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain"
     }
   ],
   "related": [
@@ -76,5 +85,6 @@
     "width": 1200,
     "height": 800,
     "alt": "A dusty-blue dress with three low-heeled slingback options in blue, chocolate brown and metallic silver."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-01. Graduation section added December 14, 2026; Guy’s and St Thomas’ shoe-fitting guidance checked. Original ceremony checklist; no universal dress code or footwear-performance claim."
 }

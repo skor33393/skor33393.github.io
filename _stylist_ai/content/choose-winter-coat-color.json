@@ -5,7 +5,7 @@
   "description": "Choose a winter coat color using five outfits you already wear, your usual boots and a realistic care check. Compare navy, camel and burgundy before buying.",
   "category": "Everyday style",
   "datePublished": "2026-11-12",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-14",
   "sourcesChecked": "2026-11-26",
   "excerpt": "Choose a winter coat color using five outfits you already wear, your usual boots and a realistic care check. Compare navy, camel and burgundy before buying.",
   "quickAnswer": "Choose the coat color that works with the outfits, boots and layers you use most. Test a dark neutral, a lighter neutral and an accent against five real outfits. The most useful choice is the one you will wear comfortably without needing to replace the rest of your wardrobe.",
@@ -14,6 +14,11 @@
       "id": "coat-job",
       "title": "Write the coat’s job before choosing its shade",
       "html": "<p>A daily commuting coat has a different job from an occasional evening coat. Write down where you will wear it, the layers it must fit over and whether it will spend much of the day open or fastened. These decisions affect how much of the outfit is visible beside it.</p><p>Choose a practical silhouette and level of warmth first. A color you love will not compensate for sleeves that restrict your movement or a coat that cannot accommodate your usual sweater. Compare colors within the kind of coat you actually need.</p>"
+    },
+    {
+      "id": "shoulders-and-hips",
+      "title": "What if the coat fits my hips but feels too large at the shoulders?",
+      "html": "<p>Try a different cut alongside a different size. Increasing the size of the same pattern may add room in several places at once. A straight, A-line or swing shape can distribute that room differently; these are options to compare, not rules about which body should wear each one.</p><p>Wear the sweater or other layer you actually expect to use. Fasten the coat if you plan to wear it fastened, then sit and reach forward. Separate the outline you prefer from restrictions that make the coat awkward to use.</p><table><thead><tr><th>Area</th><th>Check</th><th>Next decision</th></tr></thead><tbody><tr><td>Hip and front</td><td>Is there comfortable room when the coat is fastened and you sit?</td><td>Compare another cut if extra room is needed mainly here.</td></tr><tr><td>Shoulders and upper arms</td><td>Does the outline look intentional to you, and can you move comfortably?</td><td>Compare the smaller size and another shape with the same underlayer.</td></tr><tr><td>Length and sleeves</td><td>Do they work with your intended clothes and movements?</td><td>Resolve an alteration with the actual garment before buying.</td></tr></tbody></table><p>For an online purchase, ask for the finished-garment measurements and the seller’s measuring diagram. Compare equivalent points on a similar coat you own. <a href=\"https://faq-uk.uniqlo.com/articles/en_US/Knowledge/How-to-choose-your-size\">UNIQLO’s size guide distinguishes body measurements from product measurements and notes that different cuts can have different dimensions</a>. A laid-flat width is not the same measurement as a circumference.</p><p>Once a cut works, return to the color shortlist below. A favorite shade does not solve an unresolved fit problem, and an oversized outline is still a valid choice if it is the one you want.</p>"
     },
     {
       "id": "five-outfits",
@@ -59,6 +64,10 @@
     {
       "title": "Adobe: White balance",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "UNIQLO UK: How to choose your size",
+      "url": "https://faq-uk.uniqlo.com/articles/en_US/Knowledge/How-to-choose-your-size"
     }
   ],
   "related": [
@@ -75,5 +84,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Navy, camel and burgundy coats each compared with charcoal trousers, a cream knit and black ankle boots."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-26. Shoulder-and-hip fit section added December 14, 2026; UNIQLO UK product-measurement guidance checked. Original comparison matrix; no garment testing or universal body-shape rule."
 }

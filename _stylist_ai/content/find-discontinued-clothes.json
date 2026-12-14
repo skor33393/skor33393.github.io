@@ -5,7 +5,7 @@
   "description": "Turn a remembered dress or sold-out favorite into a precise secondhand search. Identify the details, set useful alerts and check the garment before buying.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-14",
   "sourcesChecked": "2026-11-03",
   "sortOrder": -8,
   "excerpt": "Find the identifying details, separate exact matches from substitutes, and check fit before paying for the piece you missed.",
@@ -30,6 +30,11 @@
       "id": "verify",
       "title": "Check the actual garment before paying",
       "html": "<p>Ask for the information missing from the listing. A useful message is: “Could you confirm the style label, show the collar and fastening clearly, and provide the garment’s laid-flat chest, waist and length measurements? Please also mention alterations and any damage.” Adapt the measurements to the item instead of sending a long generic checklist.</p><p>Compare those measurements with a garment you own that fits the way you want. A familiar brand size alone does not settle the fit of a different cut, older collection or altered piece. Establish how the seller measured so that you are comparing like with like.</p><p>Check photographs of the actual item, condition notes, delivery charges and the platform’s applicable return and buyer-protection terms before paying. Do not assume that every secondhand listing offers the same return rights. Keep the purchase within the marketplace’s normal checkout process.</p><p>For color, ask for a clear photograph in ordinary even light if the existing pictures conflict. A listing photograph is still an imperfect basis for a precise shade match. Our <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">photo-comparison guide</a> explains why the whole scene matters.</p>"
+    },
+    {
+      "id": "lookalike-seller",
+      "title": "Is the cheaper lookalike worth buying from this seller?",
+      "html": "<p>Separate two claims: “This is a different garment with a similar look” and “This is the same branded item.” A useful substitute can be honestly different. A claim that an item is authentic needs evidence beyond a familiar product photograph or a low price.</p><p>The <a href=\"https://consumer.ftc.gov/articles/online-shopping\">Federal Trade Commission’s online-shopping guidance</a> recommends checking several sources of reviews, reading the actual description and return terms, and comparing the full cost. A secure HTTPS connection does not establish that the seller is legitimate. A high star average alone is not enough either.</p><table><thead><tr><th>Check</th><th>Question to resolve</th></tr></thead><tbody><tr><td>Garment evidence</td><td>Are the photos and details for the actual item being sold, including its construction and measurements?</td></tr><tr><td>Seller evidence</td><td>Can I find consistent contact details, independent information and a clear description of what the seller promises?</td></tr><tr><td>Purchase terms</td><td>What is the total cost, and what happens if the item does not match the description or fit?</td></tr></tbody></table><p>Use a stop rule before the discount makes the decision for you: if essential item details remain missing or the return conditions are unacceptable, leave the purchase unresolved. For example, a cheaper skirt with a similar silhouette may be a good alternative for your purposes, but it is not interchangeable with the original just because the listing uses the same photograph.</p><p>Stylist AI can help explore a candidate’s color role in an outfit. It cannot authenticate a garment, verify a seller or guarantee that the item delivered will match a listing.</p>"
     },
     {
       "id": "substitute",
@@ -64,6 +69,10 @@
     {
       "title": "Adobe: White balance and photographic color",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Federal Trade Commission: Online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
     }
   ],
   "related": [
@@ -80,5 +89,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Illustrated teal dress with a scalloped collar, a matching reference picture, a label detail and measuring tape."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-03. Lookalike-seller section added December 14, 2026; FTC online-shopping guidance checked. No finding about a named seller or product authenticity is made."
 }

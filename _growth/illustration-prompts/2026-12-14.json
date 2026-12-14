@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "use_case": "illustration-story",
+  "article_slug": "add-waist-detail-to-outfit",
+  "prompt": "Create an original editorial fashion illustration for a practical blog article, landscape 3:2. Three equally spaced front-view outfits on identical invisible dress forms, from shoulders to shoes, on a warm ivory background. No human faces, skin or bodies. All three outfits have exactly the same ivory long-sleeved shirt tucked into wide straight navy trousers and the same dark brown flat loafers. Only the waist accessory changes. Left: a narrow tan leather belt with a simple small buckle. Center: a deep burgundy rectangular silk scarf folded into a broad soft band around the waist, tied once at the side with two short fabric tails. Right: a muted olive short wrap overskirt worn over the trousers, an open overlapping wrap shape with a softly flared hem ending at the upper thigh; it is a separate outer garment clearly visible over both navy trouser legs. Equal scale and alignment; generous separation. Refined hand-painted gouache style with clear construction, natural fabric folds, restrained shading, tactile paper detail, elegant but practical fashion-magazine illustration. Show the three complete outfits, do not crop shoes. No written text, labels, letters, logos, watermarks, arrows, additional accessories, or phones. This is a styling comparison, not an app interface.",
+  "production_asset": "stylist_ai/blog/assets/illustrations/add-waist-detail-to-outfit.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 53856,
+  "visual_review": "Three identical ivory/navy outfits with tan belt, burgundy scarf and olive wrap overskirt; clear shapes, intact footwear, no text."
+}

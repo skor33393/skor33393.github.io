@@ -88,7 +88,7 @@
     "description": "Understand why pelvic heaviness or vaginal pressure needs assessment, what to record, when to seek urgent care and why more Kegels are not an automatic answer.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-14",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Describe the feeling, notice accompanying symptoms and get a clear follow-up plan without trying to diagnose yourself.",
     "quickAnswer": "New or persistent pelvic heaviness deserves assessment. Prolapse is one possible cause, but a feeling of pressure alone cannot identify it or tell you whether your pelvic floor needs strengthening. Arrange medical advice and mention changes in bladder or bowel function, pain, bleeding or a vaginal bulge.",
@@ -120,8 +120,8 @@
       },
       {
         "id": "follow-up",
-        "title": "What if pressure appears with one movement or a scan was normal?",
-        "html": "<p>Pressure during dressing, bending or lying in a particular position is worth describing, but it does not identify which structure is responsible. Avoid repeatedly provoking it to decide whether a muscle is tight or an organ has moved. Bring the ordinary activity that triggers the feeling to the assessment.</p><p>A scan and a clinical examination answer different questions. Ask what your previous investigation assessed and whether anything else needs checking. <a href=\"https://www.nhs.uk/conditions/pelvic-organ-prolapse/\">NHS prolapse information describes a symptom history and examination</a>, sometimes in different positions. An ultrasound report by itself is not a pelvic floor strength or relaxation assessment.</p><p>Use this short appointment script: “I feel pressure when I do [ordinary movement]. It settles after [time or change], or it does not settle. My previous test was [test]. What did it rule out, and would a pelvic examination or movement assessment add useful information?” Describe any bladder or bowel change, pain, bleeding or visible bulge too.</p><p>Ask which activities are reasonable while waiting and what changes should bring the review forward. Do not assume every movement is harmful, or push through a painful movement because a previous test was reassuring. If a particular task is uncomfortable, discuss a manageable alternative with your clinician instead of testing it repeatedly.</p><p>You can ask why an examination is proposed, request a chaperone and discuss consent. Our <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/\">appointment guide</a> helps you prepare; use the urgent-care section above if new warning signs develop.</p>"
+        "title": "What if symptoms do not match an earlier examination?",
+        "html": "<p>Tell your clinician what persists or has changed, even if an earlier test was reassuring. A scan and a clinical examination answer different questions. Ask what the investigation assessed rather than treating a normal result as an explanation for every later symptom.</p><p><a href=\"https://www.nice.org.uk/guidance/ng123/chapter/Recommendations#assessing-pelvic-organ-prolapse\">NICE recommendation 1.6.6</a> says that when prolapse symptoms are not explained by the examination findings, clinicians should consider repeating the examination standing, squatting or at another time. That is an assessment decision to discuss, not an instruction to strain repeatedly or try to grade a prolapse at home. The <a href=\"https://www.nhs.uk/conditions/pelvic-organ-prolapse/\">NHS also describes examination in different positions</a> as part of assessment.</p><p>Bring a short follow-up note with three parts:</p><table><thead><tr><th>Part</th><th>Example wording</th></tr></thead><tbody><tr><td>Ordinary pattern</td><td>“The pressure appears during this usual activity or at this time of day.”</td></tr><tr><td>Change and accompanying symptoms</td><td>“Since the last visit, this has changed; I have also noticed these bladder, bowel or pain symptoms.”</td></tr><tr><td>Earlier assessment</td><td>“My previous test or examination was this. What did it assess, and would a repeat or different assessment help?”</td></tr></tbody></table><p>A sensation or a visible bulge alone cannot establish the cause or stage. You do not need to repeatedly provoke symptoms or compare photographs to justify a follow-up. Describe how ordinary activities are affected and ask what other explanations may need consideration.</p><p>Ask which activities are reasonable while waiting and what changes should bring the review forward. A prior reassuring result does not mean pushing through pain, and an unfamiliar sensation does not establish that every movement is harmful. Assessment should guide whether strengthening is appropriate.</p><p>You can ask why an examination is proposed, request a chaperone and discuss consent. Our <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/\">appointment guide</a> helps you prepare. Use the urgent-care section above if new warning signs develop.</p>"
       },
       {
         "id": "exercise",
@@ -159,6 +159,10 @@
       {
         "title": "RCOG: Pelvic organ prolapse",
         "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/"
+      },
+      {
+        "title": "NICE NG123: Assessment and management of pelvic organ prolapse",
+        "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations"
       }
     ],
     "related": [
@@ -175,7 +179,7 @@
       "width": 1200,
       "height": 800
     },
-    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support."
+    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support. Follow-up section substantially revised December 14, 2026. NICE NG123 recommendation 1.6.6 checked in the official indexed recommendations extract; direct page inaccessible. NHS prolapse assessment guidance checked directly. Original follow-up note; no independent clinical review claimed."
   },
   {
     "slug": "painful-periods-pelvic-floor",
