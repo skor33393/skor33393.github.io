@@ -37,7 +37,7 @@
     "2026-12-11-2200": "completed",
     "2026-12-12-2200": "completed",
     "2026-12-13-2200": "completed",
-    "2026-12-14-2200": "deployment_pending"
+    "2026-12-14-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -978,6 +978,41 @@
         "run_id": "2026-12-13-2200",
         "status": "updated",
         "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/add-waist-detail-to-outfit/",
+        "run_id": "2026-12-14-2200",
+        "status": "new",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ydce3q/daily_questions_thread_december_05_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-shoe-color-for-dress/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/color-depth-vs-brightness/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/find-discontinued-clothes/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1y9xlir/daily_questions_thread_december_01_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-winter-coat-color/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1722,6 +1757,20 @@
         "run_id": "2026-12-13-2200",
         "status": "updated",
         "verified_at": "2026-12-13T18:20:55.654513+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yjcz6s/newly_diagnosed_prolapse_and_terrified/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/how-long-do-kegels-take-to-work/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yi7f16/1_year_postpartum_my_nonprolapse_is_showing/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-heaviness-pressure/",
+        "run_id": "2026-12-14-2200",
+        "status": "updated",
+        "verified_at": "2026-12-14T18:20:43.357561+00:00"
       }
     ]
   },
