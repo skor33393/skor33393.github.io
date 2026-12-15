@@ -1,6 +1,6 @@
 {
   "run_id": "2026-12-15-2200",
-  "status": "deployment_pending",
+  "status": "completed",
   "scheduled_for": "2026-12-15T22:00:00+04:00",
   "started_at": "2026-12-15T18:04:09.656Z",
   "timezone": "Asia/Dubai",
@@ -322,5 +322,17 @@
     "https://bestme.mobi/stylist_ai/blog/unexpected-outfit-color-combinations/",
     "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/"
   ],
-  "prepared_at": "2026-12-15T18:16:08.311104+00:00"
+  "prepared_at": "2026-12-15T18:16:08.311104+00:00",
+  "completed_at": "2026-12-15T18:20:20.719008+00:00",
+  "deployment": {
+    "status": "built_and_verified",
+    "commit": "02f77a070e90f0f37a274573764769699e23837c",
+    "workflow_run_id": 49612799964,
+    "pages_built_at": "2026-12-15T18:17:14Z",
+    "workflow_confirmed_at": "2026-12-15T18:17:57.172889+00:00",
+    "workflow_status_method": "Existing authenticated GitHub CLI; exact head verified",
+    "verified_at": "2026-12-15T18:20:20.719008+00:00",
+    "checked": 448,
+    "passed": 448
+  }
 }

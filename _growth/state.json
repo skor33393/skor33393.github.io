@@ -38,7 +38,7 @@
     "2026-12-12-2200": "completed",
     "2026-12-13-2200": "completed",
     "2026-12-14-2200": "completed",
-    "2026-12-15-2200": "deployment_pending"
+    "2026-12-15-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1014,6 +1014,41 @@
         "run_id": "2026-12-14-2200",
         "status": "updated",
         "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/style-colorful-sneakers/",
+        "run_id": "2026-12-15-2200",
+        "status": "new",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fashion/comments/1yj94wg/does_this_blue_sweater_wash_me_out_friend_told_me/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+        "run_id": "2026-12-15-2200",
+        "status": "updated",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/buy-clothes-you-will-wear/",
+        "run_id": "2026-12-15-2200",
+        "status": "updated",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/work-holiday-party-no-dress-code/",
+        "run_id": "2026-12-15-2200",
+        "status": "updated",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ybofjy/daily_questions_thread_december_03_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+        "run_id": "2026-12-15-2200",
+        "status": "updated",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1772,6 +1807,13 @@
         "run_id": "2026-12-14-2200",
         "status": "updated",
         "verified_at": "2026-12-14T18:20:43.357561+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/AutismInWomen/comments/1ygf8b8/are_urinary_urgency_symptoms_common_among/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/bladder-habits-water-caffeine/",
+        "run_id": "2026-12-15-2200",
+        "status": "updated",
+        "verified_at": "2026-12-15T18:20:20.719008+00:00"
       }
     ]
   },
