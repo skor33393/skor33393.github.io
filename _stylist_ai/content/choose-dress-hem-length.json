@@ -5,7 +5,7 @@
   "description": "Compare dress lengths with your actual shoes before an alteration. Check movement, an asymmetric waist, the event and the finished outfit before cutting.",
   "category": "Everyday style",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-15",
   "sourcesChecked": "2026-12-04",
   "excerpt": "Choose a hem for your event and shoes, then check the whole dress before authorizing an alteration.",
   "quickAnswer": "Choose the shoes first, then ask a tailor to pin two possible hem lengths while you wear the dress. Compare the whole outfit standing and moving, including the side and back. A model’s photo can suggest a look, but it does not set the right length for your dress, proportions or event. Agree on the finished length and any changes to the lining before the fabric is cut.",
@@ -34,6 +34,11 @@
       "id": "petticoat-length",
       "title": "Should the petticoat be shorter than the dress?",
       "html": "<p>First decide whether you want the petticoat hidden or its edge deliberately showing. Those are different finished looks. Do not choose an exact shortening amount before trying the skirt and underlayer together.</p><p><a href=\"https://petticoatsdancefashion.com.au/help-in-choosing-a-petticoat/\">Petticoats Dance Fashion’s measuring guide</a> starts with the skirt’s waist-to-hem length and discusses both a visible edge and a slightly shorter petticoat. That is guidance for its styles, not one universal subtraction for every dress. The waistband position and the combination you intend to wear still matter.</p><table><thead><tr><th>Intended result</th><th>What to check together</th></tr></thead><tbody><tr><td>Hidden support</td><td>Whether the edge stays covered while you stand, sit and walk.</td></tr><tr><td>A visible decorative edge</td><td>Whether the amount showing looks deliberate and stays even enough for your preference.</td></tr><tr><td>More volume, but uncertain length</td><td>Try the underlayer before authorizing a dress alteration; agree which finished silhouette you want.</td></tr></tbody></table><p>Put both waistbands where you will actually wear them and add the event shoes. Measure according to the seller’s instructions, then ask which of its lengths and shapes suits your skirt. A narrow skirt and a very full underskirt need a real compatibility check; ordering by length alone leaves that unanswered.</p><p>Bring the chosen petticoat to the fitting if the dress is being hemmed. Ask the tailor to assess the complete outfit before cutting. For a visible trim, compare its color with the dress and shoes; for hidden support, check whether it shows through the outer fabric. Stylist AI can help explore the visible color combination, but it cannot set the petticoat length.</p>"
+    },
+    {
+      "id": "short-at-back",
+      "title": "What if the dress feels too short at the back?",
+      "html": "<p>Separate coverage from color. Tights can change opacity and the appearance of the outfit, but they do not add fabric to the dress hem. If the back feels too short for the way you want to wear it, changing the tights alone may leave the same practical problem.</p><p>Try the dress unpinned with your intended underlayers. Check the side and back in a mirror, then sit, walk and reach normally. Notice both the coverage you want and whether you keep pulling the dress down. A satisfactory front view does not settle the complete fit.</p><ul><li><strong>Keep it as a tunic outfit:</strong> try opaque leggings or trousers if you enjoy that look and it fits the occasion. Treat this as a deliberate outfit change.</li><li><strong>Choose another dress:</strong> compare a longer version or a different cut if you want to wear it as a standalone dress. Your body does not need changing to make the garment work.</li><li><strong>Ask about alteration:</strong> have a tailor inspect the available fabric, lining and construction before assuming the hem can be let down. A photo cannot establish the allowance.</li></ul><p>For a tunic-style option, compare leggings close to the dress color with a contrasting pair, using the same shoes. The first may give you a quieter combination; the second may make the layering more visible. Stylist AI can help explore that color choice after you have decided the outfit meets your coverage needs. If neither version feels right, keeping the dress is not an obligation.</p>"
     },
     {
       "id": "movement",
@@ -84,5 +89,5 @@
     "height": 800,
     "alt": "Three navy dresses on forms with tan shoes, comparing mid-calf, ankle and full-length hems beside a tailor’s measuring tape."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-04. Petticoat-length section added December 13, 2026; specialist retailer measurement guidance checked and its scope stated. Original fitting exercise; earlier source-check dates preserved."
+  "sourceCheckNote": "Earlier sources checked 2026-12-04. Petticoat-length section added December 13, 2026; specialist retailer measurement guidance checked and its scope stated. Original fitting exercise; earlier source-check dates preserved. Short-at-back section added December 15, 2026 as an original coverage and styling decision resource; no universal hem allowance or claim that tights lengthen a garment."
 }

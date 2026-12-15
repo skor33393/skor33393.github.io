@@ -1,0 +1,326 @@
+{
+  "run_id": "2026-12-15-2200",
+  "status": "deployment_pending",
+  "scheduled_for": "2026-12-15T22:00:00+04:00",
+  "started_at": "2026-12-15T18:04:09.656Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-15",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "windows": [
+      "Since previous complete scan",
+      "December9–15; expanded November16–December15 for unresolved styling decisions",
+      "Individual dates unknown in cached daily threads; thread dates separately recorded"
+    ],
+    "complete": false,
+    "watermark_advanced": false
+  },
+  "access_limits": [
+    "Recency/date searches returned old or irrelevant results; crawl dates not treated as publication dates.",
+    "Reddit cached originals and indexed evidence used with limits; several feeds cached2–3weeks behind. Current total engagement often unknown.",
+    "Both public Quora search pages inaccessible.",
+    "Google traffic challenge and Trends429; stopped without bypass. No actual PAA or verified rising query."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "observed_at": "2026-12-15T18:05:09.023Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past7days",
+    "search_type": "Web Search",
+    "category": "All",
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Canada",
+      "30days",
+      "Top/Rising",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-15T18:05:10.674Z",
+    "url": "https://www.google.com/search?q=color+analysis+questions&hl=en",
+    "people_also_ask": null
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-15-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-15-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "style-colorful-sneakers",
+      "outcome": "new",
+      "question": "How can I style colorful sneakers?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+      "thread_date": "2026-12-04",
+      "posted_date": null,
+      "votes": null,
+      "visible_replies": 3,
+      "evidence": "Full cached original question at lines139–163 asks whether a unisex blue/red colorway can work with feminine outfits. Three visible answers; current scores and individual dates unavailable. Editorial question removes gendered color assumptions.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/style-colorful-sneakers/",
+      "brief": {
+        "reader_decision": "Choose a color role for shoes in clothes already owned.",
+        "overlap_decision": "Existing unusual-color and comfortable-shoe guides do not demonstrate three outfits built around the same colorful sneakers.",
+        "original_resource": "Original three-outfit illustration, color-role table and socks/hem rehearsal.",
+        "app_role": "Explore garment color combinations with the shoe colors; physical try-on decides fit."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "hate-your-color-season-palette",
+      "outcome": "updated",
+      "question": "What should I do when someone says my sweater washes me out?",
+      "question_url": "https://www.reddit.com/r/fashion/comments/1yj94wg/does_this_blue_sweater_wash_me_out_friend_told_me/",
+      "thread_date": "2026-12-12",
+      "posted_date": "2026-12-12",
+      "votes": 16,
+      "visible_replies": null,
+      "evidence": "Full original question and dated indexed discussion accessible; direct page unavailable. Visible comments include +42 and +32; exact comment total unknown. Reader receives conflicting color and outfit-pairing feedback. No verdict about the person or photo reused.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+      "brief": {
+        "reader_decision": "Separate vague face-color feedback, outfit coordination, silhouette and lighting before changing clothes.",
+        "overlap_decision": "Existing compliments section owns feedback interpretation. Rewrite that section to address negative and mixed feedback rather than adding a duplicate page.",
+        "original_resource": "Original feedback-to-comparison matrix and specific second-opinion prompt.",
+        "app_role": "Supply color alternatives to compare without treating a season label as a verdict."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "buy-clothes-you-will-wear",
+      "outcome": "updated",
+      "question": "Does sweater bunching under the arms mean I need a different size?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ycio18/daily_questions_thread_december_04_2026/",
+      "thread_date": "2026-12-04",
+      "posted_date": null,
+      "votes": null,
+      "visible_replies": 2,
+      "evidence": "Full cached question and follow-up at lines381–409 discuss folds under the arms/bust when seated. One respondent, two advice replies and an author clarification visible; counts are lower bounds. Current scores unavailable.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/buy-clothes-you-will-wear/",
+      "brief": {
+        "reader_decision": "Compare movement, layering and cut before sizing down or altering a new sweater.",
+        "overlap_decision": "Existing general movement and knit-quality checks omit this specific fit uncertainty.",
+        "original_resource": "Standing/seated, underlayer and adjacent-cut comparison checklist.",
+        "app_role": "Compare colors after finding a comfortable fit; app cannot establish garment fit."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "work-holiday-party-no-dress-code",
+      "outcome": "updated",
+      "question": "Should I rent an outfit for a festive work outing or wear clothes I own?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yfrunk/daily_questions_thread_december_08_2026/",
+      "thread_date": "2026-12-08",
+      "posted_date": null,
+      "votes": null,
+      "visible_replies": 1,
+      "evidence": "Cached full question at lines257–270 concerns a company Nutcracker outing, holiday-festive wording and a planned rental. Editorial question isolates rent/rewear planning; one answer visible. No current scores, stock or rental terms verified.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/work-holiday-party-no-dress-code/",
+      "brief": {
+        "reader_decision": "Resolve the organizer’s expectations, fitting time and backup before booking a rental.",
+        "overlap_decision": "Existing festive separates and dress-code sections do not cover the rental decision. Add one scoped section.",
+        "original_resource": "Before booking/on arrival/backup planning table.",
+        "app_role": "Explore a color accent in an owned outfit; cannot settle event rules or rental availability."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-dress-hem-length",
+      "outcome": "updated",
+      "question": "Can leggings make a dress that feels too short at the back work?",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ybofjy/daily_questions_thread_december_03_2026/",
+      "thread_date": "2026-12-03",
+      "posted_date": null,
+      "votes": null,
+      "visible_replies": 1,
+      "evidence": "Full cached original question at lines186–207: front looks acceptable but back feels too short; asks about leggings. One answer and author clarification visible. Thread date known, individual date and votes unavailable.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+      "brief": {
+        "reader_decision": "Choose between wearing it as a tunic, a different dress or a construction-specific alteration assessment.",
+        "overlap_decision": "Hem guide mainly addresses shortening and petticoats; add the different problem of insufficient coverage.",
+        "original_resource": "Three-path coverage decision and full-outfit movement check.",
+        "app_role": "Compare dress/leggings/shoe colors after deciding whether the outfit meets coverage needs."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "bladder-habits-water-caffeine",
+      "outcome": "updated",
+      "question": "Should I drink less before going out when urgency disrupts my plans?",
+      "question_url": "https://www.reddit.com/r/AutismInWomen/comments/1ygf8b8/are_urinary_urgency_symptoms_common_among/",
+      "thread_date": "2026-12-09",
+      "posted_date": "2026-12-09",
+      "votes": 51,
+      "visible_replies": null,
+      "evidence": "Full indexed original and dated discussion accessible; direct page unavailable. Highest visible comment +36; exact comment total unknown. Practical subquestion derived from restricting fluids and precautionary toilet visits before outings. The original title asks about autism prevalence: no prevalence, causal or diagnostic claim is adopted. Sensitive personal details not retained.",
+      "platform": "Reddit",
+      "observed_at": "2026-12-15T18:12:22.022668+00:00",
+      "comments": null,
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/bladder-habits-water-caffeine/",
+      "brief": {
+        "reader_decision": "Plan an outing without default fluid restriction or an invented bladder-holding schedule.",
+        "overlap_decision": "Existing fluid guide owns hydration and urgency; add practical outing preparation instead of another medical article.",
+        "original_resource": "Three-item outing plan plus when symptoms need assessment.",
+        "app_role": "Support a clinician-approved strengthening routine when appropriate; not an acute-urgency tool or diagnostic service."
+      },
+      "selection_reason": "Prioritized fresh visible attention where available (+51 and +16), then distinct unresolved decisions in the expanded30day window. Unknown votes are not zeros; visible replies are lower bounds. Existing intent owners updated instead of duplicated."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1y0hhbw/official_result/",
+      "posted_date": "2026-11-19",
+      "votes": 48,
+      "reason": "Higher attention but physical/digital swatches and conflicting results already covered; no new useful change."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1xz3x73/can_i_have_sex_with_a_pessary/",
+      "posted_date": null,
+      "votes": null,
+      "reason": "Cached original accessible, exact date unavailable. Existing pessary intimacy section already answers device-specific removal and clinician instructions."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/1xzl7wl/would_it_be_okay_to_ask_my_pt_to_do_a_practice/",
+      "posted_date": null,
+      "votes": null,
+      "reason": "Cached feed full question, direct original unavailable. Existing first-appointment sections cover clothed rehearsal, external options and consent."
+    },
+    {
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/1y4pcc8/can_tight_pelvic_floor_cause_constipation/",
+      "posted_date": null,
+      "votes": null,
+      "reason": "Cached feed question, direct original unavailable. Existing coordination and constipation guides already address assessment; no extra strengthening advice."
+    },
+    {
+      "url": "https://www.reddit.com/r/eds/comments/1yc2xcj/hypermobility_and_prolapse_and_pelvic_floor/",
+      "posted_date": "2026-12-03",
+      "votes": 4,
+      "reason": "Postsurgical specialist/hypermobility decisions outside the app’s verified role."
+    },
+    {
+      "topic": "December12/11 prolapse progress and symptoms disagreeing with exam",
+      "reason": "Materially addressed December14; not counted again."
+    },
+    {
+      "topic": "December4 natural-fiber cool-color shopping, seller lookalikes, waist details and shiny formal colors",
+      "reason": "Covered in December11–14 updates."
+    },
+    {
+      "topic": "December8 satin, winter trousers, jeans alternatives, maxi-dress layers, travel shoes and tights",
+      "reason": "Covered in December11–13 batches."
+    },
+    {
+      "topic": "December3 brand quality and disputed listing photos",
+      "reason": "Existing buying/search guides cover decisions; no firsthand product test or seller allegation."
+    },
+    {
+      "topic": "November30 mixed aesthetics",
+      "reason": "Existing personal-style/season-dislike guides cover the decision."
+    },
+    {
+      "topic": "Removed December14 jewelry question; old pelvic-floor posts returned by recency search",
+      "reason": "Unavailable original or outside fresh window; not treated as current evidence."
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 1,
+      "unfilled": 4
+    },
+    "note": "Four health slots unfilled: other usable concerns overlap existing answers or require specialist decisions. Supporting incoming links do not count."
+  },
+  "review_status": "No independent clinician engaged; no review claim or draft diary publication.",
+  "validation": {
+    "commands_passed": 11,
+    "desktop_and_mobile_pages_checked": 12,
+    "layout": "passed; images, headings, Apple badges, Smart App Banner metadata and no horizontal overflow",
+    "protected_files_unchanged": 199,
+    "publication_dates_preserved": 150,
+    "private_evidence_directory": "/Users/aleksandrkorenev/Documents/ChatGPT/Ads/seo-site/../seo-daily/2026-12-15",
+    "visual_review": "New cover and desktop/mobile article layouts inspected; fluid-planning update section and historical-only private report inspected.",
+    "build": "44 Pelvic Gym articles and 107 Stylist AI articles; responsive new image variants prepared."
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 53675245,
+    "git_object_bytes": 93774848,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 946324755,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "illustrations": {
+    "new": 1,
+    "method": "built-in image_gen",
+    "production_assets": [
+      {
+        "path": "stylist_ai/blog/assets/illustrations/style-colorful-sneakers-800.webp",
+        "bytes": 25798
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/style-colorful-sneakers-400.webp",
+        "bytes": 9574
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/style-colorful-sneakers.webp",
+        "bytes": 57296
+      }
+    ],
+    "master_location": "Outside publishing repository",
+    "prompt_record": "_growth/illustration-prompts/2026-12-15.json"
+  },
+  "publication_summary": {
+    "new": 1,
+    "updated": 5,
+    "stylist_ai": 5,
+    "pelvic_gym": 1,
+    "stylist_ai_unfilled": 0,
+    "pelvic_gym_unfilled": 4,
+    "supporting_link_updates": 2
+  },
+  "supporting_updated_urls": [
+    "https://bestme.mobi/stylist_ai/blog/unexpected-outfit-color-combinations/",
+    "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/"
+  ],
+  "prepared_at": "2026-12-15T18:16:08.311104+00:00"
+}

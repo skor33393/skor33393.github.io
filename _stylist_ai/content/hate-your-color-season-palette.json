@@ -5,7 +5,7 @@
   "description": "Dislike your seasonal color-analysis result? Keep your favorite aesthetic, test small changes, and adapt a suggested palette without replacing your wardrobe.",
   "category": "Personal style",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-15",
   "sortOrder": 3,
   "excerpt": "A useful palette should help you get dressed. It does not have to replace your taste.",
   "quickAnswer": "You do not have to adopt a color-season palette you dislike. Keep the aesthetic you enjoy and test individual suggestions only where they help. You can change a shade’s placement, amount or styling without changing your appearance to qualify for another season. A palette is a styling aid, not an obligation.",
@@ -42,8 +42,8 @@
     },
     {
       "id": "compliments",
-      "title": "Do compliments prove that a color is right for you?",
-      "html": "<p>A compliment is useful feedback about a particular look, but it does not verify a season label. “I love that sweater” might refer to its color, shape, texture or the outfit as a whole. You do not have to dismiss the compliment; just keep the conclusion as specific as the feedback.</p><p>Before using other people's reactions to choose clothes, decide what you want to learn. These three questions lead to different decisions:</p><table><thead><tr><th>Your question</th><th>Useful feedback</th><th>A conclusion to keep narrow</th></tr></thead><tbody><tr><td>Do I enjoy wearing this?</td><td>Your own comfort and willingness to wear it again</td><td>This outfit belongs in my rotation.</td></tr><tr><td>What effect does this color create?</td><td>A description such as subtle, vivid or high contrast</td><td>This shade creates an effect I may want for this occasion.</td></tr><tr><td>Which version does someone prefer?</td><td>Their choice between two otherwise similar outfits, with a reason</td><td>This person prefers this version in this setting.</td></tr></tbody></table><p>For example, imagine that a coral sweater attracts comments at a party while your usual blue knit receives none at work. Different people and occasions make that an uneven comparison. You can keep the coral as a lively party option and the blue as an everyday favorite without using the number of comments to retype yourself.</p><p>If you want a second opinion, show the same outfit with two tops in consistent light. Ask, “What changes between these looks?” before revealing a season label or your own favorite. Then note your preference separately. Agreement can help you choose; disagreement does not require another purchase.</p><p>Stylist AI's suggested palette and combinations can supply the two options to try. The useful result is a repeatable outfit you like, even if it is not the outfit that receives the most compliments.</p>"
+      "title": "What if compliments and “washed out” feedback disagree?",
+      "html": "<p>A compliment or criticism describes someone’s reaction to a look; it does not verify a season label. “I love that sweater” can mean its color, shape or texture. “It washes you out” is even less specific. Ask what the person noticed before deciding that the sweater is wrong for you.</p><table><thead><tr><th>Feedback</th><th>Clarifying question</th><th>Useful comparison</th></tr></thead><tbody><tr><td>“The color washes you out.”</td><td>Do you mean low contrast, or a color cast in this photograph?</td><td>Compare two tops in consistent light, with similar shape and coverage if available.</td></tr><tr><td>“It does not go with the skirt.”</td><td>Is it the color pairing, fabric or overall outline?</td><td>Keep the sweater and change only the skirt first.</td></tr><tr><td>“The other sweater looks better.”</td><td>What do you prefer about that version?</td><td>Note differences in neckline, fit and texture as well as color.</td></tr><tr><td>“I love the outfit.”</td><td>What part caught your attention?</td><td>Keep the positive feedback specific instead of using it to retype your season.</td></tr></tbody></table><p>Suppose you enjoy a blue sweater, one friend dislikes it with your skirt and another likes how the color looks near your face. Those opinions may answer different questions. Try the sweater with another bottom before replacing it. Then ask whether the first combination was simply less appealing to that person.</p><p><a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s white-balance guidance explains why light and camera settings can change photographed colors</a>. If feedback is based on a photo, check a mirror and a comparable photo in consistent light. Do not treat a cast from one image as a diagnosis of your coloring.</p><p>Keep your own preference separate: “I like wearing this,” “I prefer the contrast in the other version,” or “I do not want to change anything.” Different people and settings make compliment counts an uneven test. Agreement may help a decision; disagreement does not require another purchase.</p><p>Stylist AI can supply palette and combination ideas for two options to try. The useful result is a repeatable outfit you enjoy, even when someone else prefers another version.</p>"
     },
     {
       "id": "wardrobe-experiment",
@@ -73,7 +73,12 @@
       "answer": "No. Different outfits, settings and people make compliment counts an uneven comparison. Ask what someone likes about a specific look, and keep your own wearing preference separate from their reaction."
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "title": "Adobe: Understanding white balance",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    }
+  ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
   "ctaTitle": "Use your palette as a source of ideas.",
   "ctaText": "Explore your suggested colors and combinations in Stylist AI, then choose the ideas that fit your taste and the clothes you love.",
@@ -88,5 +93,6 @@
   "related": [
     "season-neutrals-do-not-suit-me",
     "build-a-wardrobe-color-palette"
-  ]
+  ],
+  "sourceCheckNote": "Earlier sources checked 2026-10-26. Feedback section materially revised December 15, 2026; Adobe photographic-color guidance checked. Original feedback matrix distinguishes color, coordination, silhouette and personal preference."
 }

@@ -355,7 +355,7 @@
       {
         "id": "in-the-moment",
         "title": "What to discuss for managing an urgent episode",
-        "html": "<p>For established urgency being managed with professional guidance, a calm response can be useful. Lancashire and South Cumbria NHS suggests stopping, settling with a couple of comfortable breaths and using a mental distraction before walking to the toilet when the urgency eases. <a href=\"https://www.lscft.nhs.uk/our-services/service-finder-z/continence-service/pelvic-floor-physiotherapy/advice-controlling-your-bladder\">See its urge-management advice</a>.</p><p>Ask which strategy fits you rather than trying every technique at once. If muscle squeezing hurts, do not keep adding contractions to suppress the urge. If there is burning, suspected infection or emptying difficulty, seek assessment instead of trying to train through it. Our <a href=\"/pelvic_gym/articles/bladder-training-vs-kegels/\">training comparison</a> explains why bladder habits and muscle exercises need separate instructions.</p>"
+        "html": "<p>For established urgency being managed with professional guidance, a calm response can be useful. Lancashire and South Cumbria NHS suggests stopping, settling with a couple of comfortable breaths and using a mental distraction before walking to the toilet when the urgency eases. <a href=\"https://www.lscft.nhs.uk/our-services/service-finder-z/continence-service/pelvic-floor-physiotherapy/advice-controlling-your-bladder\">See its urge-management advice</a>.</p><p>Ask which strategy fits you rather than trying every technique at once. If muscle squeezing hurts, do not keep adding contractions to suppress the urge. If there is burning, suspected infection or emptying difficulty, seek assessment instead of trying to train through it. Our <a href=\"/pelvic_gym/articles/bladder-training-vs-kegels/\">training comparison</a> explains why bladder habits and muscle exercises need separate instructions.</p><p>If you are avoiding drinks before leaving home, the <a href=\"/pelvic_gym/articles/bladder-habits-water-caffeine/#before-going-out\">outing and fluid-planning checklist</a> offers practical questions to bring to your review without setting a universal drinking or holding schedule.</p>"
       },
       {
         "id": "new-after-therapy",
@@ -435,8 +435,8 @@
     "keyword": "urinary urgency in women",
     "researchNote": "Researched 2026-10-24. Symptom-explanation and care-navigation intent. Differentiates urgency, infection and retention; no diagnosis from frequency or urine volume alone.",
     "datePublished": "2026-10-24",
-    "dateModified": "2026-11-07",
-    "sourceCheckNote": "The What if urgency repeatedly flares after sex or a particular activity? section was checked on November 7, 2026. Earlier source-check dates remain unchanged."
+    "dateModified": "2026-12-15",
+    "sourceCheckNote": "The What if urgency repeatedly flares after sex or a particular activity? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. Contextual link to the outing-planning resource added December 15, 2026; earlier clinical source-check scope retained."
   },
   {
     "slug": "peeing-at-night-women",
@@ -655,6 +655,11 @@
         "html": "<p>Large drinks taken close together can fill the bladder quickly, while spreading fluids through the day may be more comfortable. DynamicHealth’s NHS bladder guidance discusses both timing and the effects of caffeine. <a href=\"https://dynamichealth.nhs.uk/help-and-advice/pelvic-health/bladder-health/\">See its fluid-management advice</a>.</p><p>Write down an ordinary day before making a change. Do you forget to drink during work and catch up with several large drinks in the evening? Is a giant travel mug actually several servings? These are practical questions, not evidence that any particular amount is wrong for you.</p><p>If nighttime trips are the main problem, review the evening pattern with your clinician. Our <a href=\"/pelvic_gym/articles/peeing-at-night-women/\">nocturia guide</a> explains why sleep and urine production may also matter. A rigid evening cutoff is not a complete treatment plan.</p>"
       },
       {
+        "id": "before-going-out",
+        "title": "Should I drink less before going out?",
+        "html": "<p>Do not make an outing depend on sharply restricting fluids. <a href=\"https://dynamichealth.nhs.uk/help-and-advice/pelvic-health/bladder-health/\">DynamicHealth’s NHS guidance explains that concentrated urine from cutting down fluids can irritate the bladder</a>. Follow any fluid allowance prescribed for your health, and ask how to fit bladder advice around it. Avoid replacing restriction with a large drink immediately before leaving; the timing pattern above is worth reviewing too.</p><p>Make a small practical plan for the outing:</p><ol><li><strong>Access:</strong> check where toilets are available and whether the route or venue meets your access needs. This is preparation, not a requirement to visit every toilet you pass.</li><li><strong>Your usual routine:</strong> keep the drinks and timing appropriate to your existing plan. If you are testing a caffeine change, avoid changing several other habits at once.</li><li><strong>A review point:</strong> note what limited the trip—sudden urgency, leakage, pain, frequent small voids or difficulty emptying—and bring the pattern to your clinician.</li></ol><p>For example, “I avoided drinks before a two-hour outing but still felt frequent urges” is useful information to discuss. It does not prove that you need further restriction or that the bladder is empty. The goal is to make ordinary activities more manageable while checking the cause.</p><p>If repeated precautionary toilet visits or fear of leakage are shaping every plan, ask about an individualized urgency-management or bladder-training approach. Do not invent a holding target or delay urination through pain. New burning, blood, pain or difficulty emptying needs assessment; see the help section below rather than treating those symptoms as a training challenge.</p><p>Pelvic Gym can support a strengthening routine when it is part of your assessed plan. It cannot identify the cause of urgency or replace a plan for an acute episode. The <a href=\"/pelvic_gym/articles/urinary-urgency-in-women/\">urgency guide</a> helps you prepare that discussion.</p>"
+      },
+      {
         "id": "caffeine",
         "title": "Try a gradual caffeine change if it fits your symptoms",
         "html": "<p>Caffeinated drinks can aggravate urgency or frequency in some people. Oxford Health advises reducing tea or coffee gradually to limit withdrawal headaches and trying alternatives such as water or decaffeinated drinks. <a href=\"https://oxfordhealth.nhs.uk/ababs/advice/drinking-for-a-healthy-bladder/\">Read its healthy-bladder drinking advice</a>.</p><p>Caffeine is not limited to coffee: check tea, energy drinks, cola and chocolate drinks as well. A smaller serving or a decaffeinated substitute may be a simpler experiment than changing your entire diet. Keep the rest of the routine reasonably similar and record urgency, bathroom visits and comfort.</p><p>If the change makes no clear difference, bring that information to your appointment. You do not have to interpret a lack of improvement as a reason to restrict more and more drinks.</p>"
@@ -728,7 +733,7 @@
     "cta": "routine",
     "keyword": "water caffeine bladder habits",
     "researchNote": "Researched 2026-10-24. Fluid and caffeine habit-change intent. No fixed fluid dose, universal avoidance list or claim that a drink treats infection.",
-    "dateModified": "2026-11-07",
-    "sourceCheckNote": "The What if symptoms continue after I start drinking normally? section was checked on November 7, 2026. Earlier source-check dates remain unchanged."
+    "dateModified": "2026-12-15",
+    "sourceCheckNote": "The What if symptoms continue after I start drinking normally? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. Outing-planning section added December 15, 2026; DynamicHealth NHS fluid-management advice and NHS incontinence water guidance checked. Original practical prompts; no fixed fluid dose, delay interval, causal association or clinical-review claim."
   }
 ]

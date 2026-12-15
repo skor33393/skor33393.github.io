@@ -5,7 +5,7 @@
   "description": "Want to wear more color? Try six unexpected outfit combinations, learn how to adjust their proportions, and test new pairings with clothes you already own.",
   "category": "Outfit ideas",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-15",
   "sortOrder": 9,
   "excerpt": "You do not need a wardrobe full of statement pieces. Start with two colors and one outfit you already like.",
   "quickAnswer": "Try a familiar outfit with one new color partner: cobalt with chocolate, lavender with olive, or peach with burgundy. Keep the silhouette comfortable and change the amount of each color before deciding a pairing fails. A small accent is a useful first experiment, and enjoying the result matters more than following a formula.",
@@ -33,7 +33,7 @@
     {
       "id": "one-variable",
       "title": "Make the experiment easy to judge",
-      "html": "<p>Keep the garment shapes familiar while you explore color. If you simultaneously introduce a new silhouette, a bold print and unfamiliar shoes, it becomes harder to identify what you dislike.</p><ol><li>Choose a base outfit you already wear.</li><li>Add one color partner from the list.</li><li>Look at it with your usual shoes and bag.</li><li>Write a practical observation: “I like the lavender scarf, but not a whole lavender coat.”</li></ol><p>If it still does not feel right, leave it. A color experiment can be successful even when the answer is that you prefer your original outfit.</p>"
+      "html": "<p>Keep the garment shapes familiar while you explore color. If you simultaneously introduce a new silhouette, a bold print and unfamiliar shoes, it becomes harder to identify what you dislike.</p><ol><li>Choose a base outfit you already wear.</li><li>Add one color partner from the list.</li><li>Look at it with your usual shoes and bag.</li><li>Write a practical observation: “I like the lavender scarf, but not a whole lavender coat.”</li></ol><p>If it still does not feel right, leave it. A color experiment can be successful even when the answer is that you prefer your original outfit.</p><p>For a complete wardrobe example, compare <a href=\"/stylist_ai/blog/style-colorful-sneakers/\">three outfits built around the same colorful sneakers</a>. The clothes change, while the shoes stay fixed, so you can explore different color roles with pieces you own.</p>"
     },
     {
       "id": "repeat",
@@ -71,5 +71,6 @@
   "related": [
     "mix-patterns-and-prints",
     "build-a-wardrobe-color-palette"
-  ]
+  ],
+  "sourceCheckNote": "Earlier sources checked 2026-12-12. Contextual link to the colorful-sneaker demonstration added December 15, 2026."
 }

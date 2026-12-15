@@ -28,6 +28,7 @@ TOPICS = [
                 ('Keep personal style at the office', 'personal-style-casual-office'),
                 ('Choose your first blazer', 'choose-first-blazer'),
                 ('Choose shoes for a walking commute', 'comfortable-alternatives-to-sneakers'),
+                ('Build outfits around colorful sneakers', 'style-colorful-sneakers'),
                 ('Compare greens for a softer palette', 'soft-summer-green'),
                 ('Care for dark denim', 'keep-dark-jeans-dark'),
                 ('Choose a layer under a blouse', 'what-to-wear-under-blouses'),

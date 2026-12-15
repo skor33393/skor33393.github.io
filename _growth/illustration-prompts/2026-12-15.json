@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "use_case": "illustration-story",
+  "article_slug": "style-colorful-sneakers",
+  "prompt": "Create an original premium editorial fashion illustration for a helpful article about styling colorful sneakers. Landscape composition, aspect ratio 3:2. Warm ivory background, three equally spaced full-body adult female fashion figures standing naturally, clean modern painted/colored-pencil editorial style with crisp readable clothing shapes, faces understated. Every figure wears EXACTLY the same unbranded low-top sneakers: cream body, cobalt blue side panels and small muted red heel accents, off-white soles; both shoes clearly visible without cropping. LEFT outfit: relaxed navy trousers ending above shoe top, ivory short-sleeve tee, simple navy small bag. CENTER outfit: flowing cream midi skirt, dusty-blue cardigan, cream small shoulder bag. RIGHT outfit: straight dark indigo jeans ending above shoe top, muted brick-red knit sweater, dark navy bag. Shoes should be prominent enough to understand that the same colorful pair works with three different outfits. Distinct overall outfit silhouettes, calm clear visual hierarchy, balanced generous whitespace, no text, no letters, no labels, no logos, no watermarks, no borders, no phone, no UI, no decorative color swatches. Full figures, complete heads and shoes with comfortable margins. These are three styling ideas, not a before/after transformation. Natural varied adult faces, realistic comfortable proportions.",
+  "production_asset": "stylist_ai/blog/assets/illustrations/style-colorful-sneakers.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 57296,
+  "visual_review": "Same cream, blue and red sneakers clearly shown under three distinct outfits; complete figures and footwear, no text or logos. Color and silhouette change together."
+}
