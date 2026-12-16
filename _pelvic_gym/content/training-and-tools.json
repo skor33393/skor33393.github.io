@@ -179,6 +179,11 @@
         "html": "<p>Biofeedback makes a body signal visible or audible. <a href=\"https://www.kentcht.nhs.uk/leaflet/biofeedback-for-the-pelvic-floor/\">Kent Community Health</a> explains a clinical system that reads pelvic muscle electrical activity through a probe and displays it on a screen. That system measures activity; it does not send a stimulating current into the muscle. Consumer products vary, so check exactly what a particular device measures.</p><p>Ask what its numbers mean, how placement affects the reading, and who will help interpret an unexpected result. A display is only useful if you understand the action being measured. Also check whether the product is a sensor, a weight, an electrical stimulator or a combination. These terms are not interchangeable.</p>"
       },
       {
+        "id": "resting-reading",
+        "title": "What if the EMG reading stays up after I stop squeezing?",
+        "html": "<p>Electromyography (EMG) records electrical activity in muscles. Ask the person who supervised the test to walk you through one contraction and the rest that followed it. <a href=\"https://www.kentcht.nhs.uk/leaflet/biofeedback-for-the-pelvic-floor/\">Kent Community Health describes a biofeedback system that displays electrical activity from the pelvic floor muscles</a>. A higher number during effort and a return toward the starting reading answer different questions. You need the clinician’s explanation of what happened in your test before using the display to change an exercise plan.</p><table><thead><tr><th>Part of the trace</th><th>A question for the appointment</th></tr></thead><tbody><tr><td>Before the instruction</td><td>Which part are we using as my resting reference?</td></tr><tr><td>During the effort</td><td>What did you see when I tried the movement?</td></tr><tr><td>After the effort</td><td>Did the signal settle when I felt I had let go? Could we look at that part together?</td></tr></tbody></table><p>If you were told that the muscles are both tight and weak, ask how the plan addresses each finding. <a href=\"https://www.stgeorges.nhs.uk/wp-content/uploads/2025/05/PHP_PFR.pdf\">St George’s guidance on pelvic floor overactivity</a> describes addressing tension and the ability to relax before reassessing strength and considering strengthening. Pain, burning or difficulty releasing are reasons to get advice before doing more contractions.</p><p>A useful question is “My instructions list a hold time, but I’m unsure how to tell when I’ve released. What should I practice until you can check this again?” Avoid chasing a particular number or adding holds to improve a score. Pelvic Gym can time an agreed routine. It cannot read electrical activity or confirm that the muscle has relaxed.</p>"
+      },
+      {
         "id": "score-and-pain",
         "title": "What if the device says “correct” but you ache afterward?",
         "html": "<p>Do not let a score overrule new pelvic pain or aching after a session. A display reports information from the device; it does not establish that the exercise dose is suitable for you or explain a symptom that appears later. Pause the provoking exercise and ask a pelvic-health clinician how to proceed rather than increasing the difficulty.</p><p><a href=\"https://elht.nhs.uk/services/physiotherapy-pelvic-obstetric-and-gynaecological/physiotherapy-pelvic-obstetric-and-gynaecological\">East Lancashire Hospitals advises specialist physiotherapy advice for pain during pelvic floor exercise or abdominal or pelvic pain afterward</a>. This applies to the symptom, regardless of whether you used a timer, a game or a sensor. It is not a claim that one named product caused an injury.</p><table><thead><tr><th>Bring to the review</th><th>Question it can help answer</th></tr></thead><tbody><tr><td>The exact device and routine used</td><td>What does its feedback measure, and how was it interpreted?</td></tr><tr><td>When discomfort began and how long it lasted</td><td>Does the plan need changing or another assessment?</td></tr><tr><td>Other exercise done that day</td><td>Is the total routine different from the agreed dose?</td></tr></tbody></table><p>Read the safety instructions for that exact device and tell the clinician about insertion discomfort or difficulty releasing. Do not repeatedly test the same session to prove the score was right. For severe, worsening or associated urgent symptoms, follow the <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/#after-session\">care guidance in our therapy guide</a>.</p><p>Switching to Pelvic Gym would not resolve an unexplained painful response. The app is an option for organizing suitable strengthening after the plan has been clarified; it does not measure contraction quality or certify pain-free practice.</p>"
@@ -225,6 +230,10 @@
       {
         "title": "East Lancashire Hospitals: Pelvic floor exercise and pain",
         "url": "https://elht.nhs.uk/services/physiotherapy-pelvic-obstetric-and-gynaecological/physiotherapy-pelvic-obstetric-and-gynaecological"
+      },
+      {
+        "title": "St George’s NHS on pelvic floor overactivity",
+        "url": "https://www.stgeorges.nhs.uk/wp-content/uploads/2025/05/PHP_PFR.pdf"
       }
     ],
     "related": [
@@ -232,11 +241,11 @@
       "pelvic-floor-therapy-what-to-expect",
       "how-to-do-kegel-exercises"
     ],
-    "cta": "routine",
+    "cta": "assessment",
     "keyword": "kegel app vs biofeedback trainer",
     "researchNote": "Product-category comparison intent. Clinical sources and 2025 systematic review checked 2026-10-24. Pelvic Gym described only as guided iPhone exercise plans; no sensor, diagnosis, outcome superiority or connectivity claims.",
-    "dateModified": "2026-11-05",
-    "sourceCheckNote": "Earlier sections retain their recorded source-check dates. The What if the device says “correct” but you ache afterward? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources."
+    "dateModified": "2026-12-16",
+    "sourceCheckNote": "Earlier sections retain their recorded source-check dates. The What if the device says “correct” but you ache afterward? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. The EMG questions address the rest phase of a supervised test. Sources for this addition checked December 16, 2026."
   },
   {
     "slug": "yoga-pilates-and-pelvic-floor",

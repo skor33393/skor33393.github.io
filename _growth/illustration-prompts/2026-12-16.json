@@ -1,0 +1,24 @@
+[
+  {
+    "article_slug": "choose-peach-rose-blush",
+    "prompt": "Original premium beauty magazine illustration, hand-painted gouache on warm matte ivory paper. Landscape 3:2, top-down comparative flat lay. Exactly THREE identical open circular pans of powder blush with thin simple matte brass rims arranged in a precise horizontal row at equal scale. LEFT is a distinctly warm soft apricot-peach matte pressed powder, MIDDLE a balanced muted peach-rose (a soft coral pink), RIGHT a visibly cooler dusty rose-pink matte. Below each pan, show a single generous broad dry pigment brush streak of its matching shade running down the page from opaque to feathered sheer, no gradients between colors, clean separate swatches. Fine little crumbs of powder near each pan, three distinct colors readable even at thumbnail size. Beautiful subtle tactile paper grain and soft daylight shadows. Ample breathing room all edges. No compacts with lids, no extra items or cosmetics, no hands, no faces, no words, markings, logos, watermarks, labels, numbers or frames. This is a visual teaching example of three colors and the same pigments applied lightly.",
+    "mode": "built-in image_gen",
+    "use_case": "illustration-story",
+    "production_asset": "stylist_ai/blog/assets/illustrations/choose-peach-rose-blush.webp",
+    "width": 1200,
+    "height": 800,
+    "visual_review": "Three distinct peach, coral-pink and dusty rose powders shown with lighter feathered swatches.",
+    "bytes": 101956
+  },
+  {
+    "article_slug": "business-trip-day-to-night-outfits",
+    "prompt": "Original landscape 3:2 painted editorial fashion illustration, tactile gouache on warm ivory paper, same stylish adult woman with short dark brown bob and medium brown skin shown twice, standing side by side, both entire figures, head and shoes comfortably inside the page, graceful natural realistic proportions. Work-to-dinner packing comparison. LEFT: she wears a tailored navy blazer OVER a buttoned white collared shirt tucked into straight navy trousers, black flat loafers, carrying a simple black work tote. RIGHT: the exact same woman, same navy trousers and black loafers, same open navy blazer, but now wearing a rich dark teal satin scoop-neck blouse with no collar instead of the white shirt, gold hoop earrings and holding a small slim black clutch. Front views with natural relaxed poses and same scale, one figure per half, ample breathing room, shadows only below feet. Clear readable contrast at the neckline. No words or letters, logos, watermarks, arrows, suitcase or background props. Show clothes and accessories clearly. Refined fashion magazine illustration for a practical packing article.",
+    "mode": "built-in image_gen",
+    "use_case": "illustration-story",
+    "production_asset": "stylist_ai/blog/assets/illustrations/business-trip-day-to-night-outfits.webp",
+    "width": 1200,
+    "height": 800,
+    "visual_review": "Same navy tailoring and shoes, white shirt and tote on the left, teal top and clutch on the right.",
+    "bytes": 54414
+  }
+]

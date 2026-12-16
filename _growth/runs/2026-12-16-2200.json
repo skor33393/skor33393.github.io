@@ -1,0 +1,596 @@
+{
+  "run_id": "2026-12-16-2200",
+  "status": "deployment_pending",
+  "scheduled_for": "2026-12-16T22:00:00+04:00",
+  "started_at": "2026-12-16T17:57:07.961Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-16",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "complete": false,
+    "watermark_advanced": false,
+    "windows": [
+      "Since last complete scan, focused on Dec 10–16 with Dec 9 boundary results and wider older discovery.",
+      "Dec 9 urgency question retained for documented Dec 16 activity and high attention."
+    ],
+    "method": "Public web index and accessible direct originals. Ranked dated useful questions by visible score and reply activity within the same platform. Scores are indexed snapshots. Reply counts are lower bounds on visible entries, including follow-ups or moderation. Individual thread replies use their own votes."
+  },
+  "access_limits": [
+    "Quora search for personal color analysis and pelvic floor exercises blocked by robots. Undated snippets excluded.",
+    "Some originals unavailable. Dated indexed question text used where identified.",
+    "US English Google search showed a traffic challenge. Stopped without requesting further results. No PAA, related searches or confirmed rising queries."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "http_status": 429,
+    "observed_at": "2026-12-16T17:58:14.088Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past 7 days",
+    "category": "All",
+    "search_type": "Web Search",
+    "comparison_window": null,
+    "query": null,
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Top and Rising",
+      "Canada",
+      "30 days",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-16T17:58:15.621Z",
+    "url": "https://www.google.com/search?q=how+to+choose+colors+for+clothes&hl=en&gl=us",
+    "people_also_ask": null,
+    "language": "en",
+    "country": "US"
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-16-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-16-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "selected": [
+    {
+      "app": "stylist_ai",
+      "slug": "gray-hair-wardrobe-colors",
+      "anchor": "hair-visible",
+      "outcome": "updated",
+      "question": "Should I show gray hair when comparing fabric drapes?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yjhmml/round_2_lets_see_if_actual_drapes_help/",
+      "posted_date": "2026-12-13",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 27,
+      "visible_replies": 21,
+      "comments": null,
+      "views": null,
+      "evidence": "Direct question and indexed discussion. Changed from earlier images to fabric with hair visible.",
+      "brief": {
+        "reader_decision": "Separate face-framing color from the outfit with natural hair in view.",
+        "overlap_decision": "Gray hair guide already has a closet comparison. It lacks a way to isolate changes between sessions.",
+        "original_resource": "Two fabrics by two hair arrangements with a repeat check.",
+        "app_role": "Shortlist two garment colors to test with real fabrics."
+      },
+      "selection_reason": "Direct question and indexed discussion. Changed from earlier images to fabric with hair visible. Gray hair guide already has a closet comparison. It lacks a way to isolate changes between sessions.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/gray-hair-wardrobe-colors/"
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-lipstick-color",
+      "anchor": "reference-photo",
+      "outcome": "updated",
+      "question": "How do I find a lipstick like one in a generated image?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ykvvsj/lipstick_shade_help/",
+      "posted_date": "2026-12-14",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 18,
+      "visible_replies": 6,
+      "comments": null,
+      "views": null,
+      "evidence": "Direct thread unavailable. Indexed original and six reply markers including moderation. Wants an affordable match to a screen look.",
+      "brief": {
+        "reader_decision": "Choose which qualities of a reference to reproduce within budget.",
+        "overlap_decision": "Existing lipstick photo section compares real products but does not translate a rendered reference.",
+        "original_resource": "Two-option shopping brief for rose-brown lips and finish.",
+        "app_role": "Compare colors with a familiar outfit without identifying a product."
+      },
+      "selection_reason": "Direct thread unavailable. Indexed original and six reply markers including moderation. Wants an affordable match to a screen look. Existing lipstick photo section compares real products but does not translate a rendered reference.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-lipstick-color/"
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "choose-peach-rose-blush",
+      "anchor": "three-pans",
+      "outcome": "new",
+      "question": "How do I choose between peach, rose and peach-rose powder blush?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ykddu6/need_help_with_blush/",
+      "posted_date": "2026-12-14",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 4,
+      "visible_replies": 14,
+      "comments": null,
+      "views": null,
+      "evidence": "Direct original and indexed date and score. Wants a matte affordable powder. Visible replies include moderation and follow-ups.",
+      "brief": {
+        "reader_decision": "Choose a blush using hue, finish, depth and price.",
+        "overlap_decision": "Season-specific makeup guides do not compare powders across these choices. New guide.",
+        "original_resource": "Illustrated three-pan swatch key and a two-candidate budget test.",
+        "app_role": "Use palette colors as references alongside a familiar top."
+      },
+      "selection_reason": "Direct original and indexed date and score. Wants a matte affordable powder. Visible replies include moderation and follow-ups. Season-specific makeup guides do not compare powders across these choices. New guide.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-peach-rose-blush/"
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "business-trip-day-to-night-outfits",
+      "anchor": "packing-list",
+      "outcome": "new",
+      "question": "How can I pack light for work meetings and evenings out?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ykhjmi/daily_questions_thread_december_14_2026/",
+      "posted_date": "2026-12-14",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 1,
+      "visible_replies": 2,
+      "comments": null,
+      "views": null,
+      "evidence": "Individual question in December 14 thread. Two replies visible on direct page, +3 and +1 in index. Thread score excluded.",
+      "brief": {
+        "reader_decision": "Decide which evening item makes a second outfit from business clothes.",
+        "overlap_decision": "Casual office and blazer guides do not solve luggage or changeover constraints. New guide.",
+        "original_resource": "Illustrated one-suit packing list, carry test and no-hotel change.",
+        "app_role": "Choose an evening top compatible with both separates."
+      },
+      "selection_reason": "Individual question in December 14 thread. Two replies visible on direct page, +3 and +1 in index. Thread score excluded. Casual office and blazer guides do not solve luggage or changeover constraints. New guide.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/business-trip-day-to-night-outfits/"
+    },
+    {
+      "app": "stylist_ai",
+      "slug": "wedding-guest-dress-color",
+      "anchor": "new-years-eve",
+      "outcome": "updated",
+      "question": "What can I wear to a New Year’s Eve cocktail wedding without sequins?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yi65dc/daily_questions_thread_december_11_2026/",
+      "posted_date": "2026-12-12",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 1,
+      "visible_replies": 4,
+      "comments": null,
+      "views": null,
+      "evidence": "December 11 thread directly accessible but partial. Dated December 12 question in indexed copy, four reply entries including clarification, +5 highest.",
+      "brief": {
+        "reader_decision": "Pick a cocktail outfit for a reception with no holiday theme.",
+        "overlap_decision": "The wedding guide covers themes. This question separates a calendar date from a theme.",
+        "original_resource": "Two dress-code examples and a table-light check.",
+        "app_role": "Compare two color directions with a fixed accessory."
+      },
+      "selection_reason": "December 11 thread directly accessible but partial. Dated December 12 question in indexed copy, four reply entries including clarification, +5 highest. The wedding guide covers themes. This question separates a calendar date from a theme.",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/"
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "leaking-urine-when-coughing",
+      "anchor": "before-paying",
+      "outcome": "updated",
+      "question": "Do I need to buy a device or treatment package for cough leaks?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/Menopause/comments/1yiabrn/51st_bday_gift_to_self_pee_leaks_everytime_i_cough/",
+      "posted_date": "2026-12-11",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 90,
+      "visible_replies": 81,
+      "comments": null,
+      "views": null,
+      "evidence": "Direct original and indexed discussion. High attention and concern about cost, ads and exercise volume.",
+      "brief": {
+        "reader_decision": "Decide what to check before spending on treatment.",
+        "overlap_decision": "Cough guide covers treatment but lacks a cost and evidence comparison.",
+        "original_resource": "Three questions to ask before paying for a device or package.",
+        "app_role": "Optional routine guidance after assessment. No equipment requirement."
+      },
+      "selection_reason": "Direct original and indexed discussion. High attention and concern about cost, ads and exercise volume. Cough guide covers treatment but lacks a cost and evidence comparison.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-urine-when-coughing/"
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-therapy-what-to-expect",
+      "anchor": "without-internal-work",
+      "outcome": "updated",
+      "question": "Can pelvic floor therapy help without internal work or a wand?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ylufoh/fixed_symptoms_with_just_stretching_and_no/",
+      "posted_date": "2026-12-15",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 15,
+      "visible_replies": 12,
+      "comments": null,
+      "views": null,
+      "evidence": "Indexed original asks about stretching alone and success rates. Direct page unavailable.",
+      "brief": {
+        "reader_decision": "Request and assess a non-internal treatment trial.",
+        "overlap_decision": "Existing external-start section explains consent. This covers outcomes and how to review care.",
+        "original_resource": "Functional goal and review script without a promised success rate.",
+        "app_role": "Use only if strengthening is part of assessed care."
+      },
+      "selection_reason": "Indexed original asks about stretching alone and success rates. Direct page unavailable. Existing external-start section explains consent. This covers outcomes and how to review care.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/"
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-exercises-with-pessary",
+      "anchor": "bowel-pressure",
+      "outcome": "updated",
+      "question": "What if a new pessary makes it hard to open my bowels?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yhvk2l/pessary_for_prolapse/",
+      "posted_date": "2026-12-10",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 10,
+      "visible_replies": 7,
+      "comments": null,
+      "views": null,
+      "evidence": "Indexed original and replies. Direct page unavailable. New pressure and bowel difficulty following fitting.",
+      "brief": {
+        "reader_decision": "Decide whether to contact the fitting team before routine review.",
+        "overlap_decision": "First fitting guide lacks post-fitting bowel symptoms and a contact example.",
+        "original_resource": "Call script distinguishing pressure, stool and urine passage.",
+        "app_role": "Training only if cleared. No device adjustment."
+      },
+      "selection_reason": "Indexed original and replies. Direct page unavailable. New pressure and bowel difficulty following fitting. First fitting guide lacks post-fitting bowel symptoms and a contact example.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/"
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "kegel-app-vs-biofeedback-trainer",
+      "anchor": "resting-reading",
+      "outcome": "updated",
+      "question": "What if my pelvic floor EMG stays high after a squeeze?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ylvox4/hypertonic_but_weak_pelvic_floor_should_i_be/",
+      "posted_date": "2026-12-16",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 8,
+      "visible_replies": 12,
+      "comments": null,
+      "views": null,
+      "evidence": "Indexed original and discussion. Direct page unavailable. Conflicting exercise instructions and difficulty returning to rest.",
+      "brief": {
+        "reader_decision": "Ask about the release phase and what to practice pending review.",
+        "overlap_decision": "Device guide covers high scores and pain but not an EMG rest trace.",
+        "original_resource": "Compare a work reading, a rest reading and symptoms with the clinician.",
+        "app_role": "Separate guided timing from electrical measurement."
+      },
+      "selection_reason": "Indexed original and discussion. Direct page unavailable. Conflicting exercise instructions and difficulty returning to rest. Device guide covers high scores and pain but not an EMG rest trace.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/kegel-app-vs-biofeedback-trainer/"
+    },
+    {
+      "app": "pelvic_gym",
+      "slug": "pelvic-floor-exercises-menopause",
+      "anchor": "urgency-without-leaks",
+      "outcome": "updated",
+      "question": "Can urgency after menopause matter even if I never leak?",
+      "wording": "editorial",
+      "platform": "Reddit",
+      "question_url": "https://www.reddit.com/r/Menopause/comments/1ygdjqm/feeling_the_need_to_pee/",
+      "posted_date": "2026-12-09",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 72,
+      "visible_replies": 21,
+      "comments": null,
+      "views": null,
+      "evidence": "Direct original. Indexed +72 with activity through December 16. Posted just outside seven calendar days, still active this week.",
+      "brief": {
+        "reader_decision": "Describe persistent urgency without wetness after an earlier check.",
+        "overlap_decision": "Menopause article covers embarrassment about leakage. This update separates an urge from a leak and a feeling of incomplete emptying.",
+        "original_resource": "Worked two-visit example and follow-up wording.",
+        "app_role": "No diagnosis or automatic strengthening for urgency."
+      },
+      "selection_reason": "Direct original. Indexed +72 with activity through December 16. Posted just outside seven calendar days, still active this week. Menopause article covers embarrassment about leakage. This update separates an urge from a leak and a feeling of incomplete emptying.",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-menopause/"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "platform": "Reddit",
+      "question": "Which staples to invest in?",
+      "reason": "Lifestyle inventory and purchase checks already covered.",
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1yldn4f/general_discussion_december_15_2026/",
+      "posted_date": "2026-12-15",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 0,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "What if the light changes across photos?",
+      "reason": "Existing photo guide already includes the background check.",
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1yizqyr/help_me_with_choosing_my_colors/",
+      "posted_date": "2026-12-12",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 5,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "Why do seasonal results differ?",
+      "reason": "Repeatable photos and physical fabric already covered.",
+      "url": "https://www.reddit.com/r/coloranalysis/comments/1ykmke6/its_always_different/",
+      "posted_date": "2026-12-14",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 5,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "Is a short outfit suitable for a work holiday party?",
+      "reason": "Covered in existing work-party and dress coverage pages.",
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1ylazi2/daily_questions_thread_december_15_2026/",
+      "posted_date": "2026-12-16",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 2,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "Are moving stones on embellished jeans normal?",
+      "reason": "Cannot assess construction or defect remotely.",
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1ylazi2/daily_questions_thread_december_15_2026/",
+      "posted_date": "2026-12-16",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 2,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "How long does constipation take to change after therapy?",
+      "reason": "Existing coordination and follow-up guidance covers this. No individual prediction.",
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/1ylfht7/new_pelvic_floor_therapy/",
+      "posted_date": "2026-12-15",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 3,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "Will symptoms after rectocele improve?",
+      "reason": "Adjacent postpartum recovery concerns covered. No individual prognosis.",
+      "url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yi9a7h/questions_regarding_rectocele/",
+      "posted_date": "2026-12-11",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 4,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Reddit",
+      "question": "When should I change my therapist?",
+      "reason": "Existing provider and progress guidance.",
+      "url": "https://www.reddit.com/r/PelvicFloor/comments/1yg5sbi/when_to_see_a_new_pelvic_floor_therapist/",
+      "posted_date": "2026-12-08",
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": 2,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    },
+    {
+      "platform": "Quora",
+      "question": "Should I wear red to a job interview?",
+      "reason": "Undated Quora snippet only, original blocked. No reliable fresh engagement.",
+      "url": "https://www.quora.com/Why-do-fashion-experts-recommend-wearing-red-in-some-form-when-going-to-a-job-interview-or-any-other-important-meeting",
+      "posted_date": null,
+      "observed_at": "2026-12-16T18:08:03Z",
+      "votes": null,
+      "comments": null,
+      "answers": null,
+      "views": null,
+      "outcome": "skip"
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 2,
+      "updated": 3,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 0,
+      "updated": 5,
+      "unfilled": 0
+    }
+  },
+  "review_status": "No clinician review claimed. No draft diary published.",
+  "supporting_updated_urls": [
+    "https://bestme.mobi/stylist_ai/blog/color-analysis-photo-lighting/",
+    "https://bestme.mobi/stylist_ai/blog/light-spring-makeup-colors/",
+    "https://bestme.mobi/stylist_ai/blog/personal-style-casual-office/",
+    "https://bestme.mobi/stylist_ai/blog/choose-shoe-color-for-dress/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-chair-therapy/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-relaxation/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-heaviness-pressure/",
+    "https://bestme.mobi/pelvic_gym/articles/tight-vs-weak-pelvic-floor/",
+    "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/"
+  ],
+  "publication_summary": {
+    "new": 2,
+    "updated": 8,
+    "stylist_ai": 5,
+    "pelvic_gym": 5,
+    "stylist_ai_unfilled": 0,
+    "pelvic_gym_unfilled": 0,
+    "supporting_link_updates": 9
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 54008299,
+    "git_object_bytes": 94700544,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 945991701,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "validation": {
+    "checked_layouts": 20,
+    "protected_files_unchanged": 199,
+    "publication_dates_preserved": 151,
+    "journal_validators": "passed for 51 Pelvic Gym pages and 116 Stylist AI pages",
+    "other_checks": [
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/analytics.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/analytics.js"
+      ],
+      [
+        "node",
+        "_pelvic_gym/tools/test-analytics.cjs"
+      ],
+      [
+        "node",
+        "_stylist_ai/test-analytics.cjs"
+      ],
+      [
+        "python3",
+        "_stylist_ai/test-city-guides.py"
+      ],
+      [
+        "python3",
+        "_stylist_ai/audit-city-editorials.py"
+      ],
+      [
+        "git",
+        "diff",
+        "--check"
+      ]
+    ],
+    "incoming_links": {
+      "gray-hair-wardrobe-colors": [
+        "color-analysis-photo-lighting"
+      ],
+      "choose-lipstick-color": [
+        "choose-peach-rose-blush"
+      ],
+      "choose-peach-rose-blush": [
+        "light-spring-makeup-colors"
+      ],
+      "business-trip-day-to-night-outfits": [
+        "personal-style-casual-office"
+      ],
+      "wedding-guest-dress-color": [
+        "choose-shoe-color-for-dress"
+      ],
+      "leaking-urine-when-coughing": [
+        "pelvic-floor-chair-therapy"
+      ],
+      "pelvic-floor-therapy-what-to-expect": [
+        "pelvic-floor-relaxation"
+      ],
+      "pelvic-floor-exercises-with-pessary": [
+        "pelvic-heaviness-pressure"
+      ],
+      "kegel-app-vs-biofeedback-trainer": [
+        "tight-vs-weak-pelvic-floor"
+      ],
+      "pelvic-floor-exercises-menopause": [
+        "urinary-urgency-in-women"
+      ]
+    },
+    "visual_review": "Desktop and mobile illustration layouts, all ten mobile sections, badges, Smart App Banner metadata, FAQ controls, topic hubs, Pelvic Gym search and filters, and private historical charts passed.",
+    "build": "44 Pelvic Gym and 109 Stylist AI article records, including separate city collection."
+  },
+  "illustrations": {
+    "new": 2,
+    "method": "built-in image_gen",
+    "production_assets": [
+      {
+        "path": "stylist_ai/blog/assets/illustrations/choose-peach-rose-blush-400.webp",
+        "bytes": 5916
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/choose-peach-rose-blush-800.webp",
+        "bytes": 26214
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/choose-peach-rose-blush.webp",
+        "bytes": 101956
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/business-trip-day-to-night-outfits-400.webp",
+        "bytes": 7284
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/business-trip-day-to-night-outfits-800.webp",
+        "bytes": 19370
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/business-trip-day-to-night-outfits.webp",
+        "bytes": 54414
+      }
+    ],
+    "master_location": "Outside publishing repository",
+    "prompt_record": "_growth/illustration-prompts/2026-12-16.json"
+  },
+  "prepared_at": "2026-12-16T18:14:25.441040+00:00"
+}

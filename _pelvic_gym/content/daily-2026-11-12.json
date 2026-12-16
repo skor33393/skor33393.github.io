@@ -24,6 +24,11 @@
         "html": "<p>Make the first visit about comfort and everyday function as well as choosing a device. <a href=\"https://www.ouh.nhs.uk/media/feqdfy21/95514pessary.pdf\">Oxford University Hospitals' pessary leaflet</a> describes a clinical examination, sometimes more than one fitting attempt, and a check that the person can walk around and pass urine with the pessary in place. It says a properly fitted pessary should not cause pain. Your service should explain its own process and follow-up arrangements.</p><p>You can take this short question list to the appointment:</p><table><thead><tr><th>Before leaving</th><th>Ask or tell the fitting clinician</th></tr></thead><tbody><tr><td>Comfort during the visit</td><td>“This feels comfortable,” or describe any pain rather than assuming you should tolerate it.</td></tr><tr><td>Movement and bladder function</td><td>“How will we check that it stays in place during ordinary movement and that I can pass urine?”</td></tr><tr><td>Written device details</td><td>“Please write down the type, size, care instructions and who manages removal.”</td></tr><tr><td>What happens next</td><td>“Who should I contact if it slips, hurts or does not help, and when is the review?”</td></tr></tbody></table><p>The purpose is to leave with a plan you understand, not to decide the fit yourself. If the first option is unsuitable, ask what another fitting would involve. Do not change the size, insert an improvised substitute or add stronger contractions to keep it in place.</p><p>An exercise plan is a separate part of care. Ask whether your existing routine remains appropriate and which symptoms should make you pause and seek advice. Pelvic Gym can support suitable, agreed strengthening practice; it cannot perform the fitting or assess the response. Use the <a href=\"#symptom-review\">symptom guidance below</a> if problems develop after the appointment.</p>"
       },
       {
+        "id": "bowel-pressure",
+        "title": "What if I feel new bowel pressure after a fitting?",
+        "html": "<p>Contact the fitting service if you have new discomfort or trouble opening your bowels after a pessary is fitted. <a href=\"https://www.newcastle-hospitals.nhs.uk/services/gynaecology/pelvic-organ-prolapse-vaginal-pessary/\">Newcastle Hospitals advises asking the service for help with pain, bleeding or difficulty emptying the bowel or bladder</a>. You can call before your routine check. <a href=\"https://www.ouh.nhs.uk/media/feqdfy21/95514pessary.pdf\">Oxford University Hospitals explains that a well-fitted pessary should not hurt</a> and that more than one fitting can be needed.</p><p>Describe three things separately when you call. Is there a sensation of pressure or a repeated urge to open your bowels? Can you actually pass stool? Can you pass urine as usual? A pressure sensation on its own cannot tell you the size or position of the device.</p><p>For example, “I had a pessary fitted today. Since getting home I’ve felt new pressure when sitting. I can pass urine, but opening my bowels is difficult. What should I do now, and where can the fit be checked?” Tell the team about pain or bleeding and whether you were taught to manage this particular pessary yourself.</p><p>Follow the instructions for your device. If you were never taught removal, ask the team for help. Avoid trying to correct the pressure by squeezing harder. <strong>If you cannot urinate or have severe abdominal pain, seek immediate medical attention.</strong> <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK explains these urgent signs</a>.</p>"
+      },
+      {
         "id": "exercise-in-place",
         "title": "Must I remove it for every exercise session?",
         "html": "<p>Not automatically. <a href=\"https://www.whittington.nhs.uk/mini-apps/leaflet/?id=602\">Whittington Health’s prolapse leaflet says pelvic floor exercises can be done with a pessary in place</a>. Follow the instructions for your own device and care plan rather than creating a new removal routine because you are about to exercise.</p><p>If a physiotherapist prescribed exercises before you were fitted, tell them about the pessary and ask whether any instructions need changing. If you received the pessary without an exercise assessment, ask whether training is suitable for you and who can check your technique.</p><p>The permission to exercise with a device in place does not establish the number of repetitions, the strength of the effort or which other activities are suitable for you. Those are separate decisions.</p>"
@@ -88,6 +93,10 @@
       {
         "title": "Oxford University Hospitals: Vaginal pessary for prolapse",
         "url": "https://www.ouh.nhs.uk/media/feqdfy21/95514pessary.pdf"
+      },
+      {
+        "title": "Newcastle Hospitals on vaginal pessary care",
+        "url": "https://www.newcastle-hospitals.nhs.uk/services/gynaecology/pelvic-organ-prolapse-vaginal-pessary/"
       }
     ],
     "related": [
@@ -98,7 +107,7 @@
     "cta": "assessment",
     "keyword": "Can I do pelvic floor exercises with a pessary?",
     "datePublished": "2026-11-12",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-16",
     "sourcesChecked": "2026-12-12",
     "illustration": {
       "src": "/pelvic_gym/assets/illustrations/pelvic-floor-exercises-with-pessary.webp",
@@ -106,6 +115,6 @@
       "height": 800,
       "alt": "A woman discussing a calendar and care plan with a clinician, with a simple ring pessary on a tray."
     },
-    "sourceCheckNote": "The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged. The duration-and-review section was added December 5, 2026 using published NICE NG210 recommendations available in the official indexed text and RCOG patient information. The original review questions do not prescribe a stopping date; earlier source checks remain unchanged. The new first-fitting section was checked against Oxford University Hospitals’ published pessary leaflet on December 12, 2026. The appointment questions are an original practical resource; no independent medical review is claimed. Earlier source-check scope is unchanged."
+    "sourceCheckNote": "The goal-based follow-up section was checked against RCOG on November 26, 2026. Its appointment example is original editorial preparation; earlier source-check scope is unchanged. Intimacy section checked against Oxford University Hospitals pessary information on November 27, 2026; earlier source checks remain unchanged. The duration-and-review section was added December 5, 2026 using published NICE NG210 recommendations available in the official indexed text and RCOG patient information. The original review questions do not prescribe a stopping date; earlier source checks remain unchanged. The new first-fitting section was checked against Oxford University Hospitals’ published pessary leaflet on December 12, 2026. The appointment questions are an original practical resource; no independent medical review is claimed. Earlier source-check scope is unchanged. The post-fitting section covers new bowel pressure and when to contact the service. Sources for this addition checked December 16, 2026."
   }
 ]

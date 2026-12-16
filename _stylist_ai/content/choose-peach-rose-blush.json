@@ -1,0 +1,68 @@
+{
+  "slug": "choose-peach-rose-blush",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "sourcesChecked": "2026-12-16",
+  "title": "How do I choose between peach, rose and peach-rose blush?",
+  "seoTitle": "Peach vs. Rose Blush | How to Choose a Powder Shade | Stylist AI",
+  "description": "Compare three powder blush colors, separate a shade mismatch from too much shimmer, and narrow your choices to two options within your budget.",
+  "excerpt": "If your peach blush turns orange and your pink looks too bright, try these three swatches before buying another powder.",
+  "category": "Everyday style",
+  "keyword": "peach vs rose blush",
+  "quickAnswer": "Start with the blush you almost like. If it looks too orange, compare a rosier shade at a similar depth. If the color looks right until you turn toward the light, try a less reflective finish. If the first sweep is perfect and the second is too much, try using less of the same powder.",
+  "sections": [
+    {
+      "id": "three-pans",
+      "title": "Read the swatches from left to right",
+      "html": "<p>Imagine you want a soft peach flush with a hint of pink. The powder you already own looks lovely in the compact but more orange than you wanted on your cheeks. A shade called “peach rose” sounds promising. What should you look for when several powders share that name?</p><p>Use the illustration as a color key. The top of each brush mark shows a heavier deposit of color. The feathered end helps you picture the direction of a lighter application. These are painted examples, so check the effect of a real powder on your own skin.</p><table><thead><tr><th>Position</th><th>Color in this example</th><th>When to try it</th></tr></thead><tbody><tr><td>Left</td><td>Apricot peach with a golden note</td><td>You like warmth and your current pink feels too rosy.</td></tr><tr><td>Center</td><td>Peach-rose with a coral tint</td><td>You want to keep some warmth and lose some orange.</td></tr><tr><td>Right</td><td>Dusty rose with less yellow</td><td>You prefer a distinctly pink flush.</td></tr></tbody></table><p>Look at the middle and right swatches with the left one covered. Then uncover it and hide the right. Which two would you actually want to compare? You can skip the third direction entirely.</p>"
+    },
+    {
+      "id": "finish",
+      "title": "Is it the shade or the shine?",
+      "html": "<p>Picture two powders. One looks pleasantly pink when you face the mirror but gives a bright gold reflection as you turn. The second looks orange from every angle. Those are two different shopping problems.</p><p>For the first, keep the pink and look for a matte or less reflective version. For the second, compare a more rose-colored powder in a similar finish. If a powder looks pale and chalky even when applied lightly, compare a deeper version of the same color family before switching from peach to pink.</p><p>Try describing the change in a single sentence. “The peach is right, but I want less shimmer” gives you a much shorter list than “I need a better blush.”</p>"
+    },
+    {
+      "id": "two-candidates",
+      "title": "Compare two powders without buying both",
+      "html": "<p>Set a maximum price for one blush. Pick two candidates under that amount and look for individual samples. If you only have a photo, keep the decision open until you can compare the shade in a more familiar setting.</p><ol><li>Use your usual base and a familiar shirt. Start with a clean brush and a light application of a product you can use hygienically. <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">The FDA recommends washing your hands, following product directions and keeping makeup for personal use</a>. Avoid applying a shared tester to your face.</li><li>Look at the result from a normal conversation distance. Check it again as you turn your head. Note the color and the surface sheen separately.</li><li>Try the second option in similar light with the same base. If a photo helps you remember, keep the same camera position. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">White balance affects the way colors appear in a photo</a>.</li></ol><p>When samples are unavailable, use the powder you have to find out how much a lighter application changes the result. You might already own the color you wanted.</p>"
+    },
+    {
+      "id": "shopping-note",
+      "title": "Take a specific request to the counter",
+      "html": "<p>Here is a sample shopping note. “I have a shimmery apricot powder. I want a matte peach with a little more rose, visible in one light layer. I have $18 to spend.” The price is an example budget. A store can use those details to narrow the choices even if its products have completely different shade names.</p><p>Try the finalist with your usual <a href=\"/stylist_ai/blog/choose-lipstick-color/\">lip color</a>. If you love both products separately but find the combined look too intense, repeat it with a softer application of one. That small change may be enough.</p><p>Choose a top you wear often from a color family you like in your Stylist AI palette. Wear it for both comparisons. The app can help you choose a second outfit color to check, while the mirror tells you how the blush wears with your usual clothes.</p><p>Working from a saved picture? Use the <a href=\"/stylist_ai/blog/choose-lipstick-color/#reference-photo\">lipstick reference exercise</a> to describe the color and finish you want.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need warm undertones to wear peach blush?",
+      "answer": "You can try peach whenever you like the effect. Compare a peach and a pink at similar depth and decide which one works with the makeup you usually wear."
+    },
+    {
+      "question": "How can I find a matte peach-rose blush on a budget?",
+      "answer": "Set a price ceiling, ask for two powders within it and check the finish as you turn toward the light. Try a personal sample when available before committing to a full compact."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA guidance on using cosmetics safely",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "Adobe on white balance",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    }
+  ],
+  "sourceNote": "The painted swatches and shopping note illustrate a comparison. They do not represent named products or measured shades.",
+  "related": [
+    "choose-lipstick-color",
+    "light-spring-makeup-colors"
+  ],
+  "ctaTitle": "Choose a color to wear with your blush",
+  "ctaText": "Open Stylist AI to find two colors from your palette that you already wear. Compare the same blush with each top.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/choose-peach-rose-blush.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Three illustrated powder blushes with feathered swatches, from apricot peach through coral peach-rose to dusty pink."
+  }
+}

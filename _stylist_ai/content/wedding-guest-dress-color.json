@@ -5,7 +5,7 @@
   "description": "Decide whether a pale dress fits the invitation, keep the silhouette you love and compare clearer color alternatives without buying a whole new look.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-04",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-16",
   "sourcesChecked": "2026-11-04",
   "sortOrder": -10,
   "excerpt": "Decide whether a pale dress fits the invitation, keep the silhouette you love and compare clearer color alternatives without buying a whole new look.",
@@ -20,6 +20,11 @@
       "id": "playful-theme",
       "title": "What if the invitation gives a theme rather than a clear dress code?",
       "html": "<p>A phrase such as “botanical sparkle” gives a creative direction, but it may not tell you whether the hosts expect casual separates, cocktail clothes or formal evening wear. Write the theme and the level of formality on separate lines. <a href=\"https://emilypost.com/advice/wedding-guest-attire\">Emily Post’s guidance</a> treats the invitation, timing, nature of the ceremony and local custom as clues to appropriate guest clothing.</p><table><thead><tr><th>Part of the brief</th><th>What to establish</th><th>A possible outfit decision</th></tr></thead><tbody><tr><td>Formality</td><td>The actual dress code and ceremony requirements</td><td>Choose a suitable dress, jumpsuit or separates first.</td></tr><tr><td>Theme</td><td>Whether a color, print or accessory is enough</td><td>Use one themed detail instead of replacing the whole outfit.</td></tr><tr><td>Venue</td><td>Walking surfaces, weather and any coverage needs</td><td>Check shoes and a practical layer before buying a decorative extra.</td></tr></tbody></table><p>Ask a specific clarification if the invitation leaves this open: “I’m planning a green dress with a small metallic bag. Is a themed accessory enough, and what level of formality should I aim for?” This is a sample message, not a report of a host’s approval. Their answer matters more than a generic interpretation of the theme.</p><p>Once the requirements are clear, start with a piece you can wear again. For our imaginary botanical theme, a suitably formal green dress could carry the color while a familiar metallic bag supplies the sparkle. Another guest might use a botanical print and simpler accessories. Neither choice is automatically right for a different invitation.</p><p>Use Stylist AI to explore color combinations within the brief. It cannot decide whether the hosts permit a particular color or whether an accent satisfies their request. If a detail remains uncertain, resolve that before paying for a final-sale outfit.</p>"
+    },
+    {
+      "id": "new-years-eve",
+      "title": "What about a New Year’s Eve cocktail reception without sequins?",
+      "html": "<p>A December 31 invitation can specify cocktail attire with no holiday theme at all. For a reception-only invitation, read the directions for that event. <a href=\"https://emilypost.com/advice/wedding-guest-attire\">Emily Post points to the invitation, timing and local custom</a> when judging formality. The date alone doesn’t oblige you to wear glitter, velvet or festive colors.</p><p>Try one of these combinations if you want the outfit to feel special without sparkle.</p><ul><li><strong>Color as the detail.</strong> Try a deep raspberry cocktail dress with a smooth finish, dark shoes and a simple bag. If you like the shape but want a quieter color, try the same idea in ink blue.</li><li><strong>Shape as the detail.</strong> Try a dressy pantsuit with a draped top in a neighboring color, such as aubergine under plum. Check the couple’s guidance if you’re unsure about separates.</li></ul><p>Try the outfit under a dining-room light and sit down with the jacket or wrap you expect to keep on. If the part you liked disappears under that layer, bring the color up to the neckline or change the layer. Keep the shoes and bag fixed while you choose between colors. The <a href=\"/stylist_ai/blog/choose-shoe-color-for-dress/\">shoe guide</a> can help if that last detail is still open.</p>"
     },
     {
       "id": "two-decisions",
@@ -91,5 +96,5 @@
     "height": 800,
     "alt": "Rose, medium blue and plum full-skirt midi dresses on a rack, showing three color alternatives with the same basic silhouette."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-04. The playful-theme section was checked against Emily Post’s wedding-guest guidance on December 12, 2026. The example theme and clarification message are original editorial resources; earlier source-check dates remain applicable."
+  "sourceCheckNote": "Earlier sources checked 2026-11-04. The playful-theme section was checked against Emily Post’s wedding-guest guidance on December 12, 2026. The example theme and clarification message are original editorial resources; earlier source-check dates remain applicable. The New Year’s Eve examples illustrate a reception with a stated cocktail dress code. Sources for this addition checked December 16, 2026."
 }

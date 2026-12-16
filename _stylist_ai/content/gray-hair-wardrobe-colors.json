@@ -5,7 +5,7 @@
   "description": "Explore wardrobe colors as your hair turns gray, with small outfit comparisons, ways to adjust contrast and a practical alternative to replacing all your clothes.",
   "category": "Color analysis",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-10-31",
+  "dateModified": "2026-12-16",
   "sourcesChecked": "2026-10-26",
   "excerpt": "Silver hair does not come with a compulsory new palette. Start with the clothes you already like.",
   "quickAnswer": "You do not need to switch automatically to cool colors or replace your wardrobe when you go gray. Revisit a few outfits with your current hair visible, compare lighter and deeper accents, and keep the combinations you enjoy. A season label is optional.",
@@ -24,6 +24,11 @@
       "id": "closet-test",
       "title": "A three-outfit closet check",
       "html": "<ol><li><strong>Keep the foundation.</strong> Wear your usual trousers, shoes and everyday makeup, if any.</li><li><strong>Test a familiar neutral.</strong> Compare two tops you already own, such as charcoal and cream. Use the actual fabrics rather than their names.</li><li><strong>Add a favorite color.</strong> Try a plum cardigan, teal scarf or another shade you personally enjoy. These are ideas, not a prescribed gray-hair palette.</li><li><strong>Check ordinary conditions.</strong> Look in the mirror and take a simple reference picture in consistent light.</li><li><strong>Choose what gets worn.</strong> Note one outfit you would happily repeat this week.</li></ol><p>A garment can stay in your wardrobe even if it is not the winner of a face-framing comparison. You might prefer it layered or simply like it for other reasons.</p>"
+    },
+    {
+      "id": "hair-visible",
+      "title": "Should I cover my gray hair when comparing fabrics?",
+      "html": "<p>Leave your hair visible for the outfit decision. If you are curious about its effect, make a second comparison with the hair gently pulled back. Changing your hair, the light and the fabrics all at once makes it hard to tell why a new set of pictures feels different.</p><p>Pick two pieces of real fabric, such as a faded blue shirt and a deeper blue scarf. Fold them to show roughly the same area below your chin. Try these four views in one sitting.</p><table><thead><tr><th>Hair</th><th>Faded blue</th><th>Deep blue</th></tr></thead><tbody><tr><td>Worn as usual</td><td>Do you like the soft transition at the neckline?</td><td>Do you enjoy the stronger contrast with your hair?</td></tr><tr><td>Pulled back</td><td>Does this still feel like the softer option?</td><td>Would you choose it without the same frame of hair?</td></tr></tbody></table><p>Suppose you prefer the faded blue with your hair back and the deeper one with your usual silver bob. Wear the deeper scarf on days you like that contrast. You can keep the softer shirt for a different combination. A change in preference gives you a styling idea without settling a season label.</p><p>Repeat the first view last. If the wall or a white collar has changed color, check the <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/#camera-check\">camera setup</a>. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how white balance can shift colors throughout a photograph</a>. Try the two fabrics again in the mirror before drawing a conclusion.</p>"
     },
     {
       "id": "labels",
@@ -50,6 +55,10 @@
     {
       "title": "The Concept Wardrobe: Value, contrast and chroma",
       "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/seasonal-color-analysis-which-color-season-are-you"
+    },
+    {
+      "title": "Adobe on white balance",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
     }
   ],
   "related": [
@@ -66,5 +75,6 @@
     "alt": "Illustration of a silver-haired woman choosing a plum cardigan and teal scarf",
     "width": 1200,
     "height": 800
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-10-26. The gray hair comparison is an original exercise using real clothes. Sources for this addition checked December 16, 2026."
 }
