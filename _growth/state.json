@@ -39,7 +39,7 @@
     "2026-12-13-2200": "completed",
     "2026-12-14-2200": "completed",
     "2026-12-15-2200": "completed",
-    "2026-12-16-2200": "deployment_pending"
+    "2026-12-16-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1050,6 +1050,41 @@
         "run_id": "2026-12-15-2200",
         "status": "updated",
         "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yjhmml/round_2_lets_see_if_actual_drapes_help/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/gray-hair-wardrobe-colors/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ykvvsj/lipstick_shade_help/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-lipstick-color/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ykddu6/need_help_with_blush/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-peach-rose-blush/",
+        "run_id": "2026-12-16-2200",
+        "status": "new",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ykhjmi/daily_questions_thread_december_14_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/business-trip-day-to-night-outfits/",
+        "run_id": "2026-12-16-2200",
+        "status": "new",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yi65dc/daily_questions_thread_december_11_2026/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1815,6 +1850,41 @@
         "run_id": "2026-12-15-2200",
         "status": "updated",
         "verified_at": "2026-12-15T18:20:20.719008+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Menopause/comments/1yiabrn/51st_bday_gift_to_self_pee_leaks_everytime_i_cough/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-urine-when-coughing/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ylufoh/fixed_symptoms_with_just_stretching_and_no/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yhvk2l/pessary_for_prolapse/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ylvox4/hypertonic_but_weak_pelvic_floor_should_i_be/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/kegel-app-vs-biofeedback-trainer/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Menopause/comments/1ygdjqm/feeling_the_need_to_pee/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-menopause/",
+        "run_id": "2026-12-16-2200",
+        "status": "updated",
+        "verified_at": "2026-12-16T18:19:01.551615+00:00"
       }
     ]
   },
