@@ -40,7 +40,7 @@
     "2026-12-14-2200": "completed",
     "2026-12-15-2200": "completed",
     "2026-12-16-2200": "completed",
-    "2026-12-17-2200": "deployment_pending"
+    "2026-12-17-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1086,6 +1086,41 @@
         "run_id": "2026-12-16-2200",
         "status": "updated",
         "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ympacm/3_days_very_new_to_this_advice_please/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-17-2200",
+        "status": "new",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/handbags/comments/1ylwuvn/xmas_bonus_bag_celine_little_half_moon_color_help/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/",
+        "run_id": "2026-12-17-2200",
+        "status": "new",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ymcy6q/new_to_makeup_is_something_wrong_with_my_look/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/brown-or-black-mascara/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ymwpcd/good_eyeshadow_for_beginners/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/one-and-done-eyeshadow/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/handbags/comments/1yms8t8/how_do_you_choose_your_bags/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/buy-clothes-you-will-wear/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1886,6 +1921,41 @@
         "run_id": "2026-12-16-2200",
         "status": "updated",
         "verified_at": "2026-12-16T18:19:01.551615+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1ylsewm/pelvic_floor_exercises_during_pregnancy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yjudwf/severe_deep_burning_spasms_and_difficulty/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yj7zp5/lets_talk_prolapse/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ymujfp/bladderpelvic_floor_issues/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ymdqm7/pelvic_pressure_post_rectocele_surgery_after/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-organ-prolapse-exercise/",
+        "run_id": "2026-12-17-2200",
+        "status": "updated",
+        "verified_at": "2026-12-17T18:21:25.160240+00:00"
       }
     ]
   },
