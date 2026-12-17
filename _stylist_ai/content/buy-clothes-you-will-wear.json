@@ -62,6 +62,11 @@
       "html": "<p>Ask “When would I choose this instead of what I normally wear?” Give the answer a setting: tomorrow’s office day, next weekend’s walk or a confirmed celebration. You do not need to wear every item frequently. An occasional outfit can be worthwhile if you choose it for that role and can afford it.</p><p>Be cautious with cost-per-wear calculations based on a very optimistic denominator. A $120 item worn six times is $20 per wear before care; at thirty wears it is $4. Neither forecast proves the purchase is good. Use the calculation to notice the assumption, then decide whether the item still makes sense with fewer wears.</p><p>A sale countdown does not answer these questions. If an item fails a requirement that matters, a lower price has not removed the obstacle.</p>"
     },
     {
+      "id": "bag-duplicate",
+      "title": "Do I need another handbag if I already own a similar one?",
+      "html": "<p>Empty your usual bag onto a table. Make two groups, the things you carried yesterday and the things you only need for a particular trip. A second bag can earn its place by handling one of those trips better. Write down the exact moment you wished for a different bag.</p><table><thead><tr><th>When it happens</th><th>Problem with the current bag</th><th>What to test</th></tr></thead><tbody><tr><td>At the train gate</td><td>My pass is under everything else.</td><td>Can I reach it with one hand and close the bag again?</td></tr><tr><td>On a walk in a winter coat</td><td>The handle barely clears my sleeve.</td><td>Try the strap over the coat with the bag loaded.</td></tr><tr><td>At dinner</td><td>I take a work tote just to carry my glasses.</td><td>Does the small bag close around the case, phone and keys?</td></tr></tbody></table><p>Imagine you own a roomy tote and a slim crossbody. The new crossbody has a beautiful clasp, but your glasses case stops it closing too. You still need the tote on dinner nights. A slightly deeper bag might solve that problem even if it is the same color as one you own.</p><p>When shopping online, check the opening and usable interior as well as the outside measurements. Ask the seller about a narrow opening or a fixed divider, and check <a href=\"https://consumer.ftc.gov/articles/online-shopping\">the return terms and shipping costs</a> before testing it at home. If function is identical, call it a style purchase and decide whether that alone is worth the price. Stylist AI can help compare the color with your wardrobe once you know what fits.</p><p>If the shape works, compare <a href=\"/stylist_ai/blog/choose-handbag-color/#three-outfits\">black, burgundy and red against three everyday outfits</a>.</p>"
+    },
+    {
       "id": "decision",
       "title": "Give yourself three possible outcomes",
       "html": "<ul><li><strong>Keep or buy:</strong> the complete outfit works, the movement test is comfortable, care fits and the purpose is clear.</li><li><strong>Wait:</strong> you still need a measurement, a tailoring quote or a real occasion.</li><li><strong>Leave it:</strong> it repeats the same obstacle as a neglected item, or requires more spending than you want.</li></ul><p>After a few weeks, check what happened. If a quiet, practical purchase became a favorite, record why. If an exciting item stayed unworn, record the actual barrier. The aim is to improve your next decision with experience, not to make every past choice look perfect.</p>"
@@ -111,6 +116,10 @@
     {
       "title": "FTC: Textile and wool fiber labeling",
       "url": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
+    },
+    {
+      "title": "FTC guidance on online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
     }
   ],
   "related": [
@@ -122,7 +131,7 @@
   "ctaTitle": "Check the color part of your next purchase.",
   "ctaText": "Use Stylist AI to explore a suggested palette, outfit color combinations and camera-based color comparison. Bring those ideas back to your real wardrobe before deciding.",
   "datePublished": "2026-10-31",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-17",
   "sourcesChecked": "2026-10-31",
   "sortOrder": -1,
   "seoTitle": "Will you actually wear it? A better clothing purchase checklist | Stylist AI",
@@ -133,5 +142,5 @@
     "height": 800,
     "alt": "A woman comparing a plum cardigan with an existing cream shirt, jeans and teal skirt at home."
   },
-  "sourceCheckNote": "Earlier source checks retain their recorded dates. The What if the rare piece is only available in the wrong size? section was checked on November 4, 2026. The Can an online photo settle whether a jacket fits your palette? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Added body-versus-garment measurement guidance and an original flat-width example. Checked November 13, 2026; this does not imply a new review of every earlier section. Thin-knit purchase section added November 30, 2026; FTC fiber-labeling guidance checked November 28. Earlier source-check dates remain unchanged. Sweater-bunching checklist added December 15, 2026; FTC apparel-label guidance checked. Original try-on resource, with no diagnosis from a single photograph or shrinking promise."
+  "sourceCheckNote": "Earlier source checks retain their recorded dates. The What if the rare piece is only available in the wrong size? section was checked on November 4, 2026. The Can an online photo settle whether a jacket fits your palette? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Added body-versus-garment measurement guidance and an original flat-width example. Checked November 13, 2026; this does not imply a new review of every earlier section. Thin-knit purchase section added November 30, 2026; FTC fiber-labeling guidance checked November 28. Earlier source-check dates remain unchanged. Sweater-bunching checklist added December 15, 2026; FTC apparel-label guidance checked. Original try-on resource, with no diagnosis from a single photograph or shrinking promise. The everyday bag test is a worked shopping example. Sources for this addition checked December 17, 2026."
 }

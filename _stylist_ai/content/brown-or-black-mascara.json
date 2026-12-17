@@ -5,7 +5,7 @@
   "description": "Compare brown and black mascara by the definition you want, your usual eye makeup and how the product wears, with a simple decision checklist.",
   "category": "Everyday style",
   "datePublished": "2026-11-12",
-  "dateModified": "2026-11-12",
+  "dateModified": "2026-12-17",
   "sourcesChecked": "2026-11-12",
   "excerpt": "Compare brown and black mascara by the definition you want, your usual eye makeup and how the product wears, with a simple decision checklist.",
   "quickAnswer": "Try brown when you want a quieter lash outline and black when you want a more pronounced one. Neither is compulsory for a particular eye color or color season. Compare the effect with your usual makeup, then judge comfort and wear separately from the shade.",
@@ -24,6 +24,11 @@
       "id": "one-look",
       "title": "Keep the rest of the look familiar",
       "html": "<p>Imagine your everyday combination is a taupe shadow, rose lip color and a navy top. Try the mascara with that familiar combination before changing the shadow, eyeliner and lip color at the same time. Otherwise, you may like the new look without knowing which change mattered.</p><p>Use an ordinary mirror at your usual viewing distance. Ask whether you can see the lash definition you wanted and whether your eye makeup feels balanced to you. A close-up photograph alone can encourage you to judge details no one sees at conversation distance.</p><p>For a minimal routine, the <a href=\"/stylist_ai/blog/one-and-done-eyeshadow/\">one-eyeshadow guide</a> can help you keep the surrounding makeup simple. If you enjoy a stronger eye, keep that preference; softer is an option, not an improvement everyone needs.</p>"
+    },
+    {
+      "id": "bright-liner",
+      "title": "What mascara works with bright liner for a creative job?",
+      "html": "<p>If the colored line is the part you want people to notice, try the mascara you already own first. Keep the line the same width and check it with your eyes open from a few steps away. Can you still see the color? If the lashes draw all the attention, try a lighter application before spending money on another tube.</p><p>Suppose you wear a navy shirt and want an intentional flash of lilac for a shift at a beauty counter. These are two versions to practice at home.</p><table><thead><tr><th>Try</th><th>Look for</th><th>Keep it when…</th></tr></thead><tbody><tr><td>Lilac liner with brown mascara</td><td>The colored edge and a quieter lash line</td><td>You see the lilac clearly when your eyes are open.</td></tr><tr><td>The same liner with black mascara</td><td>A stronger dark outline against the lilac</td><td>The color still shows and you prefer the extra definition.</td></tr></tbody></table><p>For another shift, repeat the version you liked with a different eye-safe accent. You can use the colors in your work shirt or a Stylist AI palette to pick that accent. If the combination disappears from conversational distance, try changing the depth of the liner while leaving the lashes alone.</p><p>Use a pencil labeled for the eye area. <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">The FDA specifically warns against using lip liner around the eyes</a>. A favorite lipstick color can inspire the shade you look for in an eye product.</p>"
     },
     {
       "id": "wear",
@@ -75,5 +80,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Brown and black mascara wands beside matching pigment strokes and a small mirror."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-12. The lilac liner comparison is an original styling example. Sources for this addition checked December 17, 2026."
 }

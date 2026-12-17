@@ -7,7 +7,7 @@
     "category": "Bladder & symptoms",
     "excerpt": "A slow start or weak stream is a symptom to explain before choosing pelvic floor exercises.",
     "datePublished": "2026-10-28",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-17",
     "sourcesChecked": "2026-10-28",
     "quickAnswer": "Urinary hesitancy means difficulty starting or maintaining urine flow. Pelvic floor coordination can contribute, but it is only one possible cause. Arrange assessment for a new or persistent change instead of adding Kegels. If you cannot urinate or have severe abdominal pain, seek immediate medical care.",
     "takeaways": [
@@ -20,6 +20,11 @@
         "id": "meaning",
         "title": "Separate a slow start from incomplete emptying",
         "html": "<p><a href=\"https://my.clevelandclinic.org/health/diseases/urinary-hesitancy\">Cleveland Clinic describes urinary hesitancy</a> as difficulty starting or maintaining urine flow. You may notice a delay before urine starts, a consistently weak stream or stopping while you still feel you need to go. Contact a clinician when this is new or persistent.</p><p>The sensation of being incompletely empty does not tell you how much urine remains. If retention is a concern, a clinician can measure the amount left after urinating. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">NIDDK explains this postvoid residual measurement</a>, which can use ultrasound or a catheter.</p><p>Explain the change from your own usual pattern. “It takes longer to start in the morning and my stream is weaker” is more useful than deciding that a muscle must be too weak.</p>"
+      },
+      {
+        "id": "burning-and-flow",
+        "title": "Can burning and a suddenly weak stream wait for my therapy visit?",
+        "html": "<p><strong>Get emergency care now if you cannot pass urine, have severe abdominal pain or have severe or worsening pelvic pain.</strong> <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK describes the urgent signs of retention</a> and <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">the NHS lists emergency symptoms of pelvic pain</a>. If you can still pass urine but pelvic pain is accompanied by difficulty peeing, seek urgent medical advice now, even if the pain has eased between attempts.</p><p>A previous diagnosis of tight muscles may be relevant, but it cannot establish the cause of a new change in flow. A therapist’s appointment next week does not answer whether you need assessment today. Describe what is happening in plain language when you call.</p><blockquote>“Since this morning I’ve had pelvic burning. The stream starts and stops and I still feel full. The last time I passed urine normally was last night. Where should I be seen?”</blockquote><p>Tell the service if you have had a procedure recently, if there is blood in your urine or if you feel feverish. If you cannot pass urine at all, lead with that and seek emergency help immediately. There is no need to wait to measure the amount or complete a log.</p><p>Skip strength tests and app workouts while seeking care. After assessment, ask what explains the change, what to do if it happens again and whether pelvic floor therapy belongs in the plan.</p>"
       },
       {
         "id": "timing",
@@ -116,6 +121,6 @@
       "height": 800,
       "alt": "A fully clothed woman discussing a symptom notebook with a health professional in a calm consultation room."
     },
-    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026. The timing section was checked against NIDDK assessment and South Tees interval-based bladder-retraining guidance on December 13, 2026. Original comparison table; no universal stream-duration target or independent clinical review claimed."
+    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026. The timing section was checked against NIDDK assessment and South Tees interval-based bladder-retraining guidance on December 13, 2026. Original comparison table; no universal stream-duration target or independent clinical review claimed. The paired pain and flow section includes an example for seeking urgent help. Sources for this addition checked December 17, 2026."
   }
 ]

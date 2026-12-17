@@ -1,0 +1,77 @@
+{
+  "slug": "first-makeup-color-combination",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "sourcesChecked": "2026-12-17",
+  "title": "I’m new to makeup. Which colors should I try together first?",
+  "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
+  "description": "Build a first makeup look with two colors. Compare rose and berry lips with the same taupe eyeshadow and see what to change when the pairing feels off.",
+  "excerpt": "Keep the eye color and shirt the same, change the lip, then decide what you want to see first in the mirror.",
+  "category": "Everyday style",
+  "keyword": "I’m new to makeup. Which colors should I try together first?",
+  "quickAnswer": "Choose one thing you want people to notice. For a quiet everyday look, try a soft taupe eye with a sheer rose lip. For a stronger lip, keep the taupe and swap rose for berry. If you already love a color you own, start there and choose the second shade around it.",
+  "sections": [
+    {
+      "id": "first-choice",
+      "title": "What would you like to see in the mirror?",
+      "html": "<p>“Does this look good?” is a hard question to answer when every product is new. Try finishing one sentence before you open the makeup bag. “I want my eyes to stand out behind my glasses.” “I want to wear the plum lipstick I bought.” Or simply, “I want a little color that still feels like me.”</p><p>Put on a top you often wear. Choose the product that does the job in your sentence and try it alone. You might like the result enough to stop there. If you want a second color, give it a smaller job, such as a little definition around the eyes when the lip is already vivid.</p>"
+    },
+    {
+      "id": "two-looks",
+      "title": "Same navy shirt, same taupe shadow, two different looks",
+      "html": "<p>Look at the two portraits above. On the left, a rosy lip leaves the eye and cheek colors easy to notice. On the right, the deeper berry lip draws the eye down. The small strokes underneath each portrait show which color changed.</p><table><thead><tr><th>Your aim</th><th>First pairing</th><th>One adjustment</th></tr></thead><tbody><tr><td>A soft everyday look</td><td>Taupe and rose</td><td>If the pink disappears against your lips, try a slightly deeper rose.</td></tr><tr><td>A bold lip</td><td>Taupe and berry</td><td>If the lip takes over, try a sheerer berry before changing the eye.</td></tr><tr><td>More emphasis on the eyes</td><td>Plum shadow and the original rose lip</td><td>Keep the lip as it was and compare the plum with the taupe.</td></tr></tbody></table><p>These are starting points. A taupe that looks like a subtle shadow on one person can look pale and dusty on someone else. If that happens, try a deeper brown or cocoa that gives you the amount of shading you had in mind. Use the <a href=\"/stylist_ai/blog/one-and-done-eyeshadow/\">single-shadow comparison</a> to choose the depth.</p>"
+    },
+    {
+      "id": "one-change",
+      "title": "What if the colors work separately but feel busy together?",
+      "html": "<p>Cover the lower half of your face with a plain card for a moment, then lower it. If you love the eye look on its own and miss it as soon as the lip comes back into view, soften the lip. If you love both colors and only dislike the sparkle, try keeping one shiny finish.</p><p>For example, imagine wearing a metallic lilac shadow and a glossy raspberry lip. You like the lilac when you blink. Keep it. Compare the gloss with a less reflective raspberry you already own. You have learned something useful even if the original gloss wins.</p><p>For a cheek color, wait until you have seen the eye and lip together. If you want to add warmth or echo a rosy lip, the <a href=\"/stylist_ai/blog/choose-peach-rose-blush/\">peach and rose comparison</a> will help you test that choice.</p>"
+    },
+    {
+      "id": "feedback",
+      "title": "Ask for feedback that you can actually use",
+      "html": "<p>Try asking a friend, “Which do you notice first, the lipstick or the eyes? I’m trying to make the eyes stand out.” Ask in the light where you expect to wear the look. For a photo comparison, use the same spot and avoid filters. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how white balance changes colors across a photograph</a>.</p><p>Keep a short note in your own words. “Taupe with rose for work. Berry for dinner. The shadow feels too shiny under the office lights.” That last detail tells you what to look for the next time you shop.</p>"
+    },
+    {
+      "id": "safe-start",
+      "title": "What do I need to buy?",
+      "html": "<p>Start with what you have, even if it is just one lipstick. If you want to add a shadow, check the label for eye use. <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">The FDA advises using cosmetics only where intended</a>. Keep lip pencils away from the eyes, use clean tools and avoid sharing eye products. Stop using a product that irritates your eyes and get medical advice if irritation continues.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need foundation to compare eye and lip colors?",
+      "answer": "No. Compare the colors over the base you expect to wear, including bare skin if that is your preference."
+    },
+    {
+      "question": "Can I mix a cool shadow with a warm lip?",
+      "answer": "Yes. Try your favorite shadow with two lip colors of similar depth and compare the complete looks. You can keep the contrast if you like it."
+    },
+    {
+      "question": "What if I only wear glasses at work?",
+      "answer": "Put them on before choosing a work look. Check it from conversational distance so you see the frame color and the makeup together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA guidance on eye cosmetic safety",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    },
+    {
+      "title": "Adobe guide to white balance in photography",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    }
+  ],
+  "sourceNote": "The two portraits illustrate a styling exercise. The combinations are original examples and use no specific branded products.",
+  "related": [
+    "one-and-done-eyeshadow",
+    "choose-lipstick-color"
+  ],
+  "ctaTitle": "Choose a pair of colors to try.",
+  "ctaText": "Open Stylist AI on iPhone and use your suggested seasonal palette and makeup guide to pick one eye color and one lip color. Compare them with a top you wear often before you shop.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/first-makeup-color-combination.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
+  }
+}

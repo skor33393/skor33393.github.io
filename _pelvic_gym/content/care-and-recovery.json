@@ -257,6 +257,11 @@
         "html": "<p>Health New Zealand's <a href=\"https://www.healthnz.govt.nz/health-topics/pregnancy-maternity/having-a-healthy-pregnancy/exercise\">pregnancy exercise guidance</a> describes closing around the back passage and vagina, lifting inward, then relaxing. Keep breathing and avoid turning the attempt into a buttock squeeze. Do the exercise away from urination; stopping urine flow is not a practice routine.</p><p>Ask your midwife or pelvic health physiotherapist to help if the sensation is unclear. Your first useful question may be “How do I know I have let go?” rather than “How many can I do?” Write down the starting amount, rest periods and how to progress, especially if a previous pregnancy or pelvic condition has left you with different advice.</p><p>Our <a href=\"/pelvic_gym/articles/how-to-do-kegel-exercises/\">technique guide</a> can help you understand the instructions you receive. It cannot check the movement for you.</p>"
       },
       {
+        "id": "old-plan",
+        "title": "Can I use my old postpartum exercise sheet in this pregnancy?",
+        "html": "<p>Bring the sheet to your maternity appointment before adding repetitions or restarting the whole program. A routine designed for recovery after one birth may have been working toward a very particular goal. You might now be trying to prevent leaks, manage a symptom you already have or simply stay comfortable as your body changes.</p><p>The distinction matters. In a <a href=\"https://www.cochrane.org/evidence/CD007471_how-effective-pelvic-floor-muscle-training-undertaken-during-pregnancy-or-after-birth-preventing-or\">Cochrane review of pelvic floor training</a>, pregnant participants who started without leakage and practiced structured training were less likely to report leaking late in pregnancy. The evidence for treating leakage already present was less clear. Those results cannot tell you that adding more exercises to a previous plan will prevent a birth injury.</p><table><thead><tr><th>On the old sheet</th><th>What to ask this time</th></tr></thead><tbody><tr><td>A bridge or side-lying leg exercise</td><td>“What did this movement address last time, and is that still a goal?”</td></tr><tr><td>A pelvic floor squeeze</td><td>“Could you check whether I can release fully after the lift?”</td></tr><tr><td>A longer session lying on my back</td><td>“Would you change the position or duration for my stage of pregnancy?”</td></tr></tbody></table><p><a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">The NHS advises avoiding extended periods flat on your back in later pregnancy</a>. If your team has set restrictions, follow them and ask which items on the sheet are covered. If you have pain or pressure, discuss it before adding exercise. When your team recommends a specific strengthening routine, Pelvic Gym reminders can help you remember the agreed practice.</p>"
+      },
+      {
         "id": "positions",
         "title": "Choose a position that stays comfortable",
         "html": "<p>Supported sitting or side-lying can avoid the need to spend a long time flat on your back. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS advises avoiding prolonged flat-back exercise in later pregnancy</a> and stopping activity if you feel uncomfortable or unwell. A growing bump may change which positions work for you.</p><p>Do not treat a position change as losing progress. You are trying to practice a specific movement comfortably, not earn a harder version. If you have pelvic girdle pain or another restriction, ask which position your team recommends. The <a href=\"/pelvic_gym/articles/kegel-exercises-lying-sitting-standing/\">guide to exercise positions</a> explains general differences, but pregnancy advice takes priority.</p>"
@@ -315,6 +320,10 @@
       {
         "title": "RCOG: Reducing the risk of perineal tears",
         "url": "https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/reducing-your-risk-of-perineal-tears/"
+      },
+      {
+        "title": "NIDDK guide to pelvic floor muscle exercises",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises"
       }
     ],
     "related": [
@@ -325,8 +334,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor exercises during pregnancy",
     "researchNote": "Sources checked 2026-10-24. Distinguishes prevention from treatment evidence; dated Cochrane review identified. Avoids delivery or tear-prevention guarantees.",
-    "dateModified": "2026-12-04",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pregnancy restrictions and coordination with the maternity team section was checked against its linked sources on November 2, 2026. The perineal-massage comparison was checked against RCOG on November 11, 2026; its question table is an editorial resource and no clinical review is claimed. The appointment-value and home-plan section was revised using Leeds Teaching Hospitals perinatal physiotherapy guidance. Sources checked November 24, 2026; no independent clinical review is claimed.",
+    "dateModified": "2026-12-17",
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pregnancy restrictions and coordination with the maternity team section was checked against its linked sources on November 2, 2026. The perineal-massage comparison was checked against RCOG on November 11, 2026; its question table is an editorial resource and no clinical review is claimed. The appointment-value and home-plan section was revised using Leeds Teaching Hospitals perinatal physiotherapy guidance. Sources checked November 24, 2026; no independent clinical review is claimed. The previous-program example separates pregnancy guidance from a past recovery plan. Sources for this addition checked December 17, 2026.",
     "datePublished": "2026-10-24"
   },
   {
@@ -362,6 +371,11 @@
         "id": "daily-life",
         "title": "Plan daily activity separately from exercise repetitions",
         "html": "<p>The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS</a> encourages early short walks as part of postoperative care while emphasizing the time needed for tissue healing. “I can do my pelvic floor practice” does not answer whether you can lift a full laundry basket, resume your gym class or return to a physical job.</p><p>Make a practical list of the jobs waiting at home. Include pet care, shopping, changing bedding and anything involving children. Ask which tasks need help and for how long. Agree a way to increase activity and a review point, rather than treating one good morning as clearance for everything.</p><p>Ask about constipation management as well. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG's abdominal hysterectomy guide</a> discusses keeping stools easy to pass and the possible need for laxatives. Follow the medication advice you were given; do not strain to finish a bowel movement.</p>"
+      },
+      {
+        "id": "restriction-review",
+        "title": "Does “avoid lifting” mean I can never go back to the gym?",
+        "html": "<p>A restriction written for recovery does not establish a lifelong rule. Keep following it until your team clarifies how it applies to you. <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">The NHS advises avoiding heavy lifting during hysterectomy recovery</a> and getting exercise advice from the treating hospital. Your operation report matters, especially if another repair was performed at the same time.</p><p>If your follow-up note says “return to activity” and your physiotherapist has asked you to avoid impact, both instructions might apply to different tasks. Ask the clinician who set each restriction to spell out its scope. You can take the same short list to both appointments.</p><ol><li><strong>Today.</strong> “I’m comfortable walking. Does my current clearance extend to a class that includes jumping?”</li><li><strong>Next step.</strong> “Which part of the class should I leave out, and what would you want to assess before I try it?”</li><li><strong>Review.</strong> “Is this precaution for healing, for symptoms I have now or for a longer-term concern? Who should I check with, and when?”</li></ol><p>Ask for the answer in writing so that you and the therapist are working from the same plan. For an abdominal operation, <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG’s abdominal hysterectomy guide</a> can help you prepare questions about recovery. A reminder for prescribed pelvic floor practice in Pelvic Gym says nothing about readiness for jumping or lifting.</p>"
       },
       {
         "id": "follow-up",
@@ -408,7 +422,9 @@
     ],
     "cta": "assessment",
     "keyword": "pelvic floor exercises after hysterectomy",
-    "researchNote": "Sources checked 2026-10-24. Postoperative guidance prioritizes individual surgery, catheter/pack removal, normal urination and separation of contractions from internal devices or heavy activity."
+    "researchNote": "Sources checked 2026-10-24. Postoperative guidance prioritizes individual surgery, catheter/pack removal, normal urination and separation of contractions from internal devices or heavy activity.",
+    "dateModified": "2026-12-17",
+    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026."
   },
   {
     "slug": "pelvic-organ-prolapse-exercise",
@@ -448,6 +464,11 @@
         "id": "walking-and-training",
         "title": "Does walking replace pelvic floor exercises?",
         "html": "<p>Walking and a prescribed pelvic floor programme are different activities. <a href=\"https://www.nice.org.uk/guidance/ng210/chapter/Recommendations#managing-pelvic-floor-dysfunction\">NICE guideline NG210, recommendation 1.6.12</a>, says there is no evidence that unsupervised activity such as walking or swimming improves or worsens pelvic floor dysfunction symptoms. This is an evidence gap; it is not proof that walking cures prolapse, or that everyone must avoid it.</p><p>If you have been given a muscle-training plan, do not count a walk as its replacement without discussing that change. Equally, you do not need to turn a walk into a continuous series of squeezes.</p><p>Bring a specific walking task to your review: “I want to walk to the shops, but I notice heaviness before I get home.” Note the route, carrying load and when symptoms start. Ask whether the task, your support options or the exercise plan should change. Adjustments can then address a real activity instead of an arbitrary step target.</p><p>If you use a support device, our <a href=\"/pelvic_gym/articles/pelvic-floor-exercises-with-pessary/\">pessary and exercise guide</a> separates the questions about training, device care and follow-up.</p>"
+      },
+      {
+        "id": "pressure-after-repair",
+        "title": "What if pressure starts after a workout following a prolapse repair?",
+        "html": "<p>Pause the activity that brings on the new pressure and contact the service that performed the repair. Tell them even if you were cleared to resume exercise. Pressure alone cannot tell you whether the repair has changed. You do not need to repeat the workout to show that it happens.</p><p><a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-floor-repair-operation-recovering-well/\">RCOG describes a gradual return to activity after pelvic floor repair</a>. A change in routine can be easy to miss if you focus only on the heaviest weight. A class can include more time on your feet, more repetitions or a new movement. Include those details when you call.</p><table><thead><tr><th>What the team needs</th><th>An example of what you could say</th></tr></thead><tbody><tr><td>Previously comfortable activity</td><td>“I had been walking on level ground without pressure.”</td></tr><tr><td>What changed</td><td>“I added a standing class on the same day as my walk.”</td></tr><tr><td>Timing and other symptoms</td><td>“Pressure started later that evening. It was still there this morning. I can pass urine normally.”</td></tr></tbody></table><p>Ask which activities to pause, whether you need an examination and what to do before the next appointment. Follow the surgical service’s discharge advice. Contact them promptly for heavy or unpleasant-smelling bleeding or burning when you pass urine. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">Inability to urinate or severe abdominal pain needs immediate medical attention</a>. Seek emergency help for chest pain or shortness of breath after surgery.</p><p>Keep any change in app difficulty on hold. An exercise timer cannot check a repair or decide when you can progress.</p>"
       },
       {
         "id": "record",
@@ -511,6 +532,10 @@
       {
         "title": "NICE: Surgery for uterine prolapse, decision-aid user guide",
         "url": "https://www.nice.org.uk/guidance/ng123/resources/surgery-for-uterine-prolapse-user-guide-pdf-6725286113"
+      },
+      {
+        "title": "RCOG guidance on recovery after pelvic floor repair",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-floor-repair-operation-recovering-well/"
       }
     ],
     "related": [
@@ -521,9 +546,9 @@
     "cta": "assessment",
     "keyword": "pelvic organ prolapse exercise",
     "researchNote": "Sources checked 2026-10-24. Activity planning and treatment-options intent. Avoids promises of anatomical cure and universal exercise clearance; symptom-led review does not replace examination.",
-    "dateModified": "2026-12-14",
+    "dateModified": "2026-12-17",
     "datePublished": "2026-10-24",
-    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The New postpartum symptoms before the routine check section was checked against its linked sources on November 1, 2026. Walking section checked against the indexed official text of NICE NG210 recommendation 1.6.12 on November 12, 2026; earlier source-check dates remain applicable to the other sections. Recurrence and choices section checked against RCOG and NICE decision-aid guidance on November 27, 2026; no independent clinical review claimed. The earlier-treatment review section was checked against NHS prolapse assessment and NIDDK urinary-retention guidance on December 12, 2026. The handover table is an original appointment resource, not a clinical test. No independent clinical review is claimed."
+    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The New postpartum symptoms before the routine check section was checked against its linked sources on November 1, 2026. Walking section checked against the indexed official text of NICE NG210 recommendation 1.6.12 on November 12, 2026; earlier source-check dates remain applicable to the other sections. Recurrence and choices section checked against RCOG and NICE decision-aid guidance on November 27, 2026; no independent clinical review claimed. The earlier-treatment review section was checked against NHS prolapse assessment and NIDDK urinary-retention guidance on December 12, 2026. The handover table is an original appointment resource, not a clinical test. No independent clinical review is claimed. The repair example describes new pressure after a change in activity. Sources for this addition checked December 17, 2026."
   },
   {
     "slug": "painful-sex-and-pelvic-floor",

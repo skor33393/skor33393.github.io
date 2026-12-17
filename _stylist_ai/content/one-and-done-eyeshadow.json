@@ -5,7 +5,7 @@
   "description": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
   "category": "Everyday style",
   "datePublished": "2026-11-09",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-17",
   "sourcesChecked": "2026-11-09",
   "sortOrder": -3,
   "excerpt": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
@@ -40,6 +40,11 @@
       "html": "<p>Compare the pans you would use, not just the overall appearance of the case. A palette can be called neutral while containing several warm metallic colors you would rarely choose. Conversely, a cooler-looking palette may contain depths or finishes you do not enjoy wearing.</p><p>List three jobs before comparing products. They might be a light everyday wash, a deeper shade for definition and an optional reflective accent. You may only need the first job; buying more pans is not automatically better value.</p><table><thead><tr><th>Job</th><th>Question for each candidate palette</th></tr></thead><tbody><tr><td>Everyday wash</td><td>Is there a shade with the tone, depth and finish I actually want on an ordinary day?</td></tr><tr><td>Optional definition</td><td>Would I use this deeper shade, or does it duplicate something I own?</td></tr><tr><td>Optional accent</td><td>Do I enjoy the shimmer or color enough to use it beyond the first try?</td></tr></tbody></table><p>Imagine palette A has one useful rosy taupe and several golds you would ignore. Palette B has a similar taupe plus a deeper color you already enjoy. That makes B worth inspecting, but it still does not establish its formula or wear. A single shade might solve the task with less unused product.</p><p>Look for swatches of the exact product and check the maker’s intended eye-area use. If sampling in a shop, follow <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA guidance on avoiding shared eye cosmetics and using single-use applicators</a>. Do not put a shared tester directly on your eyelid.</p><p>Use Stylist AI’s suggested color direction as a starting shortlist, then judge the actual product. A Winter label does not require an all-gray palette or make every bronze forbidden. The useful result is knowing which shades you want to wear and why.</p>"
     },
     {
+      "id": "first-budget",
+      "title": "How do I choose a first cool-toned palette for under $30?",
+      "html": "<p>Start with the finished look you want to practice on a weekday. If it is a cool wash with a little depth near the lashes, identify the two shades that would create it in each palette. Cover the rest of the photo with a piece of paper. Would you still choose this palette if those were the only colors in it?</p><p>Here is a hypothetical shopping comparison with a $30 limit. These totals include delivery and tax, and assume you already have a suitable clean tool.</p><table><thead><tr><th>Option</th><th>Total</th><th>What you would practice</th></tr></thead><tbody><tr><td>Six shades, including a soft gray-brown and a deeper plum</td><td> $22</td><td>The wash alone, then the same wash with plum at the outer edge.</td></tr><tr><td>Twenty shades, including one muted taupe and many bright metallics</td><td> $29</td><td>Only the taupe if you dislike sparkle.</td></tr><tr><td>A taupe single and the dark shadow you own</td><td> $11</td><td>Both steps without another case.</td></tr></tbody></table><p>The small palette earns its place if you want the plum and the single would leave you without it. The larger one makes sense if experimenting with metallics is the point. If you already have both shades, practice once before deciding whether the palette solves anything.</p><p>Choose one direction from a makeup palette in Stylist AI, then look at the specific shade names and finishes in the product. Check the total at checkout and whether opened cosmetics can be returned. <a href=\"https://consumer.ftc.gov/articles/online-shopping\">The FTC explains what to check about shipping and returns</a>.</p>"
+    },
+    {
       "id": "wear-check",
       "title": "Check the look and the routine",
       "html": "<p>Look straight ahead, then turn slightly in the light. Check whether the color remains visible where you want it and whether the finish distracts from the effect you intended. Use the product’s directions for application rather than assuming that every powder, cream and stick works the same way.</p><p>Keep a three-line note after an ordinary wear: “Depth: light enough. Tone: liked with navy. Finish: too shiny for work.” Your next search is now more specific. A formula you enjoy using can be a better everyday choice than a fashionable shade that takes more effort than you want.</p>"
@@ -54,6 +59,10 @@
     {
       "title": "FDA: Eye cosmetic safety",
       "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    },
+    {
+      "title": "FTC guidance on online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
     }
   ],
   "faqs": [
@@ -72,5 +81,5 @@
     "height": 800,
     "alt": "Three powder-swatch pairs compare eyeshadow depth, rosy versus golden tone, and matte versus satin finish."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-09. Palette-audit section added December 13, 2026; FDA sampling guidance checked. Hypothetical palette comparison is original; no brand, formula or wear testing claimed."
+  "sourceCheckNote": "Earlier sources checked 2026-11-09. Palette-audit section added December 13, 2026; FDA sampling guidance checked. Hypothetical palette comparison is original; no brand, formula or wear testing claimed. The first-palette budget exercise uses hypothetical prices. Sources for this addition checked December 17, 2026."
 }

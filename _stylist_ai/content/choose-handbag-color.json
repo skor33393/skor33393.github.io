@@ -1,0 +1,72 @@
+{
+  "slug": "choose-handbag-color",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "sourcesChecked": "2026-12-17",
+  "title": "Should I buy a black, burgundy or red bag if I wear mostly neutrals?",
+  "seoTitle": "Black, Burgundy or Red Bag for a Neutral Wardrobe? | Stylist AI",
+  "description": "Compare black, burgundy and red handbags with camel, denim, cream and all-black outfits. Try a simple paper test before you choose an everyday bag.",
+  "excerpt": "Put the three colors beside the clothes you wore last week. The most useful bag may be the one that changes a familiar outfit.",
+  "category": "Everyday style",
+  "keyword": "Should I buy a black, burgundy or red bag if I wear mostly neutrals?",
+  "quickAnswer": "Choose black if you want a quiet match with dark clothes and shoes. Choose burgundy if you want some color that stays dark against a coat. Choose bright red if the bag is the detail you want people to notice. If you own a black bag you like in the same size, try burgundy and red first.",
+  "sections": [
+    {
+      "id": "three-outfits",
+      "title": "Which bag would you pick on a real morning?",
+      "html": "<p>The illustration shows the same shape and gold clasp in three colors. Imagine wearing the camel coat over the cream knit and jeans. The black bag outlines a dark shape against the coat. Burgundy keeps that depth and brings in a wine tone. Scarlet makes a stronger color statement.</p><p>Now move the bag to a different outfit. The difference between black and burgundy may matter most on a day when the coat is black too.</p><table><thead><tr><th>What you wear</th><th>Try first</th><th>What to look for</th></tr></thead><tbody><tr><td>Cream knit, blue jeans, tan boots</td><td>Burgundy</td><td>Do you like the dark red against blue denim without another red item?</td></tr><tr><td>Black coat, black boots, charcoal trousers</td><td>Scarlet</td><td>Is that bright spot exactly what you wanted, or do you miss the uninterrupted dark line?</td></tr><tr><td>Camel coat, striped shirt, colorful scarf</td><td>Black</td><td>Does a quieter bag leave room for the scarf you already love?</td></tr></tbody></table><p>Give each option a turn with your most frequent outfit. If you wear black five days a week, your answer for that coat deserves more weight than your answer for a dress you wear twice a year.</p>"
+    },
+    {
+      "id": "stand-in",
+      "title": "Make a bag-sized color sample",
+      "html": "<ol><li>Find a black T-shirt, a burgundy knit and a red scarf, or use colored paper. Fold each into a rectangle close to the front dimensions of the bag.</li><li>Put on your usual outer layer. Hold each rectangle where the bag will sit, at your hip for a crossbody or higher for a shoulder bag.</li><li>Step back from the mirror. Choose the sample you would carry out the door today. Do the same with your next two outfits.</li></ol><p>A sample shows how much space a color occupies. A small red bag can feel easy even if you dislike wearing a whole red sweater. For the final choice, check the actual finish and strap. A glossy surface or a wide, contrasting strap may change the effect.</p>"
+    },
+    {
+      "id": "repeat",
+      "title": "What if I already have several black bags?",
+      "html": "<p>Picture a black tote you carry to work and a small bag you want for dinner. Buying black again could make sense if the tote stays home every evening. If you own a small black bag too, put it beside the proposed purchase. Name the occasion when you would put the old one back and take the new one.</p><p>One example is a week of three choices. You reach for the existing black bag on Monday, burgundy with jeans on Friday and burgundy again with the camel coat on Sunday. Red looks best in the product photo but never wins at the door. In that wardrobe, burgundy adds more. Reverse the result if red is what makes you excited to wear your basics.</p><p>Still unsure whether you need another bag? Try the <a href=\"/stylist_ai/blog/buy-clothes-you-will-wear/#bag-duplicate\">carry test for similar bags</a> before comparing prices.</p>"
+    },
+    {
+      "id": "online",
+      "title": "Is the online photo showing red or wine?",
+      "html": "<p>Look for the same color in a close-up and in a full outfit. Compare the listing’s color name and product code, especially if a store sells several reds. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Camera white balance can shift the colors of the whole picture</a>. If the difference matters, ask for a daylight photo next to a neutral object or look in person.</p><p>Check the return window, final-sale terms and the cost of sending the bag back. <a href=\"https://consumer.ftc.gov/articles/online-shopping\">The FTC’s online shopping guide</a> lists details to verify before paying. If the shade is a gamble and the return would be expensive, waiting for an in-person comparison is a reasonable choice.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do my shoes need to match a burgundy bag?",
+      "answer": "No. Try black shoes with charcoal trousers or tan boots with denim. A single wine-colored accessory can be enough."
+    },
+    {
+      "question": "Can I wear an espresso bag with a black coat?",
+      "answer": "Yes. View them together in daylight and in the hallway where you get ready. If they blend more than you like, compare a lighter brown or a more distinct wine shade."
+    },
+    {
+      "question": "Should I choose a bag by my color season?",
+      "answer": "Use your palette to suggest options. A bag worn low sits beside your coat, trousers or skirt, so include those pieces in the final comparison."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adobe guide to white balance in photography",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "FTC guidance on online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
+    }
+  ],
+  "sourceNote": "The wardrobe combinations and sample exercise are editorial examples. The illustration compares colors without depicting a particular retail product.",
+  "related": [
+    "unexpected-outfit-color-combinations",
+    "build-a-wardrobe-color-palette"
+  ],
+  "ctaTitle": "Try an accessory color with your wardrobe.",
+  "ctaText": "Use Stylist AI on iPhone to explore combinations around a familiar neutral. Try the camera color comparison on a bag in the store, then check it next to the coat you actually wear.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/choose-handbag-color.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Three small shoulder bags in black, burgundy and scarlet in front of camel wool, a cream knit and blue denim."
+  }
+}

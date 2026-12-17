@@ -28,7 +28,7 @@
     {
       "id": "new-purchases",
       "title": "Use an outfit check for new purchases",
-      "html": "<p>Before buying a garment, name a complete outfit you can make with it immediately. For an everyday piece, try finding another combination you would realistically repeat. For a special-occasion item, one well-planned outfit may be enough.</p><p>If it requires new shoes, a new bag and a new jacket, decide whether you want that larger project. A “perfect palette match” can still be an impractical purchase. Conversely, a different shade may be useful if you like it with the clothes you own.</p>"
+      "html": "<p>Before buying a garment, name a complete outfit you can make with it immediately. For an everyday piece, try finding another combination you would realistically repeat. For a special-occasion item, one well-planned outfit may be enough.</p><p>If it requires new shoes, a new bag and a new jacket, decide whether you want that larger project. A “perfect palette match” can still be an impractical purchase. Conversely, a different shade may be useful if you like it with the clothes you own.</p><p>Before adding a second version of the same accessory, use the <a href=\"/stylist_ai/blog/buy-clothes-you-will-wear/#bag-duplicate\">everyday bag checklist</a> to decide what it would do differently.</p>"
     },
     {
       "id": "digital-or-physical",
