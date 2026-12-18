@@ -41,7 +41,7 @@
     "2026-12-15-2200": "completed",
     "2026-12-16-2200": "completed",
     "2026-12-17-2200": "completed",
-    "2026-12-18-2200": "deployment_pending"
+    "2026-12-18-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1122,6 +1122,41 @@
         "run_id": "2026-12-17-2200",
         "status": "updated",
         "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OliveMUA/comments/1ykkod3/am_i_going_crazy/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/olive-skin-color-analysis/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/malefashionadvice/comments/1yk4glq/can_i_pull_em_off/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/loafers-with-jeans/",
+        "run_id": "2026-12-18-2200",
+        "status": "new",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/makeuptips/comments/1yl369k/diy_wedding_makeup_trial_1/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/winter-wedding-makeup-trial/",
+        "run_id": "2026-12-18-2200",
+        "status": "new",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Weddingattireapproval/comments/1ynagnz/formal_winter_wedding/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Weddingattireapproval/comments/1ynij2g/redemption_arc_which_one_would_be_best/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/gold-or-silver-jewelry/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
       }
     ],
     "pelvic_gym": [
@@ -1957,6 +1992,41 @@
         "run_id": "2026-12-17-2200",
         "status": "updated",
         "verified_at": "2026-12-17T18:21:25.160240+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yml7dq/11_weeks_postop_when_will_i_be_back_to_normal/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ynwliu/i_want_all_your_constipation_tips/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ynqmq3/comment/19ub0c9tfmcyt/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/beyondthebump/comments/1ym0g5h/severe_bowel_urgency_after_birthing_two_kids_tmi/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/postpartum-bowel-urgency/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/beyondthebump/comments/1yn8k99/home_pelvic_floor_exercises/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/find-pelvic-floor-physiotherapy/",
+        "run_id": "2026-12-18-2200",
+        "status": "updated",
+        "verified_at": "2026-12-18T18:26:47.281115+00:00"
       }
     ]
   },
