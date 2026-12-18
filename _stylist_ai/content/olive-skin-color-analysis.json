@@ -5,7 +5,7 @@
   "description": "Confused by olive skin and conflicting color-season advice? Separate photo shifts from outfit preferences and compare actual fabrics without forcing a label.",
   "category": "Color analysis",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-18",
   "sortOrder": 4,
   "excerpt": "If the labels keep changing, make the comparison smaller. Start with the clothes in front of you.",
   "quickAnswer": "An olive skin description does not give you a complete wardrobe palette. If seasonal advice conflicts, compare actual fabrics in consistent light and separate different questions: light versus dark, muted versus vivid, and warmer versus cooler-looking colors. Record what you enjoy wearing without forcing every preference into one season.",
@@ -19,6 +19,11 @@
       "id": "photographs",
       "title": "Check the photograph before judging the garment",
       "html": "<p><a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains that white balance affects how colors appear in photographs</a>. If your face, wall and clothing all look warmer in one image, do not attribute that entire change to the garment beside you.</p><p>Use the same position, background and light for a comparison. Avoid beauty filters, and check the mirror as well as the images. If a cloud passes or the camera changes exposure noticeably, repeat the pair rather than comparing incompatible pictures. A photograph is useful evidence about that photograph; it is not a perfectly calibrated view of your coloring.</p>"
+    },
+    {
+      "id": "foundation-labels",
+      "title": "Can a foundation be both warm and olive?",
+      "html": "<p>Yes. A brand can use both words for one shade. In its Pro Filt’r Soft Matte range, <a href=\"https://fentybeauty.com/products/pro-filtr-soft-matte-longwear-foundation-290?country=US&variant=43451660697645\">Fenty Beauty describes shade 290</a> as medium with warm olive undertones. <a href=\"https://us.lisaeldridge.com/collections/the-foundation/products/the-foundation-shade-no-9-5\">Lisa Eldridge describes The Foundation 9.5</a> as light with a true olive undertone. These examples show how the brands describe their own products. They differ in depth, so using one as a substitute for the other would be a poor test of undertone.</p><p>When a model wearing a shade labeled warm looks greener to you than a model wearing one labeled olive, resist the temptation to sort the people in the photos. You need a comparison of products on your own skin. The light, background and exposure can differ between pictures.</p><ol><li><strong>Start with depth.</strong> Find a shade close to the lightness or darkness you want. If one option is obviously too light, set it aside for now.</li><li><strong>Compare nearby options in the same formula.</strong> Ask for two samples at a similar depth with different undertone descriptions. Try them side by side along the jaw, following the product directions.</li><li><strong>Describe the result.</strong> “The first leaves a peach stripe, the second blends at my jaw but looks too dark by my neck” gives you a specific next request. Ask for a lighter version of the second shade.</li></ol><p>Keep your clothing experiment separate. A foundation label cannot settle whether you prefer dusty blue or bright teal near your face. Try both colors from your Stylist AI suggestions with the same makeup and lighting.</p>"
     },
     {
       "id": "palette-exceptions",
@@ -64,6 +69,14 @@
     {
       "title": "Adobe: Understanding white balance",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Pro Filt'r Soft Matte Longwear Foundation — #290 | Fenty Beauty",
+      "url": "https://fentybeauty.com/products/pro-filtr-soft-matte-longwear-foundation-290?country=US&variant=43451660697645"
+    },
+    {
+      "title": "The Foundation Shade No 9.5 Light | Lisa Eldridge Beauty",
+      "url": "https://us.lisaeldridge.com/collections/the-foundation/products/the-foundation-shade-no-9-5"
     }
   ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
@@ -81,5 +94,5 @@
     "soft-summer-or-soft-autumn",
     "gold-or-silver-jewelry"
   ],
-  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions."
+  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions. The foundation comparison uses the manufacturers’ published shade descriptions. Sources for this addition checked December 18, 2026."
 }

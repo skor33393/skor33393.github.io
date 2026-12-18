@@ -6,7 +6,7 @@
     "description": "Sudden bowel urgency after birth deserves assessment. Prepare a useful symptom summary, discuss a plan before returning to work and understand the limits of Kegels.",
     "category": "Life stages",
     "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-18",
     "sourcesChecked": "2026-11-07",
     "excerpt": "Being dry from the bladder does not settle a bowel-control concern. Describe the urgency and ask for a plan that fits daily life.",
     "quickAnswer": "If bowel urgency after childbirth leaves you little time to reach a toilet, keeps recurring or threatens your return to work, contact your GP, maternity team or pelvic health clinician. Explain whether you have urgency alone, actual leakage or both. Do not assume time or extra Kegels will solve it without reviewing the cause and your current plan.",
@@ -25,6 +25,11 @@
         "id": "review",
         "title": "Ask for a review that addresses the bowel problem",
         "html": "<p><a href=\"https://www.nhs.uk/conditions/bowel-incontinence/\">NHS guidance recommends seeing a GP for bowel-control problems or persistent changes in stool</a>. If you already attend pelvic health physiotherapy, report that the bowel symptoms are not improving and ask whether further medical or specialist assessment is needed.</p><p>Bring your birth and recovery information if available, including any repair or later treatment, but do not try to infer a tear grade from symptoms. The <a href=\"https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/third-and-fourth-degree-tears-oasi/\">RCOG information about diagnosed third- and fourth-degree tears</a> concerns a specific injury; having urgency does not establish that diagnosis.</p><p>A useful opening is: “Since giving birth, I sometimes have very little warning before a bowel movement. It is limiting where I can go. Can we review the cause, my treatment and what to do before work resumes?”</p>"
+      },
+      {
+        "id": "shorter-warning",
+        "title": "Should I call before my checkup if I have less warning after another birth?",
+        "html": "<p>Call your GP or maternity team to explain the change and ask how soon to be seen. You can do that even if you are still reaching the toilet. A useful comparison is what you could do when you first felt the urge after your earlier birth and what you need to do now.</p><blockquote>“I used to be able to finish feeding the baby before going to the bathroom. Now I have to put everything down straight away. I have reached the toilet so far, but I’m avoiding the school run. Should my appointment be brought forward?”</blockquote><p>If stool has leaked, say so. Tell the clinician about a new change in stool consistency, trouble controlling gas, any known tear or repair, and whether the pattern is getting worse. <a href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/symptoms-causes\">NIDDK explains that bowel leakage has several possible causes</a>, including injury during childbirth. A shorter warning time by itself cannot identify an injury. You do not have to time yourself or deliberately delay using the bathroom to demonstrate the problem.</p><p><a href=\"https://www.nhs.uk/conditions/bowel-incontinence/\">The NHS advises a GP assessment for bowel-control problems or persistent changes in stool</a>. Get urgent medical advice for black or dark red stool or bloody diarrhea. If a clinician later suggests strength training, ask which practice to follow and how to tell if it is helping with warning or control.</p>"
       },
       {
         "id": "appointment-note",
@@ -96,6 +101,7 @@
       "width": 1200,
       "height": 800,
       "alt": "An appointment notebook with clock, calendar and work-bag icons beside care notes and keys."
-    }
+    },
+    "sourceCheckNote": "Earlier sources checked 2026-11-07. The phone example explains how a change in warning affects daily life. Sources for this addition checked December 18, 2026."
   }
 ]

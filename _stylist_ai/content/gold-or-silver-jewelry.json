@@ -5,7 +5,7 @@
   "description": "Unsure whether gold or silver jewelry suits you? Compare similar pieces, separate color from shine, and choose the metal you enjoy with your everyday outfits.",
   "category": "Accessories",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-18",
   "sortOrder": 6,
   "excerpt": "Compare the actual pieces you would wear. One wrist photo does not have to decide your jewelry collection.",
   "quickAnswer": "Try gold-colored and silver-colored pieces of similar size and finish with the same outfit, in the same light. Compare near your face if you are choosing earrings or a necklace. If you like both, you can wear both. The result is a jewelry preference; it does not have to establish your entire color season.",
@@ -29,6 +29,11 @@
       "id": "hair-tiebreaker",
       "title": "Should red hair or freckles break a gold-versus-silver tie?",
       "html": "<p>For the purchase in front of you, compare the actual pieces with your current look. A prediction based on a feature description does not tell you whether you prefer the earrings you are trying. You can enjoy gold with one outfit and silver with another without resolving a complete season label.</p><p>Use two short rounds. First, compare similar earrings with your hair worn as you usually wear it and one familiar top. Then, if you often tie your hair back, repeat with it tied back. Keep the jewelry, lighting and top the same. This asks how you want the finished look to work in two ordinary situations.</p><ul><li><strong>Same preference both ways:</strong> you have a practical favorite for this outfit.</li><li><strong>Different preference:</strong> keep two styling combinations; neither observation needs to invalidate the other.</li><li><strong>No clear preference:</strong> use comfort, design, price and likely wear to decide, or keep both options open.</li></ul><p>If photos disagree, return to the mirror and repeat under consistent conditions rather than treating hair color as a final vote. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">White balance affects photographic color</a>; our <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">photo guide</a> explains how to keep comparisons steadier. Stylist AI can suggest accessory color combinations, while the actual piece and the way you wear it remain part of your decision.</p>"
+    },
+    {
+      "id": "daytime-guest",
+      "title": "Gold or silver for a daytime semi-formal wedding?",
+      "html": "<p>Try the earrings with your final neckline in daylight. The invitation helps you decide how dressed up to be. It rarely settles the metal choice unless the couple has made a specific request. <a href=\"https://emilypost.com/advice/wedding-guest-attire\">Emily Post’s guidance on daytime wedding attire</a> can help with the dress code first.</p><p>Take a deep green dress, a cream coat with gold buttons and black shoes. Start with small gold hoops. The repeated gold may tie the coat and dress together at the ceremony. Now take the coat off, put your hair where you plan to wear it and compare silver hoops of a similar size and finish. If you prefer silver with the green, decide how much of the day you will actually spend in the coat.</p><p>Make one more comparison before switching metals. If a bright silver drop seems distracting beside the dress, try a smaller silver stud. If you like the stud, the dangling shape or the flash of reflected light may have been the issue. You can keep the gold clasp on a bag you like.</p><p>For a quick outfit plan, compare pale gray and warm gold accents with the dress color in Stylist AI. Check the real pieces in motion because a flat color sample cannot reproduce a polished surface.</p>"
     },
     {
       "id": "mixed-metals",
@@ -78,6 +83,10 @@
     {
       "title": "GIA: Tips on caring for jewelry",
       "url": "https://www.gia.edu/gia-news-research-tips-caring-jewelry"
+    },
+    {
+      "title": "Wedding Guest Attire: What to Wear to a Wedding — Emily Post",
+      "url": "https://emilypost.com/advice/wedding-guest-attire"
     }
   ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
@@ -95,5 +104,5 @@
     "olive-skin-color-analysis",
     "unexpected-outfit-color-combinations"
   ],
-  "sourceCheckNote": "Earlier sections retain their recorded source-check dates. The Should red hair or freckles break a gold-versus-silver tie? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Swimming section checked against GIA jewelry-care guidance December 13, 2026. Styling examples are original; no material testing claimed."
+  "sourceCheckNote": "Earlier sections retain their recorded source-check dates. The Should red hair or freckles break a gold-versus-silver tie? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. Swimming section checked against GIA jewelry-care guidance December 13, 2026. Styling examples are original; no material testing claimed. The daytime earring example is a styling comparison. Sources for this addition checked December 18, 2026."
 }

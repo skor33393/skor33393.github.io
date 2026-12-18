@@ -7,7 +7,7 @@
     "category": "Getting started",
     "excerpt": "Make the first step smaller: identify the barrier, ask the right service questions and plan a useful appointment.",
     "datePublished": "2026-10-29",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-18",
     "sourcesChecked": "2026-10-29",
     "quickAnswer": "Start with a clinician or local pelvic health service and ask how referrals work for your symptoms. Before booking, check relevant experience, total costs, appointment format and what an assessment may involve. Tell the service about practical or comfort needs early; you do not have to agree to an examination just to ask for help.",
     "takeaways": [
@@ -40,6 +40,11 @@
         "id": "remote",
         "title": "Ask what a remote appointment can answer",
         "html": "<p>Some services offer telephone, group and face-to-face options; <a href=\"https://www.dbth.nhs.uk/services/womens-and-mens-health-physiotherapy/\">Doncaster and Bassetlaw describes these formats</a>. Ask what your proposed remote appointment includes and what would require an in-person examination. Availability does not establish that one format is suitable for every symptom.</p><p>Before a remote visit, check whether you have a private place to speak, the equipment you need and a way to receive a written plan. Ask how the clinician handles symptoms needing prompt medical assessment. Do not assume an online coaching package provides the same assessment as a regulated clinical service.</p>"
+      },
+      {
+        "id": "childcare",
+        "title": "Can I bring my baby to pelvic floor therapy or start at home?",
+        "html": "<p>Ask the clinic about the particular appointment before ruling it out. For example, <a href=\"https://sfh-tr.nhs.uk/services/pelvic-health-physiotherapy/pelvic-floor-dysfunction/perineal-tears/\">Sherwood Forest Hospitals welcomes newborns at its physiotherapy appointments after a third- or fourth-degree tear</a>. That is one service’s policy. Ask your clinic about the age of your child, whether the visit is individual or a group, and whether another adult needs to come with you.</p><p>Here is a booking question you can use. “I’m looking for help with leaks after birth and I don’t have regular childcare. Can I bring my baby to the first appointment? If I need to feed or settle them, can we pause? If that visit needs to be in person without my baby, can part of the assessment happen by phone?”</p><p><a href=\"https://www.dbth.nhs.uk/services/womens-and-mens-health-physiotherapy/\">Doncaster and Bassetlaw describes telephone and in-person assessment options</a>. Ask what the therapist can check remotely and what still needs a visit. If childcare is available only once this month, ask the service which appointment would make the best use of it.</p><p>Before going home, ask the therapist to watch you practice the recommended movement, explain when to stop and tell you how to get help between appointments. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises\">NIDDK recommends an exercise plan that fits the individual</a>. If strengthening is appropriate, you can set a Pelvic Gym reminder for the agreed routine. If the exercise hurts or you have trouble releasing the muscles, pause and ask for advice.</p>"
       },
       {
         "id": "consent",
@@ -110,6 +115,14 @@
       {
         "title": "NICE NG210: Pelvic floor dysfunction recommendations",
         "url": "https://www.nice.org.uk/guidance/ng210/chapter/Recommendations"
+      },
+      {
+        "title": "Sherwood Forest Hospitals on physiotherapy after a perineal tear",
+        "url": "https://sfh-tr.nhs.uk/services/pelvic-health-physiotherapy/pelvic-floor-dysfunction/perineal-tears/"
+      },
+      {
+        "title": "NIDDK guide to pelvic floor muscle exercises",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises"
       }
     ],
     "related": [
@@ -126,6 +139,6 @@
       "height": 800,
       "alt": "A fully clothed woman using a notebook during a video conversation about a healthcare appointment."
     },
-    "sourceCheckNote": "The What should I ask when my therapist suggests another provider? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. Added a treatment-fit and second-opinion handover based on indexed official NICE recommendations; full guideline access was not required for the narrow checked statement. Checked November 13, 2026; this does not imply a new review of every earlier section."
+    "sourceCheckNote": "The What should I ask when my therapist suggests another provider? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. Added a treatment-fit and second-opinion handover based on indexed official NICE recommendations; full guideline access was not required for the narrow checked statement. Checked November 13, 2026; this does not imply a new review of every earlier section. The newborn policy is specific to the named clinic and appointment type. Sources for this addition checked December 18, 2026."
   }
 ]
