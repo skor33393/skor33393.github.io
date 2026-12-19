@@ -42,7 +42,7 @@
     "2026-12-16-2200": "completed",
     "2026-12-17-2200": "completed",
     "2026-12-18-2200": "completed",
-    "2026-12-19-2200": "deployment_pending"
+    "2026-12-19-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1158,6 +1158,41 @@
         "run_id": "2026-12-18-2200",
         "status": "updated",
         "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo5u8q/what_do_you_always_fall_for/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/one-and-done-eyeshadow/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo6kwe/if_you_could_only_use_3_items_of_makeup_what/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/three-product-makeup-routine/",
+        "run_id": "2026-12-19-2200",
+        "status": "new",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yorldp/how_to_achieve_this_kind_of_look/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-lipstick-color/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yockc1/tips_tricks_and_tutorials_for_glamaltfun_makeup/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/bold-eye-makeup-mature-eyes/",
+        "run_id": "2026-12-19-2200",
+        "status": "new",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yoouzu/what_do_you_think_of_this_makeup_look_could_it_be/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2028,6 +2063,41 @@
         "run_id": "2026-12-18-2200",
         "status": "updated",
         "verified_at": "2026-12-18T18:26:47.281115+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yoatv7/what_can_i_possibly_do_for_this_constipation_3dpo/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1ynrxoi/what_type_of_exercise_plan_do_you_wish_you_had/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-before-pregnancy/",
+        "run_id": "2026-12-19-2200",
+        "status": "new",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1ynae23/positive_stories_about_pop_postpartum/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-organ-prolapse-exercise/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yohdsb/1_day_post_op_feel_like_my_pee_is_just_a_trickle/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1ylnnno/did_it_ran_through_all_of_pregnancy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/running-and-pelvic-floor/",
+        "run_id": "2026-12-19-2200",
+        "status": "updated",
+        "verified_at": "2026-12-19T18:30:12.520412+00:00"
       }
     ]
   },
