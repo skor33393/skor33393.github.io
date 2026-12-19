@@ -24,6 +24,11 @@
         "html": "<p>Healthy pelvic floor function includes contracting, releasing and responding to movement demands. Individual training may address strength, timing, relaxation or a combination. <a href=\"https://www.continence.org.au/living-with-incontinence/pelvic-floor-exercises/when-pelvic-floor-symptoms-affect-exercise/\">Continence Health Australia emphasizes this broader approach</a>.</p><p>A small laboratory study found that pelvic floor activity changed around foot strike and increased with running speed. It does not establish a safe pace for an individual runner or prove that a particular stride prevents leaks. <a href=\"https://pubmed.ncbi.nlm.nih.gov/27794169/\">Read the original running study</a>. Avoid turning every step into a deliberate maximal Kegel. If someone has prescribed a running-related muscle strategy, ask exactly when to use it and when to release.</p>"
       },
       {
+        "id": "pressure-pregnancy",
+        "title": "What if running brings on downward pressure during pregnancy?",
+        "html": "<p>Stop the run. <strong>If you are under 37 weeks and notice new pressure in the vaginal area, call your maternity unit or midwife straight away.</strong> <a href=\"https://www.wuth.nhs.uk/maternity-services/maternity-triage-247/premature-labour/\">Wirral University Hospital lists vaginal pressure as a possible sign of premature labor</a>. You can have a reason to call even without a gush of fluid.</p><p>Before 37 weeks, regular tightenings, period-like pain, unusual backache or a trickle or gush of fluid also warrant an immediate call. See the <a href=\"https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/\">NHS guidance on premature labor</a>. If you are unsure about your symptoms at any stage of pregnancy, contact your maternity team promptly. Do not repeat a faster interval to see if it happens again.</p><p>Give your pregnancy week first. For example, “I’m 29 weeks pregnant and felt new downward pressure when I picked up the pace. I’ve stopped running. It eased when I stopped. What should I do now?” Tell them about any other symptoms. A support belt or a set of contractions cannot establish that it is safe to continue.</p><p>Once your maternity team has assessed you, ask whether a different activity would suit you. <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">The NHS exercise guide</a> gives brisk walking as one possible alternative to running as comfort changes.</p>"
+      },
+      {
         "id": "delayed-pain",
         "title": "What if pelvic pain starts a day or two after running?",
         "html": "<p>Tell the clinician the actual delay. A comfortable run followed by pain later is a different history from pain on the first few steps. Timing can help an assessment, but it does not establish that running caused the pain or identify the tissue involved. Do not assume unexplained pelvic pain is ordinary post-exercise soreness.</p><p><a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS guidance advises assessment for pelvic pain that persists or comes back</a>. After childbirth, <a href=\"https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/womens-health/perinatal-pelvic-health-service/return-to-exercise\">Calderdale and Huddersfield NHS advises stopping exercise that brings on pain or other pelvic symptoms and seeking clinical guidance</a>. Pause the activity you suspect is provoking symptoms while you arrange advice, and ask what comfortable movement you can keep doing.</p><p>Add a short timeline to the log below:</p><ul><li><strong>During:</strong> how the run felt, its duration and any recent training change.</li><li><strong>After:</strong> when you first noticed pain and what you were doing then.</li><li><strong>Next day or later:</strong> whether it settled, returned or affected ordinary activities.</li><li><strong>Alongside it:</strong> urinary, bowel, bleeding or other symptoms.</li></ul><p>You do not need another run to prove the pattern. Ask whether the pain needs a medical assessment as well as a return-to-running review; do not add stronger contractions as a test of whether weakness is the problem.</p><p>Severe or worsening pelvic pain, fainting or heavy bleeding needs emergency assessment. Pain with fever, urinary difficulty or possible pregnancy needs urgent advice; use the linked NHS guidance. An exercise app cannot clear unexplained pain or set an individual return-to-running threshold.</p>"
@@ -83,6 +88,18 @@
       {
         "title": "NHS: Pelvic pain and warning signs",
         "url": "https://www.nhs.uk/symptoms/pelvic-pain/"
+      },
+      {
+        "title": "Premature Labour | Wirral University Hospital NHS Foundation Trust",
+        "url": "https://www.wuth.nhs.uk/maternity-services/maternity-triage-247/premature-labour/"
+      },
+      {
+        "title": "Premature labour and birth - NHS",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+      },
+      {
+        "title": "Exercise in pregnancy - NHS",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
       }
     ],
     "related": [
@@ -93,8 +110,8 @@
     "cta": "assessment",
     "keyword": "running and pelvic floor",
     "researchNote": "Researched 2026-10-24. Exercise symptom and return-to-running intent. Distinguishes research observations from individual clearance; no universal pace, return date or strength cutoff.",
-    "dateModified": "2026-11-02",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pain that appears after a delay following running section was checked against its linked sources on November 2, 2026."
+    "dateModified": "2026-12-19",
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pain that appears after a delay following running section was checked against its linked sources on November 2, 2026. Added pregnancy-specific triage before training adjustments. Sources for this addition checked December 19, 2026."
   },
   {
     "slug": "pelvic-floor-and-constipation",
@@ -119,6 +136,11 @@
         "id": "daily-incomplete",
         "title": "Can I be constipated even though I go every day?",
         "html": "<p>Yes. <a href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes\">NIDDK includes the feeling that stool remains</a> among constipation symptoms. Frequency answers only one question. What happens during the visit, and how you feel afterward, can change what you need to discuss.</p><table><thead><tr><th>Two people who go daily</th><th>What to explain</th></tr></thead><tbody><tr><td>One passes small, hard pieces and strains.</td><td>Describe the stool consistency, pain and how often you strain.</td></tr><tr><td>The other passes soft stool, feels blocked and returns several times.</td><td>Explain how often you return, whether the feeling clears and what you have tried to help empty.</td></tr></tbody></table><p>If you regularly rely on a suppository or laxative, bring the package or its name and tell the clinician how much you use, how often and what happens afterward. Ask for a medication review before increasing the dose or changing long-term use. <a href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment\">NIDDK describes clinician-guided treatment options</a>, including biofeedback when muscle coordination is part of the problem. A feeling of blockage alone cannot establish which treatment you need. Adding squeezes to a workout is a poor way to test the cause.</p><p><strong>Seek medical attention right away</strong> for constipation with constant abdominal pain, vomiting, inability to pass gas or blood in the stool. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">If you cannot pass urine or have severe abdominal pain, get immediate medical care</a>.</p>"
+      },
+      {
+        "id": "after-surgery",
+        "title": "What if I’m constipated a few days after a hysterectomy?",
+        "html": "<p><strong>Get urgent medical care now</strong> if constipation comes with constant abdominal pain, vomiting, fever, an inability to pass gas or blood in your stool. These are among the <a href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes\">warning signs listed by NIDDK</a>. Follow the urgent instructions from your surgical team, too. You do not have to wait for a certain number of days before calling.</p><p>For the first bowel movement, start with the plan you were given at discharge. The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS hysterectomy recovery guide</a> explains why a laxative may be offered to reduce straining. If the plan has not worked, you feel increasingly unwell or you are unsure about a dose, contact your surgical team promptly before adding another product.</p><p>Have the package and discharge instructions in front of you when you call. Try, “My surgery was on Tuesday. I can pass gas, but I haven’t opened my bowels. I took the prescribed medicine at these times. I’m now feeling nauseated. Do I need to come in?” Give your actual symptoms, including whether pain is changing.</p><p>If your team says it is safe and comfortable, the <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG guide for abdominal hysterectomy</a> suggests a stable footstool to raise the knees above the hips and leaning forward to reduce straining. Leave pelvic floor workouts aside until your team advises you on recovery.</p>"
       },
       {
         "id": "coordination",
@@ -225,6 +247,14 @@
       {
         "title": "NIDDK on urinary retention symptoms and causes",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Hysterectomy - Recovery - NHS",
+        "url": "https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/"
+      },
+      {
+        "title": "Abdominal hysterectomy – recovering well | RCOG",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/"
       }
     ],
     "related": [
@@ -235,8 +265,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor and constipation",
     "researchNote": "Researched 2026-10-24. Bowel-emptying and muscle-coordination intent. No laxative prescription, internal manipulation, forced bearing down or blanket strengthening recommendation. New decision-support section checked 2026-10-27 against its linked primary sources; original publication and earlier source-check scope retained.",
-    "dateModified": "2026-12-18",
-    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. Sources supporting the new decision-support section were checked October 27, 2026. The new What happens at biofeedback for difficult emptying section was checked against its linked clinical sources October 28, 2026. The new What if stool becomes narrow, flat or ribbon-like? section was checked against its linked sources October 29, 2026. The What if a bowel test was reassuring but symptoms continue? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. The What if your bowel-care plan is too difficult to follow? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. The How much psyllium is right if emptying is still difficult? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. Reworked the existing usable-plan section into a practical treatment-progress review; no additional overlapping section or recovery promise. Checked November 13, 2026; this does not imply a new review of every earlier section. Test-followup section revised December 3, 2026 against NIDDK and Gloucestershire Hospitals to explain test purpose, preparation questions and follow-up. No independent clinical review; earlier check dates retained. The two examples compare frequency and incomplete emptying. Sources for this addition checked December 18, 2026.",
+    "dateModified": "2026-12-19",
+    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. Sources supporting the new decision-support section were checked October 27, 2026. The new What happens at biofeedback for difficult emptying section was checked against its linked clinical sources October 28, 2026. The new What if stool becomes narrow, flat or ribbon-like? section was checked against its linked sources October 29, 2026. The What if a bowel test was reassuring but symptoms continue? section was checked against its linked sources on November 5, 2026. Its worked examples and question prompts are editorial resources. The What if your bowel-care plan is too difficult to follow? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. The How much psyllium is right if emptying is still difficult? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. Reworked the existing usable-plan section into a practical treatment-progress review; no additional overlapping section or recovery promise. Checked November 13, 2026; this does not imply a new review of every earlier section. Test-followup section revised December 3, 2026 against NIDDK and Gloucestershire Hospitals to explain test purpose, preparation questions and follow-up. No independent clinical review; earlier check dates retained. The two examples compare frequency and incomplete emptying. Sources for this addition checked December 18, 2026. Added postoperative bowel guidance and warning signs. Sources for this addition checked December 19, 2026.",
     "datePublished": "2026-10-24"
   },
   {

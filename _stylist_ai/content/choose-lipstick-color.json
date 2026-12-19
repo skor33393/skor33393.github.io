@@ -5,7 +5,7 @@
   "description": "Compare lipstick warmth, depth and coverage separately. Use a three-pair swatch plan and a simple wear note to choose a color you want to use.",
   "category": "Everyday style",
   "datePublished": "2026-11-08",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-19",
   "sourcesChecked": "2026-11-08",
   "sortOrder": -2,
   "excerpt": "Compare lipstick warmth, depth and coverage separately. Use a three-pair swatch plan and a simple wear note to choose a color you want to use.",
@@ -30,6 +30,11 @@
       "id": "reference-photo",
       "title": "How do I find a lipstick like one in a generated image?",
       "html": "<p>There may never have been a physical lipstick in the scene. Start with a description of the look you want. An exact product name or a color sampled from one pixel can send you looking for the wrong thing.</p><p>Imagine a still where the lips look muted rose-brown with a bright lower lip and a softly defined edge. Write down the parts you care about in order. For example, “I want the soft brown-pink color first, some of my own lip color showing through second, and very little shine.” The brightest spot in the picture may be a highlight. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Lighting and white balance affect the colors recorded in a photograph</a>.</p><table><thead><tr><th>What you like</th><th>Two options to compare</th></tr></thead><tbody><tr><td>The brown-pink balance</td><td>A muted rose beside a rosier brown in the same finish.</td></tr><tr><td>A soft edge</td><td>A light layer and a fuller layer of a lipstick you own.</td></tr><tr><td>The sheen</td><td>A satin finish beside a matte color you already like.</td></tr></tbody></table><p>Take one comparison and your maximum price to the store. Ask for a personal sample if available, and follow the <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA’s guidance on clean hands and avoiding shared makeup</a>. Try the finalist with the shirt you plan to wear. If the lip looks right as part of that outfit, you can stop looking for an exact screen match.</p>"
+    },
+    {
+      "id": "burgundy-lip",
+      "title": "How do I get a deep red lip with a soft brown eye?",
+      "html": "<p>If the reference look has a strong dark lip and soft eyes, try matching the contrast first. Keep your favorite brown shadow, mascara and top the same for both versions. Start with a lipstick you already like and a clean tissue.</p><ol><li><strong>Find the depth.</strong> Try one thin layer of red and blot. Step back from the mirror. Add a fuller coat of the same lipstick. If you like the richer color but the eyes now seem very dark, try less shadow before you change the red.</li><li><strong>Choose the outline.</strong> Wear the depth you liked. On another try, trace the natural lip edge with a lip pencil close to that color and soften it inward. If the pencil creates a separate brown ring you don’t want, go back to lipstick alone or use a closer pencil.</li></ol><p>For a cooler version, compare a wine red with taupe. For a warmer one, try brick with cinnamon brown. Either pairing can carry a defined lip. Use cosmetics according to <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">their labeled purpose</a> and keep lip pencils separate from eye products.</p>"
     },
     {
       "id": "lipstick-typing",
@@ -86,5 +91,5 @@
     "height": 800,
     "alt": "Three columns compare peach and cool rose, pale and deeper rose, and sheer and opaque lipstick swatches."
   },
-  "sourceCheckNote": "The Soft Summer comparison was added November 9, 2026 as an original styling exercise; earlier factual sources retain their recorded check dates. Added the lipstick-as-typing-test comparison using the linked photographic source and original styling examples. Checked November 13, 2026; this does not imply a new review of every earlier section. The reference-image shopping exercise was added for readers translating a screen look into a real shade. Sources for this addition checked December 16, 2026."
+  "sourceCheckNote": "The Soft Summer comparison was added November 9, 2026 as an original styling exercise; earlier factual sources retain their recorded check dates. Added the lipstick-as-typing-test comparison using the linked photographic source and original styling examples. Checked November 13, 2026; this does not imply a new review of every earlier section. The reference-image shopping exercise was added for readers translating a screen look into a real shade. Sources for this addition checked December 16, 2026. Added an original deep red lip and brown eye example. Sources for this addition checked December 19, 2026."
 }

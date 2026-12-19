@@ -68,6 +68,8 @@ TOPICS = [
                 ('Compare nude nail colors', 'choose-nude-nail-color'),
                 ('Pair eye and lip colors for a first look', 'first-makeup-color-combination'),
                 ('Rehearse your wedding makeup in two lights', 'winter-wedding-makeup-trial'),
+                ('Pack a three-product makeup kit', 'three-product-makeup-routine'),
+                ('Try two bold eye makeup placements', 'bold-eye-makeup-mature-eyes'),
                 ('Compare lipstick color and coverage', 'choose-lipstick-color'),
                 ('Compare peach and rose blush', 'choose-peach-rose-blush'),
                 ('Choose a practical hair accessory', 'choose-hair-accessories'),

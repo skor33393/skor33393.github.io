@@ -1,0 +1,72 @@
+{
+  "slug": "three-product-makeup-routine",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "sourcesChecked": "2026-12-19",
+  "title": "If you could keep only three makeup products, which would you choose?",
+  "seoTitle": "A Three-Product Makeup Routine That Fits Your Morning | Stylist AI",
+  "keyword": "three product makeup routine",
+  "category": "Everyday style",
+  "description": "Choose three makeup products for color, coverage or defined eyes. Try a one-item swap on a busy morning before you buy a smaller makeup kit.",
+  "excerpt": "Blush, mascara and lipstick make one good trio. What would you give up to fit concealer in the bag?",
+  "quickAnswer": "For a face with plenty of color and very little prep, try blush, mascara and lipstick. If you always reach for concealer, swap it for whichever of those three you miss least. The quickest way to choose is to leave one item out on an ordinary morning and see what you actually reach for.",
+  "sections": [
+    {
+      "id": "three-kits",
+      "title": "Three small kits for three different mornings",
+      "html": "<p>Imagine a train leaves in ten minutes. You have time for three familiar products and no time to fix a fourth. Which part of your usual look would you most like to take with you?</p><table><thead><tr><th>Your priority</th><th>Pack these three</th><th>What to look for</th></tr></thead><tbody><tr><td>Color beside a dark sweater</td><td>Rose blush, espresso mascara, berry lipstick</td><td>Does the lip have enough presence when you put your coat on?</td></tr><tr><td>A little coverage and a favorite lip</td><td>Concealer, brow gel, brick lipstick</td><td>Do your brows give you enough definition to skip mascara?</td></tr><tr><td>Defined eyes behind glasses</td><td>Brow pencil, plum eyeliner, mascara</td><td>Put your frames on before deciding whether you want both the pencil and liner.</td></tr></tbody></table><p>These are three possible edits of the same makeup bag. Try the one closest to what you already own. Keep your usual skin care and sun protection separate from the three makeup choices.</p>"
+    },
+    {
+      "id": "one-slot",
+      "title": "Which product should make room for concealer?",
+      "html": "<p>Start with the rose, espresso and berry combination in the illustration. Set the three items on the counter in the order you normally use them. Now add your concealer. One product has to go back in the drawer.</p><ol><li><strong>First morning, leave out blush.</strong> Wear concealer, mascara and lipstick. At lunch, check the look after the berry color has worn down. Do you still like the amount of color in your face?</li><li><strong>Next morning, bring blush back and leave out lipstick.</strong> Keep the sweater, concealer and mascara the same. If the rose is enough and you never miss reapplying lipstick, you have your answer.</li><li><strong>If both mornings feel wrong, try the third trade.</strong> Keep concealer and both colors. If you prefer how your eyes look with mascara, put it back. A four-item routine may be the better fit.</li></ol>"
+    },
+    {
+      "id": "wear",
+      "title": "Test the kit with the clothes you wear most",
+      "html": "<p>A berry lipstick may be the only vivid color near your face in a navy coat. Wear the same lip with a bright cherry scarf and the two reds might compete. Before buying another lipstick, try the scarf with the blush-led kit. If you like the result, pack the lipstick for days when you leave the scarf at home.</p><p>If you keep changing all three products at once, use the <a href=\"/stylist_ai/blog/first-makeup-color-combination/\">eye and lip pairing examples</a> to hold one shade steady.</p>"
+    },
+    {
+      "id": "pack",
+      "title": "Does a multipurpose stick count as one?",
+      "html": "<p>Count the physical items you carry if bag space is the constraint. Count the steps you take if time is the constraint. A two-use stick can save space and still take two steps.</p><p>Check the label for each area before using a product there. A lip and cheek tint needs explicit eye-area directions before it goes near the eyes. The <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA’s cosmetics guidance</a> covers labels, clean hands and why it’s best to keep your makeup to yourself.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need foundation in a three-product routine?",
+      "answer": "Only if you want it. If foundation is the step you care about most, put it in the bag first and try mascara and one cheek or lip color alongside it."
+    },
+    {
+      "question": "What if I never wear mascara?",
+      "answer": "Try a brow product for definition, or give that slot to a single eyeshadow you can apply comfortably."
+    },
+    {
+      "question": "How can I pack for dinner too?",
+      "answer": "Try blush, mascara and a lipstick you like both blotted and at full color. Test both finishes before you leave."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using Cosmetics Safely | FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "Eye Cosmetic Safety | FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    }
+  ],
+  "sourceNote": "The three kits are original styling examples. Use products according to their labels.",
+  "related": [
+    "choose-peach-rose-blush",
+    "brown-or-black-mascara"
+  ],
+  "ctaTitle": "Choose the color you’ll keep in your bag.",
+  "ctaText": "Open your Stylist AI palette on iPhone and compare two lip color ideas with your everyday top. Try the closer match with the makeup you already have.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/three-product-makeup-routine.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A rose blush compact, espresso mascara and berry lipstick with their three colors brushed onto warm paper."
+  }
+}

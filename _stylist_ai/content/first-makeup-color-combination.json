@@ -1,7 +1,7 @@
 {
   "slug": "first-makeup-color-combination",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-17",
+  "dateModified": "2026-12-19",
   "sourcesChecked": "2026-12-17",
   "title": "I’m new to makeup. Which colors should I try together first?",
   "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "one-change",
       "title": "What if the colors work separately but feel busy together?",
       "html": "<p>Cover the lower half of your face with a plain card for a moment, then lower it. If you love the eye look on its own and miss it as soon as the lip comes back into view, soften the lip. If you love both colors and only dislike the sparkle, try keeping one shiny finish.</p><p>For example, imagine wearing a metallic lilac shadow and a glossy raspberry lip. You like the lilac when you blink. Keep it. Compare the gloss with a less reflective raspberry you already own. You have learned something useful even if the original gloss wins.</p><p>For a cheek color, wait until you have seen the eye and lip together. If you want to add warmth or echo a rosy lip, the <a href=\"/stylist_ai/blog/choose-peach-rose-blush/\">peach and rose comparison</a> will help you test that choice.</p>"
+    },
+    {
+      "id": "soft-glam",
+      "title": "How do I turn my everyday makeup into soft glam?",
+      "html": "<p>Pick one edge to keep sharp. If you love a wing, leave it alone. Try a softer transition from shadow to skin and a less defined lip. If a precise rose lip is the whole point, keep its outline and let the eye color fade out at the corners.</p><p>Try this with the taupe and rose combination above. Start with a light wash of taupe. Place a little more at the outer lash line and blend only the top edge with a clean eye brush. Leave the color nearest the lashes visible. Apply rose lipstick, then press once against a tissue.</p><p>Now look from a few feet away. If the eye looks exactly like your everyday makeup, deepen just the outer lash line. If all you see is a dark stripe, soften that edge before adding more shadow. This gives you a way to adjust the look even when two people mean different things by “soft glam.” Keep tools clean and use <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">products made for the eye area</a>.</p>"
     },
     {
       "id": "feedback",
@@ -73,5 +78,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026."
 }
