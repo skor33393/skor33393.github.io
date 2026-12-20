@@ -1,7 +1,7 @@
 {
   "slug": "first-makeup-color-combination",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-20",
   "sourcesChecked": "2026-12-17",
   "title": "I’m new to makeup. Which colors should I try together first?",
   "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
@@ -30,6 +30,11 @@
       "id": "soft-glam",
       "title": "How do I turn my everyday makeup into soft glam?",
       "html": "<p>Pick one edge to keep sharp. If you love a wing, leave it alone. Try a softer transition from shadow to skin and a less defined lip. If a precise rose lip is the whole point, keep its outline and let the eye color fade out at the corners.</p><p>Try this with the taupe and rose combination above. Start with a light wash of taupe. Place a little more at the outer lash line and blend only the top edge with a clean eye brush. Leave the color nearest the lashes visible. Apply rose lipstick, then press once against a tissue.</p><p>Now look from a few feet away. If the eye looks exactly like your everyday makeup, deepen just the outer lash line. If all you see is a dark stripe, soften that edge before adding more shadow. This gives you a way to adjust the look even when two people mean different things by “soft glam.” Keep tools clean and use <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">products made for the eye area</a>.</p>"
+    },
+    {
+      "id": "color-liner",
+      "title": "Can I wear colorful liner and still keep the rest of my makeup subtle?",
+      "html": "<p>Try a short line of deep blue along the outer part of your upper lash line and leave the rest of your usual look alone. With your eyes open, check it from the distance you would stand from a friend. A small area of strong color might give you all the change you wanted.</p><p>Now decide about the lips. Imagine a denim shirt, blue liner and a warm red lipstick you love on its own. If you keep looking back and forth between the red and the blue, compare the liner with bare lips first. Then try a sheer rose that stays close to your own lip color. Which version lets you see the blue without feeling dressed up?</p><p>If the liner is barely visible, extend it a little on the next try before adding a second color. Use a pencil intended for eyes and keep lip pencils separate. The <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA eye cosmetics guide</a> explains why the intended area matters.</p>"
     },
     {
       "id": "feedback",
@@ -79,5 +84,5 @@
     "height": 800,
     "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026."
 }

@@ -1,0 +1,68 @@
+{
+  "slug": "four-season-capsule-wardrobe",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "sourcesChecked": "2026-12-20",
+  "title": "How many clothes do you need for a four-season capsule wardrobe?",
+  "seoTitle": "Four-Season Capsule Wardrobe and Laundry Planner | Stylist AI",
+  "keyword": "four season capsule wardrobe",
+  "category": "Everyday style",
+  "description": "Count the clothes you need between washes, reuse a few colors across seasons and see how one pair of jeans works with four different layers.",
+  "excerpt": "Before you give away the extra tees, count how many you use while the rest are still on the drying rack.",
+  "quickAnswer": "Count the fresh changes you need between laundry days, including drying time. Then lay out the layers that make those clothes work in your hottest, coldest and wettest weather. Keep pieces that solve a real problem, even if they spend part of the year in storage.",
+  "sections": [
+    {
+      "id": "count",
+      "title": "Start with the day before you do laundry",
+      "html": "<p>Open the drawer when the hamper is full. What are you genuinely short of? A rail full of jackets is little help when your last clean T-shirt is still damp.</p><p>For anything you change often, count how many you use from the day the last load was ready until the next one is ready. Include changes after a hot commute or a shift at work. Check the care instructions on your clothes when you estimate drying time. The <a href=\"https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule\">FTC guide to clothing care labels</a> explains what washing and drying instructions cover in the US.</p><p>Here is a sample week for someone who washes on Sunday evening and puts everything away on Monday night.</p><table><thead><tr><th>What happens</th><th>Clean tops needed</th></tr></thead><tbody><tr><td>Monday through Sunday, one fresh top each morning</td><td>7</td></tr><tr><td>Two hot evenings call for a change</td><td>2 more</td></tr><tr><td>Next Monday morning, the wash is still drying</td><td>1 more</td></tr></tbody></table><p>That makes <strong>ten tops</strong> for this particular stretch. If you only wore seven and never ran out, keep the smaller number. If ten seems like a lot, try a midweek wash once before you donate anything. Can you see yourself doing it most weeks?</p>"
+    },
+    {
+      "id": "repeat",
+      "title": "One pair of jeans, four different jobs",
+      "html": "<p>In the illustration, the indigo jeans and ivory tee stay in every outfit. The green you see on the spring jacket comes back in the winter scarf. The rust knit moves from the outside of the fall outfit to the inside of the winter one.</p><ul><li><strong>Spring.</strong> Try your rain jacket over the tee. Can you fit the cardigan underneath on a colder day?</li><li><strong>Summer.</strong> Cuff the jeans and try sandals. If denim is too warm where you live, keep a lighter pair of trousers in the same blue or switch to shorts.</li><li><strong>Fall.</strong> Put the cardigan on by itself over the tee. Check that you also like it buttoned up with the trousers you wear to work.</li><li><strong>Winter.</strong> Try the actual sweater under the coat. Reach forward and sit down. If the sleeves pull or the front will not close, this combination only works on the hanger.</li></ul><p>The useful part of this example is the repeated color. You can change the fabric, cut and warmth as much as your climate demands.</p>"
+    },
+    {
+      "id": "keep",
+      "title": "Which duplicates should stay?",
+      "html": "<p>Two identical navy tees may both earn their place if one is always in the wash. Two very different jackets may compete for the same few dry days. Try this before cutting down.</p><ol><li>Choose a pair of items you think do the same job. Set one aside for a normal laundry cycle in the season when you wear it.</li><li>If you go looking for it, write down why. “I needed the thin sweater because the chunky one won’t fit under my coat” is a reason to keep both.</li><li>If neither gets worn, try each with the shoes and outerwear you actually use. You may be missing a practical pairing rather than another top.</li></ol><p>Leave your cold-weather gear alone during a summer test. Make that call when you can wear it outside.</p>"
+    },
+    {
+      "id": "palette",
+      "title": "Give the next purchase a job",
+      "html": "<p>Suppose you are considering a sage cardigan. You already know the color works with ivory and indigo. Put a folded layer of similar thickness under the navy coat and check the sleeves. Then ask which mornings you would pick sage over rust. If the answer is “only when the rust one is drying,” see how often that actually happens.</p><p>For more combinations, build a <a href=\"/stylist_ai/blog/build-a-wardrobe-color-palette/\">small palette from the clothes you wear</a>. Start with your real summer and winter bottoms and find a color that goes with both.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need four separate wardrobes?",
+      "answer": "Only separate the pieces that truly need different conditions. A sweater might move between three seasons while insulated boots have one short, important job."
+    },
+    {
+      "question": "Should shoes count toward a capsule limit?",
+      "answer": "Include them when you test the outfits. A shoe that handles rain or a long commute earns its place even if the total increases."
+    },
+    {
+      "question": "What if I wear a uniform?",
+      "answer": "Count work shifts between washes separately. Size your off-duty wardrobe around the evenings and days off when you actually change clothes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clothes Captioning: Complying with the Care Labeling Rule | Federal Trade Commission",
+      "url": "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule"
+    }
+  ],
+  "sourceNote": "The laundry example and outfits illustrate one household routine. Adapt the counts to your weather, care labels and preferences.",
+  "related": [
+    "winter-outfits-indoors-and-outdoors",
+    "buy-clothes-you-will-wear"
+  ],
+  "ctaTitle": "Find a color that works across seasons.",
+  "ctaText": "Use Stylist AI on iPhone to explore combinations with two colors you already wear. Compare a new layer with your summer trousers and winter coat before buying.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/four-season-capsule-wardrobe.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Four outfits repeat an ivory tee and indigo jeans with a sage jacket, sandals, a rust cardigan and a navy winter coat."
+  }
+}

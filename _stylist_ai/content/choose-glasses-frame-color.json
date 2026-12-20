@@ -5,7 +5,7 @@
   "description": "Separate glasses fit from color and shape. Use a small comparison sheet to find frames you enjoy with your everyday clothes.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-04",
-  "dateModified": "2026-11-04",
+  "dateModified": "2026-12-20",
   "sourcesChecked": "2026-11-04",
   "sortOrder": -11,
   "excerpt": "Separate glasses fit from color and shape. Use a small comparison sheet to find frames you enjoy with your everyday clothes.",
@@ -30,6 +30,11 @@
       "id": "wardrobe",
       "title": "Try the frames with an ordinary outfit",
       "html": "<p>Bring the clothes or accessories that matter in your daily routine: a work shirt, a favorite knit, the earrings you wear most often. Check whether you like the frame with that familiar outfit before styling an entirely new look around it.</p><p>For a quieter result, start with colors already present in your wardrobe. For an accent, compare one deliberately different shade. A rose frame can be a small color detail; dark tortoiseshell can be a more visible part of a light outfit. The effect depends on the actual frame and clothes.</p><p>For metal frames, our <a href=\"/stylist_ai/blog/gold-or-silver-jewelry/\">gold-and-silver comparison</a> offers a way to test your existing accessories together. There is no requirement for glasses, earrings and a bag buckle to be identical.</p>"
+    },
+    {
+      "id": "paired-photos",
+      "title": "Why did the same pair win one photo and lose the next?",
+      "html": "<p>Start by sorting your pictures by frame. If you have six photos of three pairs, give each pair a letter. Call the straight-on view A1 and the angled view A2. If your favorite and least favorite are both A, look at what changed between shots before ruling out that frame.</p><ol><li>Try each pair in the same spot. Keep your phone at the same height and distance. Take a front view, then a slight turn. Check that a reflection on one lens isn’t hiding an eye.</li><li>Compare A1 with B1 and C1. Which rim color do you like with your eyebrows and usual shirt? Now use the angled photos to compare how visible the sides are.</li><li>Try the leading pair again. If it slides, pinches or seems too wide, ask the optician to check the fit and whether another size is available in that color.</li></ol><p>For example, a translucent plum frame may look almost clear beside a bright window. If you love its shape but miss the color, ask to see a more opaque plum in the same size. <a href=\"https://www.warbyparker.com/learn/how-should-glasses-fit\">Warby Parker’s fit guide</a> explains the difference between overall frame width and the measurements along the arm.</p>"
     },
     {
       "id": "shortlist",
@@ -80,5 +85,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Gold, silver, translucent rose and dark tortoiseshell glasses beside cream, slate blue, rose and navy fabric swatches."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-04. Added paired-photo sorting and a fit check. Sources for this addition checked December 20, 2026."
 }
