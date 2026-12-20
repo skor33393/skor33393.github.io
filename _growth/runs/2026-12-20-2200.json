@@ -1,6 +1,6 @@
 {
   "run_id": "2026-12-20-2200",
-  "status": "deployment_pending",
+  "status": "completed",
   "scheduled_for": "2026-12-20T22:00:00+04:00",
   "started_at": "2026-12-20T18:04:27.668Z",
   "timezone": "Asia/Dubai",
@@ -739,5 +739,17 @@
     "master_location": "Outside publishing repository",
     "prompt_record": "_growth/illustration-prompts/2026-12-20.json"
   },
-  "prepared_at": "2026-12-20T18:17:10.534871+00:00"
+  "prepared_at": "2026-12-20T18:17:10.534871+00:00",
+  "completed_at": "2026-12-20T18:21:19.928621+00:00",
+  "deployment": {
+    "status": "built_and_verified",
+    "commit": "a72441b305544dde7bb1345925c38864b4731421",
+    "workflow_run_id": 50662087563,
+    "pages_built_at": "2026-12-20T18:18:43Z",
+    "workflow_confirmed_at": "2026-12-20T18:18:50.037981+00:00",
+    "workflow_status_method": "Existing authenticated GitHub CLI; exact head verified",
+    "verified_at": "2026-12-20T18:21:19.928621+00:00",
+    "checked": 496,
+    "passed": 496
+  }
 }

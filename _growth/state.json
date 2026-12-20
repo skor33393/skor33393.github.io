@@ -43,7 +43,7 @@
     "2026-12-17-2200": "completed",
     "2026-12-18-2200": "completed",
     "2026-12-19-2200": "completed",
-    "2026-12-20-2200": "deployment_pending"
+    "2026-12-20-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1194,6 +1194,41 @@
         "run_id": "2026-12-19-2200",
         "status": "updated",
         "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/capsulewardrobe/comments/1ynq3on/a_capsule_wardrobe_for_a_fourseason_climate/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/four-season-capsule-wardrobe/",
+        "run_id": "2026-12-20-2200",
+        "status": "new",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Weddingattireapproval/comments/1ynu0bk/last_minute_wedding_invite_is_this_ok/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yoweuv/i_switched_to_a_glowy_foundation_is_it_normal_for/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/glowy-foundation-finish/",
+        "run_id": "2026-12-20-2200",
+        "status": "new",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/glassesadvice/comments/1yp5cnd/which_ones/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-glasses-frame-color/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Makeup101/comments/1yp2n4s/makeup_advice/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2099,6 +2134,41 @@
         "run_id": "2026-12-19-2200",
         "status": "updated",
         "verified_at": "2026-12-19T18:30:12.520412+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yowxy5/someone_please_tell_me_it_gets_better/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yovd60/do_your_guys_pelvic_floor_issues_feel_worse_on/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/BabyBumpsCanada/comments/1yogric/at_what_point_did_pelvic_floor_physiotherapy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-progress/",
+        "run_id": "2026-12-20-2200",
+        "status": "new",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/pregnant/comments/1yphthw/um_is_anyone_else_peeing_themselves_constantly/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-urine-when-coughing/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Mommit/comments/1ypfzqv/postpartum_incontinence/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/postpartum-pelvic-floor-recovery/",
+        "run_id": "2026-12-20-2200",
+        "status": "updated",
+        "verified_at": "2026-12-20T18:21:19.928621+00:00"
       }
     ]
   },
