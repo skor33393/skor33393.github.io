@@ -44,7 +44,7 @@
     "2026-12-18-2200": "completed",
     "2026-12-19-2200": "completed",
     "2026-12-20-2200": "completed",
-    "2026-12-21-2200": "deployment_pending"
+    "2026-12-21-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1230,6 +1230,41 @@
         "run_id": "2026-12-20-2200",
         "status": "updated",
         "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fashion/comments/1ymsalz/do_any_of_these_outfits_work/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/does-this-outfit-work/",
+        "run_id": "2026-12-21-2200",
+        "status": "new",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yp19vo/girls_night_out_makeup_what_do_you_think/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/bold-eye-makeup-mature-eyes/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ypk2ow/heyy_could_you_recommend_me_blushes_in_this_shade/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-peach-rose-blush/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/handbags/comments/1ypumgq/which_should_i_go_with_for_my_first_designer_bag/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yojfza/whats_the_point_of_blush_vs_just_using_lipstick/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/three-product-makeup-routine/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2170,6 +2205,41 @@
         "run_id": "2026-12-20-2200",
         "status": "updated",
         "verified_at": "2026-12-20T18:21:19.928621+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/beyondthebump/comments/1yp5asg/recovery_7_weeks_postpartum_vaginal_birth/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-heaviness-pressure/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ypwmdo/pelvic_floor_relaxation/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yp4ats/christmas_eve_hysterectomy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yp9iqk/grade_2_cystocele_can_it_go_away_without_surgery/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-organ-prolapse-exercise/",
+        "run_id": "2026-12-21-2200",
+        "status": "update",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/pregnant/comments/1ypz94p/is_severe_pelvic_pain_normal/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-pain-walking-pregnancy/",
+        "run_id": "2026-12-21-2200",
+        "status": "new",
+        "verified_at": "2026-12-21T18:18:37.886264+00:00"
       }
     ]
   },
