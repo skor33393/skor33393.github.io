@@ -1,7 +1,7 @@
 {
   "slug": "bold-eye-makeup-mature-eyes",
   "datePublished": "2026-12-19",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-21",
   "sourcesChecked": "2026-12-19",
   "title": "How can I keep wearing bold eye makeup as my eyelids change?",
   "seoTitle": "Bold Eye Makeup for Mature Eyes and Hooded Lids | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "high-color",
       "title": "When the whole lid color vanishes",
       "html": "<p>Try a small amount of teal eye shadow at the outer third of the lid. Look forward again. If the fold hides the entire patch, blend the upper edge a little higher, checking after each pass. Stop when you can see the amount of color you wanted.</p><p>For the second portrait’s effect, add a touch of gold eye shadow near the center of the lid. Watch what happens as you blink. If you prefer the teal alone, skip the gold. For a different combination, try deep plum with a pale rose center.</p><p>The two eyes may need different placement. Compare the areas of color you see with your eyes open before spending time making the closed-lid shapes identical.</p>"
+    },
+    {
+      "id": "evening",
+      "title": "How can I change my usual makeup for a night out?",
+      "html": "<p>Start with your usual eye makeup and take a few steps back from a mirror in the light where you’ll spend the evening. What disappears first? If you still like the shape of your eye makeup but lose the color, try a different shade in the same place.</p><p>Imagine a navy blouse, taupe shadow and rose lipstick. Here are two ways to take that combination to dinner.</p><ul><li><strong>Keep the rose lip.</strong> Try a short line of aubergine eye pencil along the outer upper lashes. Look straight ahead and smile. Does any of the color stay visible where you wanted it?</li><li><strong>Keep the taupe eye.</strong> Leave the lid alone and swap rose lipstick for a deeper berry. If you like this better, you can have an evening look without drawing a new wing.</li></ul><p>Use your Stylist AI palette to pick a plum or berry you would enjoy with the blouse. Test each option with the same top. Keep lip products away from the eyes, even when the shade looks exactly right. The <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA eye safety guide</a> explains why to use products made for the eye area and stop if irritation occurs.</p>"
     },
     {
       "id": "finish",
@@ -64,5 +69,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Two portraits of the same silver-haired woman wearing a narrow teal wing on the left and broader teal shadow with a gold center on the right."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-19. Added two evening looks with a single color change. Sources for this addition checked December 21, 2026."
 }

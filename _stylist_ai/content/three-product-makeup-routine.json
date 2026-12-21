@@ -1,7 +1,7 @@
 {
   "slug": "three-product-makeup-routine",
   "datePublished": "2026-12-19",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-21",
   "sourcesChecked": "2026-12-19",
   "title": "If you could keep only three makeup products, which would you choose?",
   "seoTitle": "A Three-Product Makeup Routine That Fits Your Morning | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "wear",
       "title": "Test the kit with the clothes you wear most",
       "html": "<p>A berry lipstick may be the only vivid color near your face in a navy coat. Wear the same lip with a bright cherry scarf and the two reds might compete. Before buying another lipstick, try the scarf with the blush-led kit. If you like the result, pack the lipstick for days when you leave the scarf at home.</p><p>If you keep changing all three products at once, use the <a href=\"/stylist_ai/blog/first-makeup-color-combination/\">eye and lip pairing examples</a> to hold one shade steady.</p>"
+    },
+    {
+      "id": "lip-cheek",
+      "title": "Can I use lipstick as blush and leave one product at home?",
+      "html": "<p>For a single item that does both jobs, choose a product labeled for lips and cheeks. If your lipstick only gives lip directions, keep it for your lips. Follow the product instructions, wash your hands before applying makeup and keep it for your own use. See the <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA guide to using cosmetics safely</a>.</p><p>Try these two kits on similar mornings with the same sweater.</p><table><thead><tr><th>Three items</th><th>What to look for at lunch</th></tr></thead><tbody><tr><td>Rose lip-and-cheek tint, mascara, concealer</td><td>Do you still like the same rose on both? Check the cheeks before you touch up the lips.</td></tr><tr><td>Rose blush, berry lipstick, mascara</td><td>Do you like the stronger lip enough to leave concealer at home?</td></tr></tbody></table><p>You may find the tint looks perfect on your cheeks but disappears against your natural lip color. In that case the separate lipstick earns its space. If you like both versions equally, the double-duty tint buys you room for concealer. Use the seasonal combinations in Stylist AI to choose a second lip color to try with rose.</p>"
     },
     {
       "id": "pack",
@@ -68,5 +73,6 @@
     "width": 1200,
     "height": 800,
     "alt": "A rose blush compact, espresso mascara and berry lipstick with their three colors brushed onto warm paper."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-19. Expanded the choice between one dual-use tint and separate products. Sources for this addition checked December 21, 2026."
 }

@@ -1,0 +1,72 @@
+{
+  "slug": "does-this-outfit-work",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "sourcesChecked": "2026-12-21",
+  "title": "How can I tell if an outfit works without knowing my body type?",
+  "seoTitle": "Does This Outfit Work? A Three-Look Mirror Test | Stylist AI",
+  "keyword": "how to tell if an outfit works",
+  "category": "Everyday style",
+  "description": "Compare one cardigan three ways to see whether fit, color or styling is bothering you. Try a quick seated check and get more useful feedback on an outfit.",
+  "excerpt": "Open the cardigan before you replace it. A glimpse of the T-shirt underneath might be the only change you want.",
+  "quickAnswer": "Start with what the clothes need to do today. Sit, reach and walk in them. If they feel comfortable, change how you wear one piece, then try changing just its color. Comparing those two results tells you more about this outfit than assigning yourself a body shape.",
+  "sections": [
+    {
+      "id": "cardigans",
+      "title": "Which version would you wear to lunch?",
+      "html": "<p>Look at the three outfits above. The woman, the shoes and the wide trousers stay the same. Pick your favorite before reading on. Now try to name one thing you like about it.</p><table><thead><tr><th>Look</th><th>What changes</th><th>What you might like</th></tr></thead><tbody><tr><td>Left, red cardigan buttoned</td><td>A broad block of red meets navy just below the waist.</td><td>The knit is the first thing you notice.</td></tr><tr><td>Middle, red cardigan open</td><td>An ivory strip appears down the front. You can see where the trousers start.</td><td>The color is still there, with more of the T-shirt visible.</td></tr><tr><td>Right, navy cardigan open</td><td>The cardigan and trousers are close in color.</td><td>The pale T-shirt stands out against a quieter background.</td></tr></tbody></table><p>Suppose you prefer the middle to the left and like it about as much as the right. Both open cardigans work. Try unbuttoning the one you own before hunting down a new color.</p><p>If the right is your clear favorite, borrow a dark jacket or hold one up over the same T-shirt. You’re checking whether you enjoy a darker frame around the ivory. It’s a useful clue for next time, even if you have no interest in buying another cardigan.</p>"
+    },
+    {
+      "id": "chair",
+      "title": "Give the outfit a job away from the mirror",
+      "html": "<p>For a long lunch, pull up a chair. Does the waistband dig in? Does the open cardigan slide off your shoulders when you reach for a glass? Stand back up without rearranging anything. A shirt you have to tuck in every time you move may be the detail you were trying to fix with a belt.</p><p>If the cardigan slips open farther than you want, try fastening a single button near the middle. If that pulls, let it hang open again or switch layers. You can love the color and still prefer another cut.</p><p>For an evening outdoors, repeat the check with the coat fastened. The deciding detail might be the shoes and trouser hem, because the cardigan will spend most of the night out of sight.</p>"
+    },
+    {
+      "id": "photos",
+      "title": "What if I like it in the mirror but dislike the picture?",
+      "html": "<p>Leave your phone in one place, keep the shoes in frame and take both versions from the same spot. Use the same light. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s white balance guide</a> illustrates how an indoor bulb and daylight can give an outfit different color casts.</p><p>Look at the pictures side by side. Finish this sentence in ordinary words. “I would wear the second one because ___.” If your reason is “I’m standing straighter,” try the first outfit in that same relaxed stance before you rule it out.</p>"
+    },
+    {
+      "id": "feedback",
+      "title": "Ask a question someone can answer",
+      "html": "<p>Instead of sending four pictures with “Does this work?”, send two and add your goal. “I want to wear my red knit to an informal lunch. In which photo do you notice the sweater first? Does either look too formal?” Someone may pick the quieter version for themselves and still say the red one does exactly what you wanted.</p><p>For another perspective, choose the occasion in <a href=\"https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502\">Stylist AI’s Rate My Look</a> and try the version you would actually wear. Pick one suggestion that interests you and repeat the seated check. Your own comfort gets the last word.</p><p>Still wondering about the waist? Look at a <a href=\"/stylist_ai/blog/add-waist-detail-to-outfit/\">belt, scarf and wrap side by side</a> before buying anything new.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if both outfits work?",
+      "answer": "Keep both. Give each a job, such as a buttoned knit for the walk and an open layer for lunch. A tie can save you a shopping trip."
+    },
+    {
+      "question": "Do I need full-length photos?",
+      "answer": "A full-length mirror is enough. If you take photos, include your usual shoes so you can see where the trousers end."
+    },
+    {
+      "question": "Can I do this with a dress?",
+      "answer": "Try the same jacket open and closed over it. Then compare the open jacket with another one close to the dress color. Sit down in your preferred version."
+    }
+  ],
+  "sources": [
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The three looks illustrate styling choices. The photography reference covers color in pictures and the App Store listing describes the app features.",
+  "related": [
+    "add-waist-detail-to-outfit",
+    "petite-oversized-outfit-proportions"
+  ],
+  "ctaTitle": "Try the outfit for your occasion.",
+  "ctaText": "Use Rate My Look in Stylist AI on iPhone for feedback on your outfit. Explore a second color pairing with the trousers you already own.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/does-this-outfit-work.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Three looks with navy trousers and an ivory tee show a red cardigan buttoned, the same red cardigan open and a navy cardigan open."
+  }
+}

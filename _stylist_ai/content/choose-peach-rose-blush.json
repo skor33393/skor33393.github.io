@@ -1,7 +1,7 @@
 {
   "slug": "choose-peach-rose-blush",
   "datePublished": "2026-12-16",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "sourcesChecked": "2026-12-16",
   "title": "How do I choose between peach, rose and peach-rose blush?",
   "seoTitle": "Peach vs. Rose Blush | How to Choose a Powder Shade | Stylist AI",
@@ -20,6 +20,11 @@
       "id": "finish",
       "title": "Is it the shade or the shine?",
       "html": "<p>Picture two powders. One looks pleasantly pink when you face the mirror but gives a bright gold reflection as you turn. The second looks orange from every angle. Those are two different shopping problems.</p><p>For the first, keep the pink and look for a matte or less reflective version. For the second, compare a more rose-colored powder in a similar finish. If a powder looks pale and chalky even when applied lightly, compare a deeper version of the same color family before switching from peach to pink.</p><p>Try describing the change in a single sentence. “The peach is right, but I want less shimmer” gives you a much shorter list than “I need a better blush.”</p><p>If a colorful eye is the detail you want to keep, try the <a href=\"/stylist_ai/blog/brown-or-black-mascara/#bright-liner\">lilac liner and mascara comparison</a> before adding more color to the cheeks.</p>"
+    },
+    {
+      "id": "peach-brown",
+      "title": "Why does every brownish peach blush turn orange on me?",
+      "html": "<p>First check how much color you actually want. Use your own peach blush over your regular base. Apply a light layer on one side. On the other, build it up the way you normally would. Check both in the same mirror. If orange only bothers you on the more built-up side, try wearing the lighter amount for a day.</p><p>If even the light layer feels too orange, bring the shade you own as a reference. Ask to see a muted beige peach and a rosy brown next to it. The first keeps the warmth but gives you a softer option. The second tests whether you prefer a little red or pink in the mix. Shade names vary by brand, so describe the difference you see.</p><p>Take the same cream or navy shirt from your Stylist AI palette to each comparison. If your target is a photo, look at the whites in the picture. An ivory cast across everything could be the light or the camera’s <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">white balance</a>. A picture is a starting point for the look you want, even when it can’t identify a particular blush.</p>"
     },
     {
       "id": "two-candidates",
@@ -64,5 +69,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Three illustrated powder blushes with feathered swatches, from apricot peach through coral peach-rose to dusty pink."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-16. Added a comparison for peach blush that looks too orange. Sources for this addition checked December 21, 2026."
 }

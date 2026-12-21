@@ -19,6 +19,7 @@ TOPICS = [
          description='Build a wearable wardrobe palette, try color combinations with clothes you own, and make a practical decision before buying another garment.',
          intro='Keep the clothes that work for your life. Choose one outfit problem, then use color to help solve that specific problem.',
          steps=[('Choose a small wardrobe palette', 'build-a-wardrobe-color-palette'),
+                ('Compare three ways to wear one outfit', 'does-this-outfit-work'),
                 ('Plan a four-season capsule around laundry day', 'four-season-capsule-wardrobe'),
                 ('Coordinate outfits for a photo session', 'coordinate-outfit-colors-for-photos'),
                 ('Choose yarn for a sweater', 'choose-yarn-color-for-sweater'),

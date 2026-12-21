@@ -88,7 +88,7 @@
     "description": "Understand why pelvic heaviness or vaginal pressure needs assessment, what to record, when to seek urgent care and why more Kegels are not an automatic answer.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-14",
+    "dateModified": "2026-12-21",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Describe the feeling, notice accompanying symptoms and get a clear follow-up plan without trying to diagnose yourself.",
     "quickAnswer": "New or persistent pelvic heaviness deserves assessment. Prolapse is one possible cause, but a feeling of pressure alone cannot identify it or tell you whether your pelvic floor needs strengthening. Arrange medical advice and mention changes in bladder or bowel function, pain, bleeding or a vaginal bulge.",
@@ -107,6 +107,11 @@
         "id": "care",
         "title": "When should you seek care?",
         "html": "<p>Arrange a medical appointment for persistent or recurring pressure, especially if it is changing what you can do. Explain whether there is pain, a bulge or a change in emptying your bladder or bowel.</p><p><strong>Get urgent medical advice</strong> for pelvic pain with fever, unusual bleeding or discharge, difficulty peeing or pooing, or possible pregnancy. <strong>Seek emergency care</strong> for severe or worsening pelvic pain, fainting or heavy vaginal bleeding. These distinctions follow <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance</a>; use your local urgent or emergency service.</p><p><a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK advises immediate medical care if you cannot urinate</a>. Do not wait to try an exercise session or a home test first.</p>"
+      },
+      {
+        "id": "postnatal-review",
+        "title": "I still feel a bulge after my postnatal check. Can I ask again?",
+        "html": "<p>Yes. Contact your maternity team or doctor if the sensation persists, even if you were told that healing was underway. After a tear or stitches, it can help to ask about healing and pelvic support separately. A bulging feeling alone cannot distinguish between them.</p><ul><li><strong>Healing.</strong> “I’m worried about swelling near the stitches. Can you examine how the area is healing and tell me what needs follow-up?”</li><li><strong>Support.</strong> “By the time I finish a shower I feel a bulge at the opening. Did the last examination check for prolapse? What else could account for it?”</li></ul><p>Mention bladder or bowel changes. Ask who will review each concern and when. You do not need a photo or a self-examination before you call.</p><p>Seek urgent advice for worsening pain, fever, shivering, unpleasant-smelling discharge or concerns that the wound is coming apart. <a href=\"https://www.nice.org.uk/guidance/ng194/chapter/Recommendations\">NICE postnatal guidance</a> calls for urgent referral for ongoing healing concerns and same-day specialist assessment if the wound opens. Severe pelvic pain or heavy bleeding needs emergency care. Leave strengthening decisions until the cause and your recovery needs have been assessed.</p>"
       },
       {
         "id": "record",
@@ -163,6 +168,10 @@
       {
         "title": "NICE NG123: Assessment and management of pelvic organ prolapse",
         "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations"
+      },
+      {
+        "title": "Postnatal care recommendations – NICE NG194",
+        "url": "https://www.nice.org.uk/guidance/ng194/chapter/Recommendations"
       }
     ],
     "related": [
@@ -179,7 +188,7 @@
       "width": 1200,
       "height": 800
     },
-    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support. Follow-up section substantially revised December 14, 2026. NICE NG123 recommendation 1.6.6 checked in the official indexed recommendations extract; direct page inaccessible. NHS prolapse assessment guidance checked directly. Original follow-up note; no independent clinical review claimed."
+    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support. Follow-up section substantially revised December 14, 2026. NICE NG123 recommendation 1.6.6 checked in the official indexed recommendations extract; direct page inaccessible. NHS prolapse assessment guidance checked directly. Original follow-up note; no independent clinical review claimed. Added separate questions about healing and pelvic support after a postnatal visit. Sources for this addition checked December 21, 2026."
   },
   {
     "slug": "painful-periods-pelvic-floor",

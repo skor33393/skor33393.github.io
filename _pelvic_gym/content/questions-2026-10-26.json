@@ -6,7 +6,7 @@
     "description": "Learn how pelvic floor therapy may fit into endometriosis care, why more Kegels may not help, and what to ask before starting a home exercise routine.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-17",
+    "dateModified": "2026-12-21",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Understand the role of pelvic health physiotherapy, its limits, and the questions that make a home plan more useful.",
     "quickAnswer": "Pelvic health physiotherapy may help address muscle tension and movement-related problems that accompany endometriosis pain. It does not remove endometriosis or replace assessment and treatment by your medical team. The appropriate plan may focus on relaxation and coordination rather than strengthening. Do not assume that pelvic pain means you need more Kegels.",
@@ -35,6 +35,11 @@
         "id": "first-appointment",
         "title": "What should I ask at the first appointment?",
         "html": "<p>Pelvic health appointments usually start with a conversation about your concerns. An internal examination may be offered where relevant, but it requires your consent. <a href=\"https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/\">University Hospitals Sussex explains the examination choices</a>. You can discuss what it would add, ask about a chaperone, or decline.</p><p>Bring a few concrete examples: the activity that brings on pain, what you have already tried, and the task you would most like to make easier. Then ask:</p><ul><li>Which of my symptoms might this treatment help, and which need my medical team?</li><li>What did the assessment tell you about how my muscles work?</li><li>What would a useful improvement look like for my own goal?</li><li>What should make me stop an exercise or contact you?</li><li>When will we review whether this approach is helping?</li></ul><p>These questions are a preparation checklist, not a way to select your own treatment. See our <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/\">first-appointment guide</a> for more detail.</p>"
+      },
+      {
+        "id": "no-touch",
+        "title": "Can I work on relaxation without internal touch during a flare?",
+        "html": "<p>Yes. You can ask for an appointment and a home plan that involve no internal touch. You can also tell your physiotherapist whether you want them to explain a movement without touching you at all. <a href=\"https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/\">University Hospitals Sussex</a> confirms that treatment can continue if you decline an internal examination.</p><p>One way to start the conversation is, “I’d like to keep my clothes on and try something I can do sitting in a chair. Please talk me through it and wait for me to say if I want to continue.”</p><p>If this is familiar pain and you feel comfortable trying it, sit supported. Allow a gentle breath in and let your belly soften. Let the air leave without forcing it. You can keep your hands in your lap. There is no need to push down, squeeze or feel a particular movement. See <a href=\"https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-relaxation-5338/\">University Hospitals Plymouth’s relaxation guidance</a>.</p><p>Stop if that feels painful or distressing. If focusing on your body feels difficult, you might prefer to notice sounds around you, an option described in <a href=\"https://www.cuh.nhs.uk/patient-information/alternative-ways-of-managing-pain-associated-with-endometriosis/\">Cambridge University Hospitals’ guidance on coping with endometriosis pain</a>. These are comfort options. Skip strengthening timers for this purpose. Seek medical help for new or worsening symptoms, and emergency care for severe pelvic pain.</p>"
       },
       {
         "id": "home-plan",
@@ -99,6 +104,10 @@
       {
         "title": "NICE recommendations on endometriosis symptoms and diagnosis",
         "url": "https://www.nice.org.uk/guidance/ng73/resources/endometriosis-diagnosis-andmanagement-pdf-1837632548293#page=9"
+      },
+      {
+        "title": "Pelvic floor relaxation – University Hospitals Plymouth",
+        "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-relaxation-5338/"
       }
     ],
     "related": [
@@ -108,6 +117,6 @@
     ],
     "cta": "assessment",
     "keyword": "pelvic floor therapy endometriosis",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026."
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026. Added a touch-free option and language for setting boundaries. Sources for this addition checked December 21, 2026."
   }
 ]

@@ -1,7 +1,7 @@
 {
   "slug": "choose-handbag-color",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-17",
+  "dateModified": "2026-12-21",
   "sourcesChecked": "2026-12-17",
   "title": "Should I buy a black, burgundy or red bag if I wear mostly neutrals?",
   "seoTitle": "Black, Burgundy or Red Bag for a Neutral Wardrobe? | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "repeat",
       "title": "What if I already have several black bags?",
       "html": "<p>Picture a black tote you carry to work and a small bag you want for dinner. Buying black again could make sense if the tote stays home every evening. If you own a small black bag too, put it beside the proposed purchase. Name the occasion when you would put the old one back and take the new one.</p><p>One example is a week of three choices. You reach for the existing black bag on Monday, burgundy with jeans on Friday and burgundy again with the camel coat on Sunday. Red looks best in the product photo but never wins at the door. In that wardrobe, burgundy adds more. Reverse the result if red is what makes you excited to wear your basics.</p><p>Still unsure whether you need another bag? Try the <a href=\"/stylist_ai/blog/buy-clothes-you-will-wear/#bag-duplicate\">carry test for similar bags</a> before comparing prices.</p>"
+    },
+    {
+      "id": "first-bag",
+      "title": "What if the first designer bag I love is an unusual color?",
+      "html": "<p>Give the exciting bag a fair comparison. Put out the everyday things you would carry in it, including the bulkiest case. If you can try the bag in person, check the opening and closure with those items inside. Can you get the case out without emptying the bag? Try the strap over your thickest coat.</p><p>Now compare, for example, denim blue and burgundy against your next three plans. You might choose denim blue with a camel coat for Saturday, burgundy with a gray suit for work, and either with a white shirt and jeans. That leaves one useful question. Which of those days will you actually carry this bag? If you always take a laptop tote to work, the gray suit gets no vote.</p><p>Use Stylist AI to compare the two colors with your weekend layers. If you still prefer blue, check the seller’s care instructions and the <a href=\"https://consumer.ftc.gov/articles/online-shopping\">return and refund terms</a> before paying. A versatile bag can be the one you reach for on both days off.</p>"
     },
     {
       "id": "online",
@@ -68,5 +73,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Three small shoulder bags in black, burgundy and scarlet in front of camel wool, a cream knit and blue denim."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added a first-bag capacity and wardrobe check. Sources for this addition checked December 21, 2026."
 }
