@@ -45,7 +45,7 @@
     "2026-12-19-2200": "completed",
     "2026-12-20-2200": "completed",
     "2026-12-21-2200": "completed",
-    "2026-12-22-2200": "deployment_pending"
+    "2026-12-22-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1266,6 +1266,41 @@
         "run_id": "2026-12-21-2200",
         "status": "update",
         "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fashionhelp/comments/1yo3bjt/the_reason_is_my_works_christmas_party_i_dont/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/work-holiday-party-no-dress-code/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PetiteFashionAdvice/comments/1yq03u3/usually_wear_shorter_dresses_because_im_petite/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yr55b5/a_match_for_this_eyeshadow_look/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/match-eyeshadow-from-photo/",
+        "run_id": "2026-12-22-2200",
+        "status": "new",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PaleMUA/comments/1yqxtll/if_im_a_bright_spring_why_do_cooltone_foundations/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/foundation-shade-color-season/",
+        "run_id": "2026-12-22-2200",
+        "status": "new",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ype0wq/millennials_how_do_you_transition_your_rimmed/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/bold-eye-makeup-mature-eyes/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2241,6 +2276,41 @@
         "run_id": "2026-12-21-2200",
         "status": "new",
         "verified_at": "2026-12-21T18:18:37.886264+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Mommit/comments/1yqoyux/my_postpartum_butthole_is_falling_off/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-rectal-pressure-after-birth/",
+        "run_id": "2026-12-22-2200",
+        "status": "new",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1yqc45h/6_weeks_pregnant_and_ive_been_told_to_stop/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1yqekcb/endo_on_bladder/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/BeyondTheBumpUK/comments/1yozeug/pelvic_floor_exercises/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/postpartum-pelvic-floor-recovery/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yqpfnj/urinating_more_after_hysterectomy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-22-2200",
+        "status": "update",
+        "verified_at": "2026-12-22T18:27:47.455378+00:00"
       }
     ]
   },
