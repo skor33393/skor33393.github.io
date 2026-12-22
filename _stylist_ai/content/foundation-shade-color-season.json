@@ -1,0 +1,80 @@
+{
+  "slug": "foundation-shade-color-season",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "sourcesChecked": "2026-12-22",
+  "title": "Can I be a Bright Spring if cool foundation looks better on me?",
+  "seoTitle": "Bright Spring With Cool Foundation? How to Choose | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "Bright Spring cool foundation",
+  "description": "Compare three foundation shades at your jaw, then try warm and cool eyeshadow with the same top. Keep the base that blends even if its label surprises you.",
+  "excerpt": "Your favorite shirt is coral. Your best foundation match says cool. You can keep both.",
+  "quickAnswer": "Yes. A seasonal palette helps you explore colors worn next to your face. For a natural-looking foundation, choose the shade that blends into your skin. A cool or neutral label on one bottle is a poor reason to replace an entire wardrobe.",
+  "sections": [
+    {
+      "id": "jaw",
+      "title": "Which of the three stripes would you try first?",
+      "html": "<p>Look at the jaw in the illustration. On the left you can trace a yellow edge. On the right the stripe is pinker than the skin beside it. The middle stripe is harder to find. That’s the one I’d try over a larger area first.</p><p>Imagine the three bottles were labeled warm, neutral and cool. Now imagine the middle bottle were labeled cool. Would you suddenly prefer the yellow stripe? Let the comparison guide the choice.</p><ol><li>Choose close shades of similar depth in one formula. Use your own products or individual samples. <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA guidance</a> recommends clean hands, following the label and keeping makeup to yourself.</li><li>Compare small swatches side by side at the jaw, with some bare skin between them. <a href=\"https://www.maybelline.com/makeup-tips/face/face-makeup-tutorials-for-beginners/how-to-find-a-foundation-shade-for-your-skin-tone\">Maybelline’s shade guide</a> shows this approach.</li><li>Check in daylight with your face and neck visible. Look for a colored edge as well as a stripe that is too light or dark. If all three stand out, you can leave without buying any.</li></ol>"
+    },
+    {
+      "id": "read",
+      "title": "Which shade should I try next?",
+      "html": "<table><thead><tr><th>What stands out</th><th>Next comparison</th></tr></thead><tbody><tr><td>All three look pale beside the rest of the face.</td><td>Go a little deeper first. Keep the closest color direction as your starting point.</td></tr><tr><td>The depth is close, but one stripe stays yellow.</td><td>Compare it with a less yellow option at the same depth.</td></tr><tr><td>The match looks good until a shiny area catches the light.</td><td>Turn toward and away from the window. Compare the finish before replacing the shade.</td></tr></tbody></table><p>When a stripe is promising, try the amount you actually wear. A thin layer over one cheek gives you different information from a thick stripe. If shine is the part you keep noticing, try the <a href=\"/stylist_ai/blog/glowy-foundation-finish/\">foundation finish comparison</a>.</p>"
+    },
+    {
+      "id": "eyes",
+      "title": "What if I like cool eyeshadow too?",
+      "html": "<p>Eyeshadow has a different job. You may want it to stand out. Put on the turquoise top in the example, or choose another clear color you wear often. Leave your base and mascara alone.</p><p>On one day try a soft copper shadow. On another try a muted plum with similar depth and shine. Use the same light and placement. If plum makes you notice your eyes first and copper makes you notice the makeup first, decide which effect you prefer. Both are useful observations.</p><p>If the plum is also much darker, you’ve changed two things. Try a lighter plum before deciding that temperature explains the whole difference. Keep to <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">cosmetics intended for your eyes</a>.</p>"
+    },
+    {
+      "id": "clothes",
+      "title": "When is it worth revisiting the season?",
+      "html": "<p>Look at the clothes you reach for repeatedly. If clear coral and bright green work well, keep those combinations. If you consistently prefer cooler versions of the garments too, compare <a href=\"/stylist_ai/blog/bright-spring-or-bright-winter/\">Bright Spring and Bright Winter fabrics</a> in a steady light.</p><p>Write down the outcome in a way you can use at the store. For example, “Neutral-cool base in this formula, plum on my eyes, bright turquoise near my face.” That is a complete shopping decision even with the season question open.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I change my foundation after a color analysis?",
+      "answer": "If it blends the way you like, keep it. Start with an accent from your palette and see how it looks with your usual base."
+    },
+    {
+      "question": "Can I use the same shade name in another formula?",
+      "answer": "Treat it as a starting point. Compare the new product on your skin next to the one you already wear."
+    },
+    {
+      "question": "What if a store photo and my mirror disagree?",
+      "answer": "Look at the actual sample again in one light. A photograph can pick up the color of the lighting. Compare several options together in person if possible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to find a foundation shade for your skin tone – Maybelline",
+      "url": "https://www.maybelline.com/makeup-tips/face/face-makeup-tutorials-for-beginners/how-to-find-a-foundation-shade-for-your-skin-tone"
+    },
+    {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    }
+  ],
+  "sourceNote": "The jawline illustration and makeup pairings are examples. The commercial shade guide explains a sampling technique. No specific product is required.",
+  "related": [
+    "bright-spring-or-bright-winter",
+    "glowy-foundation-finish"
+  ],
+  "ctaTitle": "Explore colors around your face.",
+  "ctaText": "Open your Stylist AI palette on iPhone and choose a bright top and an eye color to try together. Keep the base shade you matched in daylight.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/foundation-shade-color-season.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Three swatches along a woman’s jaw show yellow, neutral and pink differences. Her turquoise top sits beside coral and green fabric samples."
+  }
+}

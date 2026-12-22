@@ -256,6 +256,11 @@
         "html": "<p>If your maternity team has identified a short cervix, discussed a cervical stitch or prescribed activity restrictions, ask for an individual plan before starting or continuing a generic exercise routine. A routine for an uncomplicated pregnancy is not clearance for your situation.</p><p><a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/cervical-stitch/\">RCOG’s cervical-stitch information describes care that depends on your circumstances</a>. The terms “pelvic rest,” “exercise restriction” and “bed rest” should not be treated as interchangeable instructions. Ask the team to spell out what your own restriction includes; do not add a bed-rest rule or remove a prescribed restriction yourself.</p><ul><li><strong>Muscle practice:</strong> are pelvic floor contractions appropriate for me now, and should any existing practice change?</li><li><strong>Therapy:</strong> which external assessments, internal examinations or manual treatments are permitted, and who should coordinate them?</li><li><strong>Daily activity:</strong> what does the restriction mean for walking, lifting, work and sexual activity in my case?</li><li><strong>Review:</strong> when will we reassess, and which symptoms should make me contact maternity triage sooner?</li></ul><p>Tell the pelvic health physiotherapist about the obstetric advice before an appointment. A helpful message is: “My maternity team has given me activity restrictions. Can you coordinate with them before we choose exercises or internal treatment?” Consent to any examination or treatment remains your choice.</p><p>Follow your maternity team’s urgent contact instructions for bleeding, fluid leakage, contractions or other concerning changes. If the instructions are unclear, contact the service for clarification. Pelvic Gym does not assess cervical risk or authorize birth-preparation exercises; use its workouts only when your treating team confirms that strengthening fits your current plan.</p>"
       },
       {
+        "id": "early-pause",
+        "title": "I was told to stop workouts early in pregnancy. Does that include my home routine?",
+        "html": "<p>Follow the restriction you were given and ask the clinician who set it to clarify before restarting anything that might be covered. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS pregnancy exercise guide</a> describes general activity advice and the need for extra care with some health conditions. A class advertised for pregnancy cannot account for the reason your team asked you to pause.</p><p>Instead of asking whether exercise is safe in general, separate the activities you actually do. Here is a message you can adapt.</p><p>“At my visit I was asked to pause workouts. Can you tell me whether this includes my usual class, my walk to work and the pelvic floor exercise sheet I already have? Which should I leave out, and when will we revisit this?”</p><p>Ask which new symptoms would need a call sooner. If the answer clears only everyday walking, do not assume that it also clears a workout. Leave the app routine paused until you have specific advice.</p>"
+      },
+      {
         "id": "evidence",
         "title": "What can exercises help with?",
         "html": "<p>Pelvic floor training is often included in pregnancy care to support bladder control. A <a href=\"https://www.cochrane.org/evidence/CD007471_how-effective-pelvic-floor-muscle-training-undertaken-during-pregnancy-or-after-birth-preventing-or\">Cochrane review published in 2020</a> found that pregnant women who were not leaking and undertook preventive training probably had fewer leaks later in pregnancy. Evidence for treating existing pregnancy-related leakage was less certain, and longer-term findings were limited.</p><p>That distinction matters. Preventing a problem and treating an established symptom are different questions. If you already leak, tell your midwife so you can discuss appropriate assessment and support rather than assuming the preventive routine is all you need.</p><p>Keep your expectations practical: learning the movement, following a suitable plan and asking about symptoms. This article does not promise an easier delivery, no tearing or a particular recovery speed.</p><p>If coughing is triggering more leaks, use the <a href=\"/pelvic_gym/articles/leaking-urine-when-coughing/#pregnancy-leaks\">pregnancy leakage appointment checklist</a> to explain what has changed and arrange appropriate care.</p>"
@@ -343,8 +348,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor exercises during pregnancy",
     "researchNote": "Sources checked 2026-10-24. Distinguishes prevention from treatment evidence; dated Cochrane review identified. Avoids delivery or tear-prevention guarantees.",
-    "dateModified": "2026-12-17",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pregnancy restrictions and coordination with the maternity team section was checked against its linked sources on November 2, 2026. The perineal-massage comparison was checked against RCOG on November 11, 2026; its question table is an editorial resource and no clinical review is claimed. The appointment-value and home-plan section was revised using Leeds Teaching Hospitals perinatal physiotherapy guidance. Sources checked November 24, 2026; no independent clinical review is claimed. The previous-program example separates pregnancy guidance from a past recovery plan. Sources for this addition checked December 17, 2026.",
+    "dateModified": "2026-12-22",
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The Pregnancy restrictions and coordination with the maternity team section was checked against its linked sources on November 2, 2026. The perineal-massage comparison was checked against RCOG on November 11, 2026; its question table is an editorial resource and no clinical review is claimed. The appointment-value and home-plan section was revised using Leeds Teaching Hospitals perinatal physiotherapy guidance. Sources checked November 24, 2026; no independent clinical review is claimed. The previous-program example separates pregnancy guidance from a past recovery plan. Sources for this addition checked December 17, 2026. Added a way to clarify an early pregnancy exercise restriction. Sources for this addition checked December 22, 2026.",
     "datePublished": "2026-10-24"
   },
   {
@@ -370,6 +375,11 @@
         "id": "holiday-home",
         "title": "Who can help when I come home over a holiday?",
         "html": "<p>Before discharge, ask which service can answer questions when the usual office is closed. Put the number in your phone while someone can check it with you. Confirm whether the operation included another procedure that changes your restrictions.</p><p>Give two people specific jobs if you have support available. For example, one person collects you and picks up the discharge medicines. A second person brings in groceries, lifts the laundry basket and handles a heavy door on the way out. If you live alone, tell the ward team before discharge and ask what help they can arrange. The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS recovery guide</a> discusses support at home and avoiding heavy shopping bags.</p><p>Write down three things in the discharge conversation.</p><ol><li>Which activities or exercises, if any, are appropriate when I get home?</li><li>Who do I call at night or on a public holiday for a wound or bladder concern?</li><li>Which symptoms mean I should get emergency care immediately?</li></ol><p>Keep the instructions where you and anyone helping can find them. Follow the surgical team’s plan even if a workout reminder appears. Use the warning signs below and seek help promptly if something changes.</p>"
+      },
+      {
+        "id": "frequent-trips",
+        "title": "Why am I making so many trips to the bathroom after surgery?",
+        "html": "<p>Tell the nurse if you are still in hospital. If you are home and urination has become much more frequent, contact your surgical team or doctor promptly. Report how much urine comes out each time, especially if your bladder still feels full. You do not need to wait for a routine exercise review.</p><p><a href=\"https://www.nth.nhs.uk/resources/hysterectomy/\">North Tees and Hartlepool’s hysterectomy guidance</a> says frequent small amounts or burning can indicate infection. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK also lists frequent small amounts as a possible sign of incomplete emptying</a>. Similar symptoms can call for different checks.</p><p>Try saying, “Since the catheter came out I have been going much more often. Each time I pass ___ and afterward I feel ___. Do I need a urine test or a check of how well my bladder empties?” If you did not have a catheter, give the time the change began instead.</p><p><strong>Seek immediate medical care if you cannot pass urine or have severe abdominal pain.</strong> Seek urgent advice for suspected infection with fever, shivering or blood in the urine. Follow the discharge instructions and leave bladder training or extra squeezes until your team has assessed the change.</p>"
       },
       {
         "id": "restart",
@@ -441,6 +451,18 @@
       {
         "title": "RCOG guidance on recovering from a laparoscopic hysterectomy",
         "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/laparoscopic-hysterectomy-recovering-well/"
+      },
+      {
+        "title": "Hysterectomy – North Tees and Hartlepool NHS Foundation Trust",
+        "url": "https://www.nth.nhs.uk/resources/hysterectomy/"
+      },
+      {
+        "title": "Urinary retention symptoms and causes – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Urinary tract infections – NHS",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
       }
     ],
     "related": [
@@ -451,8 +473,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor exercises after hysterectomy",
     "researchNote": "Sources checked 2026-10-24. Postoperative guidance prioritizes individual surgery, catheter/pack removal, normal urination and separation of contractions from internal devices or heavy activity.",
-    "dateModified": "2026-12-21",
-    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026."
+    "dateModified": "2026-12-22",
+    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026. Added an assessment pathway for frequent urination after surgery. Sources for this addition checked December 22, 2026."
   },
   {
     "slug": "pelvic-organ-prolapse-exercise",

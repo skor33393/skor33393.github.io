@@ -5,7 +5,7 @@
   "description": "Clarify an unstated work-party dress code, then build a comfortable outfit from clothes you own. Three navy-trouser examples show how to adjust the details.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-05",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-22",
   "sourcesChecked": "2026-11-24",
   "sortOrder": -1,
   "excerpt": "Ask one useful question, keep a familiar outfit anchor, and change the details to fit the event.",
@@ -25,6 +25,11 @@
       "id": "three-outfits",
       "title": "Three versions of one navy-trouser outfit",
       "html": "<p>The illustration uses navy tailored trousers as the anchor in all three outfits. These are original styling examples to adapt after the organizer clarifies the event; they are not a universal ladder of dress codes.</p><ol><li><strong>For a relaxed gathering after work:</strong> an ivory knit, navy trousers and brown loafers. A neat finish and comfortable fit may be enough. Keep your usual bag if you need it.</li><li><strong>For a dinner where dressy separates are welcome:</strong> the same trousers with a muted plum blouse, dark flats and a smaller brown bag. Here the blouse and bag change the mood without replacing the whole outfit.</li><li><strong>For a dressier evening that still suits separates:</strong> a teal satin blouse, navy trousers, a small clutch and black low heels or polished flats. Use one piece of jewelry you enjoy. If the invitation specifies formal attire, check that this outfit meets the actual request.</li></ol><p>The difference is not simply “more color means more formal.” Fabric, silhouette, condition and accessories also affect the result. A quiet-colored satin top can feel more dressed up than a vivid everyday sweatshirt. Choose the effect as a whole.</p><p>If navy is not your preferred neutral, repeat the exercise with black, brown or another pair you already wear. The useful part is keeping one reliable anchor while testing the change.</p>"
+    },
+    {
+      "id": "pants-or-dress",
+      "title": "Are my trousers too plain and my dress too much?",
+      "html": "<p>Try bringing the two outfits closer together. Lay the same jacket, shoes and bag beside both. It’s much easier to compare a dress and trousers when one outfit isn’t also carrying all the sparkle.</p><p>For example, imagine the party starts in a hotel lobby straight after work. You have black trousers, an ivory shirt, a berry dress and a black blazer.</p><table><thead><tr><th>Starting point</th><th>One change for the lobby</th><th>What happens when the jacket comes off?</th></tr></thead><tbody><tr><td>Trousers and shirt</td><td>Add a berry scarf or a bright pair of earrings.</td><td>The accent still looks festive when you sit down.</td></tr><tr><td>Berry dress</td><td>Try the work blazer and plain black flats.</td><td>You are back to wearing the dress on its own. Would you still choose it for dinner?</td></tr></tbody></table><p>If you’re happy with the dress only while the blazer is buttoned, take a second look at the trousers. A warm room can change the outfit you spend the evening in. If both work, choose the one you’d happily wear in a group photo with your colleagues. Try the berry accent beside ivory and black in Stylist AI before you buy a new accessory.</p>"
     },
     {
       "id": "one-color",
@@ -91,5 +96,5 @@
     "height": 800,
     "alt": "Three original outfit examples using navy trousers with an ivory knit, a plum blouse or a teal satin blouse."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-24. Rent-or-rewear section added December 15, 2026; FTC online-shopping guidance checked. Original planning table; no claims about a rental provider’s stock, fees or legal remedies."
+  "sourceCheckNote": "Earlier sources checked 2026-11-24. Rent-or-rewear section added December 15, 2026; FTC online-shopping guidance checked. Original planning table; no claims about a rental provider’s stock, fees or legal remedies. Added a dressed-up trousers and pared-back dress comparison. Original styling example added December 22, 2026."
 }

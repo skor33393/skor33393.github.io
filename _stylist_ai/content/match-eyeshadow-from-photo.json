@@ -1,0 +1,72 @@
+{
+  "slug": "match-eyeshadow-from-photo",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "sourcesChecked": "2026-12-22",
+  "title": "How can I match a burgundy eyeshadow look from a photo?",
+  "seoTitle": "Match Eyeshadow From a Photo in Three Steps | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "match eyeshadow from a photo",
+  "description": "Read a burgundy eye look in three parts. Compare rose, wine and champagne swatches with makeup you own before deciding whether to buy a single or a palette.",
+  "excerpt": "The darkest pan may be the first one you notice. Look again at how little of the eyelid it covers.",
+  "quickAnswer": "Start with the color that covers the most space. Then find the darkest edge and the spot that catches the light. Check those three details against shadows you own. A single missing color may explain why your version looks different.",
+  "sections": [
+    {
+      "id": "read-photo",
+      "title": "1. Cover part of the picture",
+      "html": "<p>In the illustration above, hold a finger over the outer corner of the eye, on the left of the picture. How much burgundy is left? The middle is much closer to dusty rose. Now uncover the corner and hide the little gold reflection near the nose. The same eye suddenly looks less luminous.</p><p>That gives you a more useful shopping list than “a burgundy palette.” Read the pans from top to bottom.</p><table><thead><tr><th>What you see</th><th>Where it goes</th><th>What to look for at home</th></tr></thead><tbody><tr><td>Dusty rose</td><td>Most of the visible lid</td><td>A soft pink or muted red you can still see when you open your eyes.</td></tr><tr><td>Deep wine</td><td>A small area at the outer corner</td><td>A plum or berry shadow that looks distinctly darker than the rose.</td></tr><tr><td>Champagne</td><td>A small glint toward the inner lid</td><td>An eye shadow that reflects light when you turn.</td></tr></tbody></table><p>These are three effects in a drawing. A real photograph may show one reflective shadow at several angles, or more products than you can pick out. You can reproduce the part you like without identifying every pan.</p>"
+    },
+    {
+      "id": "try",
+      "title": "2. Find the first point where your version changes",
+      "html": "<p>Start with the rose on its own, using a clean brush and a shadow intended for the eye area. Open your eyes. If that first wash already looks much darker than you wanted, leave the wine aside. Try less rose or a lighter shade.</p><p>When the center looks right, use just the tip of a smaller brush to place the deeper shade on the outer lid. Stop and look again before blending it farther across. If you lose sight of the pink, try a smaller patch of wine next time.</p><p>Finally try the glint. Turn your head slightly in the light. If you only wanted that flash, a full lid of metallic shadow may take you further from the picture.</p>"
+    },
+    {
+      "id": "shop",
+      "title": "3. Decide what is actually missing",
+      "html": "<p>Imagine you already have a matte pink and a gold shimmer. Your brown shadow provides enough depth but the outer corner looks chocolate instead of berry. Try a wine single first. The other two positions are already filled.</p><p>Now imagine the wine is perfect but your entire lid looks dark. Move that same wine closer to the outside and bring the pink back into the middle. Try the placement change before spending money.</p><p>A palette makes sense if you can point to several shades you will reach for separately. Would you wear the rose to work? Would you use the wine with your usual <a href=\"/stylist_ai/blog/one-and-done-eyeshadow/\">everyday shadow</a>?</p>"
+    },
+    {
+      "id": "check",
+      "title": "How close does a match need to be?",
+      "html": "<p>Look at the result in one steady light with your eyes open. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s guide to white balance</a> explains how the light in the room can shift the colors in a photograph. Compare the lightest and deepest areas in each look before chasing a particular product name.</p><p>Use products labeled for the eye area. A wine lip pencil can have exactly the color you want and still be unsuitable for the eyes. Keep brushes clean, avoid sharing makeup and stop if irritation develops. See <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA eye cosmetic safety guidance</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get the look with just one shadow?",
+      "answer": "Try a rose plum applied lightly across the lid and a little more deeply at the outer edge. A matte shadow on its own will leave out the reflective accent."
+    },
+    {
+      "question": "Why does the same burgundy look brown on me?",
+      "answer": "Check the shadow alone, then beside the rose. Compare a redder plum in the same light. If the contrast is right and you like the brown, keep it."
+    },
+    {
+      "question": "Can a photo identify the exact product?",
+      "answer": "A picture alone rarely establishes a product and shade. If the creator lists the makeup, start there and compare the result with what you see on your own lid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    }
+  ],
+  "sourceNote": "The illustration and placement exercise are original styling examples. The sources cover photography and eye-area product safety.",
+  "related": [
+    "one-and-done-eyeshadow",
+    "first-makeup-color-combination"
+  ],
+  "ctaTitle": "Find a wine shade to try.",
+  "ctaText": "Explore the makeup shades in Stylist AI on iPhone. Choose a rose and a deeper accent from your palette, then compare them with the eye shadows you own.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/match-eyeshadow-from-photo.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A rose eyelid with a deep wine outer corner and a champagne glint beside three matching eyeshadow pans and brush marks."
+  }
+}

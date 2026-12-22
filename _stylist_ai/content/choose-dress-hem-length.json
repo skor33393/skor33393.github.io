@@ -5,7 +5,7 @@
   "description": "Compare dress lengths with your actual shoes before an alteration. Check movement, an asymmetric waist, the event and the finished outfit before cutting.",
   "category": "Everyday style",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-22",
   "sourcesChecked": "2026-12-04",
   "excerpt": "Choose a hem for your event and shoes, then check the whole dress before authorizing an alteration.",
   "quickAnswer": "Choose the shoes first, then ask a tailor to pin two possible hem lengths while you wear the dress. Compare the whole outfit standing and moving, including the side and back. A model’s photo can suggest a look, but it does not set the right length for your dress, proportions or event. Agree on the finished length and any changes to the lining before the fabric is cut.",
@@ -24,6 +24,11 @@
       "id": "compare-lengths",
       "title": "Compare two lengths instead of guessing a number",
       "html": "<p>Ask to see one smaller alteration and one more noticeable change. Keep the shoes, posture and camera position the same. Look in a full-length mirror as well as at a photo; one tightly cropped picture will not show how the whole outfit feels.</p><p>The cover illustration shows three possible directions using the same dress and shoes. It is a comparison exercise, not a ranking of flattering lengths or a cutting pattern.</p><table><thead><tr><th>Direction</th><th>What becomes visible</th><th>What to check at the fitting</th></tr></thead><tbody><tr><td>Mid-calf</td><td>More lower leg and the whole shoe</td><td>Do you like the balance with the bodice, waist and shoe straps?</td></tr><tr><td>Near the ankle</td><td>The shoes with a longer skirt line</td><td>Does this give the coverage and movement you want?</td></tr><tr><td>Full length</td><td>Mostly the dress, with the shoe partly visible</td><td>Can the hem be finished for your actual shoes and planned walking?</td></tr></tbody></table><p>There is no single ankle or calf point everyone must choose. Record which version suits your occasion, rather than treating height as a rule that automatically requires a shorter dress.</p>"
+    },
+    {
+      "id": "petite-dinner",
+      "title": "Can I wear a longer dress to dinner if I’m petite?",
+      "html": "<p>Try your usual shorter dress and the longer one at a dining chair. Wear the shoes you expect to keep on indoors. With each dress, pull the chair in, sit comfortably and stand again. Look at where the fabric lands, whether it catches a chair leg and whether you keep tugging the skirt into place.</p><p>For a holiday meal, the shoes you wear outside might stay at the door. A long hem that clears the floor in boots may trail in socks. Check both before deciding. If it trails, set that dress aside for a safe fitting or wear the shorter option. There is no need to shorten a dress that already moves comfortably just because you’re petite.</p><p>Still undecided? Imagine a forest-green midi with black boots. Compare a dark tight with a lighter one, keeping the shoes fixed. See whether you prefer a quiet transition or a more distinct band of color below the hem. Use Stylist AI to explore combinations with the green, then check the whole outfit in a mirror.</p>"
     },
     {
       "id": "asymmetric",
@@ -89,5 +94,5 @@
     "height": 800,
     "alt": "Three navy dresses on forms with tan shoes, comparing mid-calf, ankle and full-length hems beside a tailor’s measuring tape."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-04. Petticoat-length section added December 13, 2026; specialist retailer measurement guidance checked and its scope stated. Original fitting exercise; earlier source-check dates preserved. Short-at-back section added December 15, 2026 as an original coverage and styling decision resource; no universal hem allowance or claim that tights lengthen a garment."
+  "sourceCheckNote": "Earlier sources checked 2026-12-04. Petticoat-length section added December 13, 2026; specialist retailer measurement guidance checked and its scope stated. Original fitting exercise; earlier source-check dates preserved. Short-at-back section added December 15, 2026 as an original coverage and styling decision resource; no universal hem allowance or claim that tights lengthen a garment. Added seated and shoes-off comparisons for a petite dinner outfit. Original styling example added December 22, 2026."
 }

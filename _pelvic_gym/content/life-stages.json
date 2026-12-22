@@ -130,6 +130,11 @@
         "html": "<p>After birth, the pelvic floor can feel weak or difficult to activate. Sensation and control may change, and some women need pelvic health physiotherapy. <a href=\"https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/your-pelvic-floor/\">RCOG describes these early changes.</a> A friend’s quick return to running tells you very little about what your body needs.</p><p>Write down what you notice in ordinary life: a leak when standing up with your baby, pressure after a walk, discomfort on the toilet, or pain when sitting. Record the activity and what happened afterward. Specific examples are easier to discuss than “I do not feel normal,” and they can help you describe the support you need.</p>"
       },
       {
+        "id": "late-start",
+        "title": "I missed the first six weeks. Is it still worth starting?",
+        "html": "<p>Yes, it is still worth asking about a plan. The six-week check is an opportunity to talk about recovery. You do not owe anyone six weeks of repetitions. The <a href=\"https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/\">NHS guide to activity after birth</a> distinguishes a gentle start after a straightforward birth from a return to high-impact activity.</p><p>Two people at the same point after birth might need very different conversations.</p><ul><li><strong>“I feel comfortable but I never learned the movement.”</strong> Ask someone to check that you can lift and fully release the muscles, then agree on a manageable starting routine. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises\">NIDDK explains why it helps to check technique</a>.</li><li><strong>“I tried yesterday and felt pressure or pain.”</strong> Stop the exercise and ask for assessment before trying again. Mention any wound concerns or trouble emptying your bladder or bowel.</li></ul><p>If you had surgery, a significant tear or specific restrictions, check with your care team first. If a clinician recommends practice, use one Pelvic Gym reminder for a time that tends to work for you. Keep to the agreed plan and leave missed sessions in the past.</p>"
+      },
+      {
         "id": "gentle-start",
         "title": "What a gentle start can look like",
         "html": "<p>After an uncomplicated birth, the NHS says gentle activity can begin when you feel ready. A complicated delivery or caesarean needs more individualized advice before strenuous exercise. Discuss higher-impact exercise with your healthcare professional. <a href=\"https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/\">Read the NHS guidance on activity after birth.</a></p><p>Make the first decision small: what comfortable activity fits today? That might be a short walk or a brief movement break. Keep your maternity team’s instructions close by rather than trying to combine several online recovery schedules. If activity brings on leakage, heaviness or pain, record it and ask for guidance before increasing the challenge.</p><p>Practical support counts. Ask someone to carry shopping, hold the baby during an appointment or make it possible for you to rest. Recovery planning can include those arrangements alongside exercise.</p>"
@@ -242,6 +247,14 @@
       {
         "title": "Symptoms & Causes of Bladder Control Problems (Urinary Incontinence) - NIDDK",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes"
+      },
+      {
+        "title": "Kegel exercises – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises"
+      },
+      {
+        "title": "Return to exercise – Calderdale and Huddersfield NHS Foundation Trust",
+        "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/womens-health/perinatal-pelvic-health-service/return-to-exercise"
       }
     ],
     "related": [
@@ -252,8 +265,8 @@
     "cta": "assessment",
     "keyword": "postpartum pelvic floor recovery",
     "researchNote": "Researched 2026-10-24. Search intent: recovery after birth and when to seek help. No fixed recovery timetable or generic clearance; RCOG and NHS sources support cautious symptom-led planning.",
-    "dateModified": "2026-12-20",
-    "sourceCheckNote": "The section on persistent urgent leaks months after birth was checked October 31, 2026 against NHS incontinence treatment guidance. No recovery deadline or individualized training dose is prescribed. The Leakage specifically after leaving the toilet section was checked against its linked sources on November 1, 2026. The Recurrent abdominal pain beyond initial postpartum recovery section was checked against its linked sources on November 2, 2026. Expanded the existing leakage section for new symptoms after an earlier postpartum assessment, with a then/now/change handover. Checked November 13, 2026; this does not imply a new review of every earlier section. The lifting and return-to-work discussion was added using NHS prolapse and postnatal activity guidance. Sources checked November 24, 2026; no independent clinical review is claimed. Added a new-onset persistent leakage scenario after birth. Sources for this addition checked December 20, 2026.",
+    "dateModified": "2026-12-22",
+    "sourceCheckNote": "The section on persistent urgent leaks months after birth was checked October 31, 2026 against NHS incontinence treatment guidance. No recovery deadline or individualized training dose is prescribed. The Leakage specifically after leaving the toilet section was checked against its linked sources on November 1, 2026. The Recurrent abdominal pain beyond initial postpartum recovery section was checked against its linked sources on November 2, 2026. Expanded the existing leakage section for new symptoms after an earlier postpartum assessment, with a then/now/change handover. Checked November 13, 2026; this does not imply a new review of every earlier section. The lifting and return-to-work discussion was added using NHS prolapse and postnatal activity guidance. Sources checked November 24, 2026; no independent clinical review is claimed. Added a new-onset persistent leakage scenario after birth. Sources for this addition checked December 20, 2026. Added two possible conversations for starting after six weeks. Sources for this addition checked December 22, 2026.",
     "datePublished": "2026-10-24"
   },
   {

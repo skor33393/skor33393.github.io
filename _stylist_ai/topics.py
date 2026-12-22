@@ -73,6 +73,8 @@ TOPICS = [
                 ('Pack a three-product makeup kit', 'three-product-makeup-routine'),
                 ('Try two bold eye makeup placements', 'bold-eye-makeup-mature-eyes'),
                 ('Compare lipstick color and coverage', 'choose-lipstick-color'),
+                ('Separate foundation shade from your color season', 'foundation-shade-color-season'),
+                ('Recreate an eye look from a photograph', 'match-eyeshadow-from-photo'),
                 ('Check a luminous foundation in changing light', 'glowy-foundation-finish'),
                 ('Compare peach and rose blush', 'choose-peach-rose-blush'),
                 ('Choose a practical hair accessory', 'choose-hair-accessories'),
