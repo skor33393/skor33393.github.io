@@ -1,0 +1,72 @@
+{
+  "slug": "hooded-eye-makeup-with-glasses",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "sourcesChecked": "2026-12-23",
+  "title": "How can I make hooded eye makeup show through my glasses?",
+  "seoTitle": "Hooded Eye Makeup With Glasses | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "hooded eye makeup with glasses",
+  "description": "Try a narrow espresso line and a plum accent on hooded eyes. Check what your frames hide before adding more shadow, buying new colors or drawing a wing.",
+  "excerpt": "Put your glasses back on halfway through. That’s when you can see where a little more color will make a difference.",
+  "quickAnswer": "Look straight ahead through your glasses with your brows relaxed. Find a small area of skin you can see between the outer fold and the frame. Try a touch of shadow there and keep the line near the upper lashes thin. Check the result with your glasses on before you draw a wing.",
+  "sections": [
+    {
+      "id": "frames",
+      "title": "Find the space inside your frames",
+      "html": "<p>In the illustration, look at the two brush marks at the lower right. Espresso, the deeper brown, sits close to the upper lashes. The plum is easier to see toward the outer ends of the eyes. There’s still bare skin between the plum and the top of the frames.</p><p>Look in your own mirror at conversation distance. Where does the upper rim cross your face? If it passes right through the area you wanted to color, follow the rim inward until you can see a little skin. That’s a place to try a small accent.</p><p>Now look down and back up. A shadow that shows when you blink can be lovely. Decide whether you want that brief flash or a color you can see while you’re looking straight ahead.</p>"
+    },
+    {
+      "id": "plum",
+      "title": "Try the plum before the wing",
+      "html": "<ol><li>Take your glasses off. With a clean brush, tap a little plum eye shadow onto the outer part of the lid. Look ahead with your eyes open and soften the upper edge onto the visible area you found.</li><li>Put the glasses back on and step away from the mirror. If the plum disappears into the fold, bring just its top edge slightly higher while staying below the rim. Leave the rest of the lid alone.</li><li>Try a narrow stroke of espresso eye pencil on the skin just above the outer upper lashes. Check again. If it covers most of the plum you can see, use a shorter stroke next time.</li></ol><p>Use each eye’s own fold as your guide. The two patches of plum can look a little different with your eyes closed and still look balanced through the lenses.</p>"
+    },
+    {
+      "id": "adjust",
+      "title": "Which change would help most?",
+      "html": "<table><thead><tr><th>What you see through the lenses</th><th>Try one change</th></tr></thead><tbody><tr><td>The end of the wing meets the corner of the frame.</td><td>End the line near the last lash. Use a soft edge of shadow for the rest.</td></tr><tr><td>Plum is visible but looks the same brown as the rim.</td><td>Try a rosier plum of similar depth, keeping its position the same.</td></tr><tr><td>The whole area looks dark.</td><td>Skip the liner and try the plum alone. See whether your lashes give you enough definition.</td></tr></tbody></table><p>If you like a graphic line, try the <a href=\"/stylist_ai/blog/bold-eye-makeup-mature-eyes/#short-wing\">short wing example</a> on another day. Keep your usual glasses handy so you can check the endpoint.</p>"
+    },
+    {
+      "id": "tools",
+      "title": "If you need the lenses to see up close",
+      "html": "<p>Try a freestanding magnifying mirror for application and your regular mirror for the final check. If you can’t see clearly enough to work near the lashes, leave the pencil out.</p><p>Use products intended for the eye area and clean applicators. Stop using a product if it irritates your eyes and see a doctor if the irritation persists. See the <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA eye cosmetic safety checklist</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to wear black eyeliner with dark glasses?",
+      "answer": "No. Start with brown shadow close to the upper lashes. Compare with your frames on and add a deeper line only if you want more definition."
+    },
+    {
+      "question": "What if my frames cover most of the outer corner?",
+      "answer": "Try a small spot of color nearer the center of the visible lid. Leave the outer edge soft."
+    },
+    {
+      "question": "Can I try this with one shadow?",
+      "answer": "Yes. Start with a midtone you own. Check the shape with your glasses on before adding a second product."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The placement examples are styling suggestions. The FDA provides product safety guidance.",
+  "related": [
+    "choose-glasses-frame-color",
+    "one-and-done-eyeshadow"
+  ],
+  "ctaTitle": "Find a shadow to wear with your frames.",
+  "ctaText": "Browse the eyeshadow suggestions in Stylist AI on iPhone. Pick one color that stands apart from your frames, then try the closest shadow in your makeup bag.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/hooded-eye-makeup-with-glasses.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Brown eyes behind tortoiseshell frames with plum shadow at the outer corners and plum and espresso brush marks below."
+  }
+}

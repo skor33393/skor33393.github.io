@@ -1,0 +1,769 @@
+{
+  "run_id": "2026-12-23-2200",
+  "status": "deployment_pending",
+  "scheduled_for": "2026-12-23T22:00:00+04:00",
+  "started_at": "2026-12-23T17:59:09.634Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-23",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "complete": false,
+    "watermark_advanced": false,
+    "windows": [
+      "The Nov 9 watermark is unchanged. Reviewed dated questions after that cutoff, prioritizing Dec 23, then Dec 17–23.",
+      "Selected questions carry Dec 21–23 original blocks or recent relative labels with visible Dec 22–23 activity, using public web search as fallback. Questions are editorial paraphrases."
+    ],
+    "method": "Public web index and accessible direct originals. Ranked dated useful questions by visible score and reply activity within the same platform. Scores are indexed snapshots. Reply counts are lower bounds on visible entries, including follow-ups or moderation. Indexed score may change. No reply total inferred from a partial thread."
+  },
+  "access_limits": [
+    "Quora originals blocked by robots for both searches. Undated or irrelevant snippets excluded.",
+    "Some originals unavailable. Dated indexed question text used where identified.",
+    "US English Google search showed a traffic challenge on the first query. No further searches for either niche on that service. Stopped without requesting further results. No PAA, related searches or confirmed rising queries."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "http_status": 429,
+    "observed_at": "2026-12-23T18:03:13.506Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=CA&q=color%20analysis,pelvic%20floor&hl=en",
+    "attempts": [
+      {
+        "country": "US",
+        "status": "error",
+        "observed_at": "2026-12-23T18:02:43.503Z",
+        "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+        "limit": "Timeout after 30 seconds",
+        "query": null,
+        "growth": null,
+        "breakout": null,
+        "top_score": null
+      },
+      {
+        "country": "CA",
+        "status": 429,
+        "observed_at": "2026-12-23T18:03:13.506Z",
+        "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=CA&q=color%20analysis,pelvic%20floor&hl=en",
+        "limit": "HTTP 429. Stopped.",
+        "query": null,
+        "growth": null,
+        "breakout": null,
+        "top_score": null
+      }
+    ],
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "CA",
+    "window": "past 7 days",
+    "category": "All",
+    "search_type": "Web Search",
+    "comparison_window": null,
+    "query": null,
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Top and Rising",
+      "30 days",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-23T18:03:31.285Z",
+    "url": "https://www.google.com/search?q=how+to+wear+color+in+winter+outfits&hl=en&gl=us",
+    "people_also_ask": null,
+    "language": "en",
+    "country": "US"
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-23-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-23-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "source_checks": {
+    "storeP": {
+      "title": "Pelvic Gym on the App Store",
+      "url": "https://apps.apple.com/us/app/pelvic-gym-kegel-trainer/id6478076577",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "storeS": {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "eye": {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "shop": {
+      "title": "Online shopping – FTC",
+      "url": "https://consumer.ftc.gov/articles/online-shopping",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "light": {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "kent": {
+      "title": "Incomplete bladder emptying and tips to help – Kent Community Health NHS Foundation Trust",
+      "url": "https://www.kentcht.nhs.uk/leaflet/tips-to-help-with-bladder-emptying/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "symptoms": {
+      "title": "Symptoms and causes of bladder control problems – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "retention": {
+      "title": "Urinary retention symptoms and causes – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "uti": {
+      "title": "Urinary tract infections – NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "pain": {
+      "title": "Pelvic pain – NHS",
+      "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "kegel": {
+      "title": "Kegel exercises – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "tone": {
+      "title": "Hypertonic pelvic floor – Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "therapy": {
+      "title": "Your pelvic health physiotherapy appointment – University Hospitals Sussex",
+      "url": "https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "consent": {
+      "title": "Consent to treatment – NHS",
+      "url": "https://www.nhs.uk/conditions/consent-to-treatment/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "preg": {
+      "title": "Exercise in pregnancy – NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "pressure": {
+      "title": "Premature labour – Wirral University Teaching Hospital",
+      "url": "https://www.wuth.nhs.uk/maternity-services/maternity-triage-247/premature-labour/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "labor": {
+      "title": "Premature labour and birth – NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    },
+    "endo": {
+      "title": "Endometriosis – NHS",
+      "url": "https://www.nhs.uk/conditions/endometriosis/",
+      "checked": "2026-12-23",
+      "method": "Official page opened, relevant guidance or listing checked"
+    }
+  },
+  "selected": [
+    {
+      "question_url": "https://www.reddit.com/r/fashion/comments/1yrcpln/high_boots_or_short_ones/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 56,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public original with relative date and visible replies. No unambiguous submission score. Partial replies only. Totals unavailable.",
+      "slug": "ankle-or-knee-high-boots-with-skirt",
+      "anchor": "line",
+      "question": "Which height of black boots works with my skirt?",
+      "reader_decision": "Choose one pair with the hem fixed.",
+      "overlap": "Tights coverage and hem alterations already covered. Separate decision about boot shaft height.",
+      "original_resource": "Matched silhouettes and a seated check.",
+      "app_role": "Find a tights or skirt color to compare.",
+      "reason": "Most visible reply activity among the outfit comparisons.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/ankle-or-knee-high-boots-with-skirt/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/handbags/comments/1yr3szf/do_you_buy_the_same_bag_in_multiple_colors/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": null,
+      "publication_label": "yesterday",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 30,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public original with relative date and visible replies. No unambiguous submission score. Partial replies only. Totals unavailable.",
+      "slug": "choose-handbag-color",
+      "anchor": "second-color",
+      "question": "Should I buy the same bag in a second color?",
+      "reader_decision": "Buy another color or use the first one.",
+      "overlap": "Extend the existing color comparison.",
+      "original_resource": "Four outings, one difference in use and a cost calculation.",
+      "app_role": "Compare a color missing from regular outfits.",
+      "reason": "Active cross-day discussion, direct question and several dozen replies.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yqc45g/new_set_of_drapes_to_try_to_refine_typing/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-21",
+      "publication_label": "2 days ago",
+      "votes": 17,
+      "comments": null,
+      "visible_reply_minimum": 15,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "deep-autumn-or-deep-winter",
+      "anchor": "second-round",
+      "question": "How can I use a second set of drapes to resolve conflicting results?",
+      "reader_decision": "Decide which pairs are worth repeating.",
+      "overlap": "The two leading seasonal choices have a comparison page.",
+      "original_resource": "Worked example that discards an inconsistent photo and swaps order.",
+      "app_role": "Select two deep shades for a real cloth test.",
+      "reason": "Strong score and three days of activity on a specific comparison.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/deep-autumn-or-deep-winter/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yqy8mo/just_learned_about_this/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "yesterday",
+      "votes": 12,
+      "comments": null,
+      "visible_reply_minimum": 6,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "what-is-color-analysis",
+      "anchor": "first-test",
+      "question": "With so many seasons, what should I check before my undertone?",
+      "reader_decision": "Choose a manageable first comparison.",
+      "overlap": "Use the beginner guide.",
+      "original_resource": "Blue sweater exercise with three possible outcomes.",
+      "app_role": "Pick a suggested blue and find a similar garment.",
+      "reason": "Engaged beginner discussion. The question paraphrases a stated difficulty.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/what-is-color-analysis/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yrdkl3/how_do_i_look_more_feminine_and_highlight_hooded/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "today",
+      "votes": 5,
+      "comments": null,
+      "visible_reply_minimum": 6,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "hooded-eye-makeup-with-glasses",
+      "anchor": "frames",
+      "question": "How can I see my eye makeup through glasses if my lid covers my liner?",
+      "reader_decision": "Decide between changing placement or adding depth.",
+      "overlap": "Bold liner and frame choice have separate pages. Neither tests color visibility with glasses on.",
+      "original_resource": "Plum and espresso illustration, frame-on comparison.",
+      "app_role": "Try a suggested eye color behind the frame.",
+      "reason": "Specific practical obstacle with multiple replies across two dates.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/hooded-eye-makeup-with-glasses/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Healthyhooha/comments/1yqmgkt/urine_flowing_down_perineumbuttocks/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "yesterday",
+      "votes": 50,
+      "comments": null,
+      "visible_reply_minimum": 4,
+      "last_visible_activity": "2026-12-22",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "urine-runs-backward-when-peeing",
+      "anchor": "timing",
+      "question": "Why does urine run back along my skin when I pee sitting down?",
+      "reader_decision": "Separate direction during the stream from later wetness or trouble emptying.",
+      "overlap": "Hesitancy and leakage address different times.",
+      "original_resource": "Timing comparison and supported sitting illustration.",
+      "app_role": "A timer only for an individually recommended program after assessment.",
+      "reason": "Highest clear submission score among the eligible health questions.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/urine-runs-backward-when-peeing/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yrhkzt/tight_pelvic_floor_and_uti_symptoms/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-23",
+      "publication_label": "today",
+      "votes": 18,
+      "comments": null,
+      "visible_reply_minimum": 4,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "tight-vs-weak-pelvic-floor",
+      "anchor": "uti-check",
+      "question": "Can I assume that UTI symptoms are from tight muscles while I wait for therapy?",
+      "reader_decision": "Seek medical assessment before a therapy visit.",
+      "overlap": "Add infection triage to the muscle comparison.",
+      "original_resource": "Call example distinguishing old tension from new burning.",
+      "app_role": "Defer exercise reminders pending clinical guidance.",
+      "reason": "Strong same-day engagement and a risk of delaying care.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/tight-vs-weak-pelvic-floor/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1yq2mb0/running_causing_pressure_as_if_i_have_to_pee/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-21",
+      "publication_label": "2 days ago",
+      "votes": 6,
+      "comments": null,
+      "visible_reply_minimum": 11,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "running-and-pelvic-floor",
+      "anchor": "urge-on-run",
+      "question": "What if the urge to pee goes away when I stop running during pregnancy?",
+      "reader_decision": "Know what to report and when to call.",
+      "overlap": "Distinct from the existing section on vaginal pressure during running.",
+      "original_resource": "A short call script contrasting urge with possible fluid loss.",
+      "app_role": "Use a timer only if the maternity team advises a suitable plan.",
+      "reason": "Sustained attention over three dates and several firsthand replies.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/running-and-pelvic-floor/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yr209s/is_only_having_internal_work_done_normal_for/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "yesterday",
+      "votes": 5,
+      "comments": null,
+      "visible_reply_minimum": 4,
+      "last_visible_activity": "2026-12-22",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "pelvic-floor-therapy-progress",
+      "anchor": "hands-on",
+      "question": "Should my pelvic therapy still consist mostly of internal work?",
+      "reader_decision": "Ask for rationale, alternatives and a review date.",
+      "overlap": "Build on the progress review rather than repeat the first-visit article.",
+      "original_resource": "Conversation comparing immediate relief with an everyday goal.",
+      "app_role": "Only track a home plan the therapist prescribed.",
+      "reason": "Several replies on a specific treatment decision with consent implications.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-progress/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/endometriosis/comments/1yrvxiz/most_painful_flare_up_after_sex/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-23",
+      "publication_label": "today",
+      "votes": 3,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "slug": "painful-sex-and-pelvic-floor",
+      "anchor": "changed-pain",
+      "question": "Should I wait for a routine appointment after much worse pain following sex with endometriosis?",
+      "reader_decision": "Decide whether to get emergency care now.",
+      "overlap": "Extend the timing guide with a change in severity.",
+      "original_resource": "Action thresholds and a sentence to use on the phone.",
+      "app_role": "Pause practice until assessment and specific clearance.",
+      "reason": "New question about an acute change with time-sensitive consequences.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-sex-and-pelvic-floor/"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/fashionhelp/comments/1yo3bjt/the_reason_is_my_works_christmas_party_i_dont/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": null,
+      "publication_label": "4 days ago",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 15,
+      "last_visible_activity": "2026-12-18",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. No unambiguous submission score. Partial replies only. Totals unavailable.",
+      "reason": "Office party outfit already selected.",
+      "question": "Trousers or dress at work party?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo6kwe/if_you_could_only_use_3_items_of_makeup_what/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-18",
+      "publication_label": "4 days ago",
+      "votes": 181,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-18",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "reason": "Three-product routine already selected.",
+      "question": "Which three makeup products to keep?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/handbags/comments/1yr7ij1/which_color_would_you_choose_for_a_bayswater/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 5,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. No unambiguous submission score. Partial replies only. Totals unavailable.",
+      "reason": "Specific color choice overlaps bag comparison.",
+      "question": "Which shade for a particular handbag?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/MakeupEducation/comments/1yr9d85/i_never_wear_a_lip_im_trying_though_is_this_too/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed excerpt. No unambiguous submission score. Partial replies only. Totals unavailable.",
+      "reason": "Existing lip coverage example fits.",
+      "question": "How strong should a first lipstick be?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/pregnant/comments/1yphthw/um_is_anyone_else_peeing_themselves_constantly/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-20",
+      "publication_label": "3 days ago",
+      "votes": 36,
+      "comments": null,
+      "visible_reply_minimum": 6,
+      "last_visible_activity": "2026-12-21",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "reason": "Prior pregnancy leak question already served.",
+      "question": "What about new pregnancy leaks?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Mommit/comments/1yqoyux/my_postpartum_butthole_is_falling_off/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "yesterday",
+      "votes": 71,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-22",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "reason": "Prior postpartum rectal pressure selection.",
+      "question": "What if I have new rectal pressure after delivery?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Perimenopause/comments/1yree8g/uti_or_pm/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-22",
+      "publication_label": "today",
+      "votes": 2,
+      "comments": null,
+      "visible_reply_minimum": 3,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "reason": "Infection and urgency overlap.",
+      "question": "Could recurring urgency be perimenopause?"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/BabyBumpsandBeyondAu/comments/1yrqss7/experiences_during_birth_with_a_hypertonic/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-23T18:12:44Z",
+      "posted": "2026-12-23",
+      "publication_label": "today",
+      "votes": 1,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-23",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed excerpt. Score attached to dated original text. Partial replies only. Totals unavailable.",
+      "reason": "Request for personal birth stories. No individual prediction.",
+      "question": "Does an overactive pelvic floor predict birth experience?"
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 2,
+      "updated": 3,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    }
+  },
+  "review_status": "No clinician review claimed. No draft diary published.",
+  "supporting_updated_urls": [
+    "https://bestme.mobi/stylist_ai/blog/choose-tights-color/",
+    "https://bestme.mobi/stylist_ai/blog/buy-clothes-you-will-wear/",
+    "https://bestme.mobi/stylist_ai/blog/color-analysis-photo-lighting/",
+    "https://bestme.mobi/stylist_ai/blog/color-depth-vs-brightness/",
+    "https://bestme.mobi/stylist_ai/blog/choose-glasses-frame-color/",
+    "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+    "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/"
+  ],
+  "publication_summary": {
+    "new": 3,
+    "updated": 7,
+    "stylist_ai": 5,
+    "pelvic_gym": 5,
+    "stylist_ai_unfilled": 0,
+    "pelvic_gym_unfilled": 0,
+    "supporting_link_updates": 10
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 58692017,
+    "git_object_bytes": 105505792,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 941307983,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "validation": {
+    "checked_layouts": 20,
+    "protected_files_unchanged": 199,
+    "publication_dates_preserved": 168,
+    "journal_validators": "passed for 56 Pelvic Gym pages and 129 Stylist AI pages",
+    "other_checks": [
+      [
+        "python3",
+        "_pelvic_gym/tools/validate.py"
+      ],
+      [
+        "python3",
+        "_growth/validate.py"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/analytics.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/analytics.js"
+      ],
+      [
+        "node",
+        "_pelvic_gym/tools/test-analytics.cjs"
+      ],
+      [
+        "node",
+        "_stylist_ai/test-analytics.cjs"
+      ],
+      [
+        "python3",
+        "_stylist_ai/test-city-guides.py"
+      ],
+      [
+        "python3",
+        "_stylist_ai/audit-city-editorials.py"
+      ],
+      [
+        "git",
+        "diff",
+        "--check"
+      ]
+    ],
+    "incoming_links": {
+      "ankle-or-knee-high-boots-with-skirt": [
+        "choose-tights-color"
+      ],
+      "choose-handbag-color": [
+        "buy-clothes-you-will-wear"
+      ],
+      "deep-autumn-or-deep-winter": [
+        "color-analysis-photo-lighting"
+      ],
+      "what-is-color-analysis": [
+        "color-depth-vs-brightness"
+      ],
+      "hooded-eye-makeup-with-glasses": [
+        "choose-glasses-frame-color"
+      ],
+      "urine-runs-backward-when-peeing": [
+        "urinary-hesitancy-in-women"
+      ],
+      "tight-vs-weak-pelvic-floor": [
+        "urinary-urgency-in-women"
+      ],
+      "running-and-pelvic-floor": [
+        "pelvic-floor-exercises-during-pregnancy"
+      ],
+      "pelvic-floor-therapy-progress": [
+        "pelvic-floor-therapy-what-to-expect"
+      ],
+      "painful-sex-and-pelvic-floor": [
+        "pelvic-floor-therapy-endometriosis"
+      ]
+    },
+    "visual_review": "Desktop and mobile illustration layouts, all ten mobile sections, badges, Smart App Banner metadata, FAQ controls, topic hubs, Pelvic Gym search and filters, and private historical charts passed.",
+    "build": "49 Pelvic Gym and 122 Stylist AI article records, including separate city collection."
+  },
+  "illustrations": {
+    "new": 3,
+    "method": "built-in image_gen",
+    "production_assets": [
+      {
+        "path": "stylist_ai/blog/assets/illustrations/ankle-or-knee-high-boots-with-skirt-400.webp",
+        "bytes": 5658
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/ankle-or-knee-high-boots-with-skirt-800.webp",
+        "bytes": 15336
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/ankle-or-knee-high-boots-with-skirt.webp",
+        "bytes": 41758
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/hooded-eye-makeup-with-glasses-400.webp",
+        "bytes": 16210
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/hooded-eye-makeup-with-glasses-800.webp",
+        "bytes": 69066
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/hooded-eye-makeup-with-glasses.webp",
+        "bytes": 180026
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/urine-runs-backward-when-peeing-400.webp",
+        "bytes": 8528
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/urine-runs-backward-when-peeing-800.webp",
+        "bytes": 23804
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/urine-runs-backward-when-peeing.webp",
+        "bytes": 62428
+      }
+    ],
+    "master_location": "Outside publishing repository",
+    "prompt_record": "_growth/illustration-prompts/2026-12-23.json"
+  },
+  "prepared_at": "2026-12-23T18:21:32.112475+00:00"
+}

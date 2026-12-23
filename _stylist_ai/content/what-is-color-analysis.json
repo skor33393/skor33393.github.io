@@ -5,7 +5,7 @@
   "description": "Understand seasonal color analysis, what a palette can help you choose, and how to turn your first result into one useful outfit experiment.",
   "category": "Color analysis",
   "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-23",
   "sourcesChecked": "2026-11-11",
   "excerpt": "Start with the purpose of a palette, then decide which kind of help fits your next clothing choice.",
   "quickAnswer": "Color analysis is a styling method for comparing how colors look alongside your coloring and organizing suggestions into a palette. Seasonal systems use names such as Spring, Summer, Autumn and Winter. A useful result helps you choose and combine clothes; it does not require you to replace your wardrobe or stop wearing colors you enjoy.",
@@ -19,6 +19,11 @@
       "id": "vocabulary",
       "title": "What do the color terms mean?",
       "html": "<table><thead><tr><th>Term</th><th>A practical comparison</th><th>What to avoid assuming</th></tr></thead><tbody><tr><td>Warm versus cool</td><td>A yellow-leaning red beside a blue-leaning red</td><td>That every red belongs to the same palette.</td></tr><tr><td>Light versus deep</td><td>A pale blue beside a dark navy</td><td>That a darker color is always more vivid.</td></tr><tr><td>Clear versus muted</td><td>A saturated blue beside a grayer blue of similar depth</td><td>That muted means colorless.</td></tr></tbody></table><p>These are descriptions to help you notice differences. You do not need to master every sub-season before choosing a sweater. Our <a href=\"/stylist_ai/blog/color-depth-vs-brightness/\">depth and brightness guide</a> takes the comparison further.</p><p>A season name is shorthand within a particular framework. If an app and an analyst use the same name, compare their actual palettes before assuming the recommendations are identical. Our <a href=\"/stylist_ai/blog/is-professional-color-analysis-worth-it/#season-count\">guide to 12 versus 16 seasons</a> explains what to ask about the system.</p>"
+    },
+    {
+      "id": "first-test",
+      "title": "Do I need to know my undertone first?",
+      "html": "<p>No. If a long list of seasons is making it hard to start, give yourself one smaller question. How light or dark do you like blue near your face?</p><p>Take a pale blue shirt and a navy sweater. Fold each so you can see a plain patch of color just below your chin. In the same mirror and light, try the two patches in turn with your hair as you usually wear it. Decide what you’d actually wear tomorrow.</p><ul><li><strong>Pale blue wins.</strong> Try that shirt under a navy jacket. See how much of the light collar you want to show.</li><li><strong>Navy wins.</strong> Wear the sweater and move the lighter blue to a bag or jeans.</li><li><strong>You like both.</strong> Try a pale collar against the navy knit. The edge where the two meet might be your favorite part.</li></ul><p>This tells you something about depth in one outfit. It leaves warmth and coolness open. If you want to look at that next, keep the blues about equally dark and compare a greener blue with a more violet one. If you use <a href=\"https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502\">Stylist AI’s seasonal palette</a>, start with a blue close to one you already own.</p>"
     },
     {
       "id": "methods",
@@ -63,6 +68,10 @@
     {
       "title": "Adobe: White balance in photographs",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
     }
   ],
   "sourceNote": "Styling exercises and outfit examples are editorial suggestions. They are not measured tests of attractiveness or independent evaluations of the app.",
@@ -79,5 +88,6 @@
     "color-analysis-photo-lighting",
     "build-a-wardrobe-color-palette",
     "is-professional-color-analysis-worth-it"
-  ]
+  ],
+  "sourceCheckNote": "Earlier sources checked 2026-11-11. Added a beginner exercise using two blues. Sources for this addition checked December 23, 2026."
 }

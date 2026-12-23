@@ -7,7 +7,7 @@
     "category": "Getting started",
     "keyword": "how to tell if pelvic floor therapy is working",
     "datePublished": "2026-12-20",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-23",
     "sourcesChecked": "2026-12-20",
     "excerpt": "You can do the breathing exercise now, but your walk home still hurts. What does that mean for the next appointment?",
     "quickAnswer": "Pick one everyday task you want to feel easier. Compare how it goes on similar days, including how you feel afterward. Tell your therapist both what you can do differently and which symptoms are unchanged. Ask when you will review the plan together. The number of visits alone cannot tell you whether a treatment is helping.",
@@ -31,6 +31,11 @@
         "id": "breathing",
         "title": "Why are we practicing breathing before strength?",
         "html": "<p><a href=\"https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-relaxation-5338/\">University Hospitals Plymouth describes diaphragmatic breathing</a> as one way to help the pelvic floor relax. If the aim is to let the muscles release, completing more contractions would measure a different skill.</p><p>Try asking, “What did you notice at the assessment that led us to work on breathing? Can you check what I’m doing and tell me where I might use it during my day?”</p><p>Perhaps you can now recognize the difference between holding your breath and letting it flow, yet the ache is unchanged. Tell your therapist both observations. Being more confident with an exercise is valuable information, but the pain still deserves attention. Avoid adding strengthening on your own for persistent pain or tension.</p>"
+      },
+      {
+        "id": "hands-on",
+        "title": "What if most visits still involve internal treatment?",
+        "html": "<p>You can feel better after a session and still wonder what the next one is meant to achieve. Ask to spend the first few minutes talking while you’re dressed. A useful starting point is the difference between relief in the room and a change that lasts into your day.</p><p>For example, “I’m more comfortable on the way home, but sitting through a meeting is still difficult. How will we decide whether to continue this treatment? Could we use part of today to discuss sitting at work?”</p><ul><li>Ask what the hands-on treatment is intended to change, what its risks are and what other options you have.</li><li>Ask what to do at home, including which activities to leave out if they provoke pain. Bring along any stretches you have found on your own for discussion.</li><li>Agree on one ordinary activity to review next time and a date to reconsider the plan.</li></ul><p>You can decline internal work. <a href=\"https://www.nhs.uk/conditions/consent-to-treatment/\">NHS consent guidance</a> covers the choice to accept or refuse treatment. An examination and a treatment are separate decisions. <a href=\"https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/\">University Hospitals Sussex</a> explains that patients can still receive care if they decline an internal examination. Ask your own therapist about options that fit your goals and comfort.</p><p>If the plan focuses on easing tension, leave strengthening out unless your therapist specifically recommends it. A session count alone can’t show whether sitting through that meeting is easier.</p>"
       },
       {
         "id": "review",
@@ -73,6 +78,14 @@
       {
         "title": "Symptoms & Causes of Urinary Retention - NIDDK",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Consent to treatment – NHS",
+        "url": "https://www.nhs.uk/conditions/consent-to-treatment/"
+      },
+      {
+        "title": "Your pelvic health physiotherapy appointment – University Hospitals Sussex",
+        "url": "https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/"
       }
     ],
     "related": [
@@ -87,6 +100,7 @@
       "height": 800,
       "alt": "A woman with a notebook discusses her progress with a physiotherapist beside a window overlooking a walking path."
     },
-    "researchNote": "Functional goals for a follow-up visit. The walk is an illustrative example, not a test, recovery timeline or patient account."
+    "researchNote": "Functional goals for a follow-up visit. The walk is an illustrative example, not a test, recovery timeline or patient account.",
+    "sourceCheckNote": "Earlier sources checked 2026-12-20. Added a treatment choice and consent discussion for ongoing therapy. Sources for this addition checked December 23, 2026."
   }
 ]

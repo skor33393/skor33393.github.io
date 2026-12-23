@@ -1,7 +1,7 @@
 {
   "slug": "choose-handbag-color",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-23",
   "sourcesChecked": "2026-12-17",
   "title": "Should I buy a black, burgundy or red bag if I wear mostly neutrals?",
   "seoTitle": "Black, Burgundy or Red Bag for a Neutral Wardrobe? | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "repeat",
       "title": "What if I already have several black bags?",
       "html": "<p>Picture a black tote you carry to work and a small bag you want for dinner. Buying black again could make sense if the tote stays home every evening. If you own a small black bag too, put it beside the proposed purchase. Name the occasion when you would put the old one back and take the new one.</p><p>One example is a week of three choices. You reach for the existing black bag on Monday, burgundy with jeans on Friday and burgundy again with the camel coat on Sunday. Red looks best in the product photo but never wins at the door. In that wardrobe, burgundy adds more. Reverse the result if red is what makes you excited to wear your basics.</p><p>Still unsure whether you need another bag? Try the <a href=\"/stylist_ai/blog/buy-clothes-you-will-wear/#bag-duplicate\">carry test for similar bags</a> before comparing prices.</p>"
+    },
+    {
+      "id": "second-color",
+      "title": "Should I buy the same bag in a second color?",
+      "html": "<p>If you love the shape, you already know how well the bag carries your things. The harder question is how often you’d move those things into a different color. Try a week of imaginary swaps before placing the order.</p><p>Suppose you carry a navy shoulder bag and you’re considering the same one in butter yellow. Put a yellow scarf over the front of the bag for a moment as you get dressed. Would you actually change bags today?</p><table><thead><tr><th>Outing</th><th>Which bag leaves home?</th><th>What changed?</th></tr></thead><tbody><tr><td>Work in a gray coat</td><td>Navy</td><td>The yellow was fun, but you preferred the quieter combination.</td></tr><tr><td>Coffee in a denim jacket</td><td>Yellow</td><td>You liked the lift against all that blue enough to move your things.</td></tr><tr><td>Groceries after work</td><td>Navy</td><td>Your pass and keys were already inside.</td></tr><tr><td>Dinner in a green dress</td><td>Small clutch</td><td>Neither shoulder bag suited the evening.</td></tr></tbody></table><p>That’s one outing for the second color. If the same week repeated for twelve weeks, a $180 bag would cost $15 per outing over that period. If you’d only choose it for one special weekend, the same calculation gives you $180 for one outing. You decide what that pleasure is worth.</p><p>One last check before ordering a sale color is the <a href=\"https://consumer.ftc.gov/articles/online-shopping\">return policy</a>. If the familiar shape is the main attraction, you might enjoy carrying the navy one with a yellow scarf tied to its handle just as much.</p>"
     },
     {
       "id": "first-bag",
@@ -74,5 +79,5 @@
     "height": 800,
     "alt": "Three small shoulder bags in black, burgundy and scarlet in front of camel wool, a cream knit and blue denim."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added a first-bag capacity and wardrobe check. Sources for this addition checked December 21, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added a first-bag capacity and wardrobe check. Sources for this addition checked December 21, 2026. Added a worked comparison for a second color of the same bag. Sources for this addition checked December 23, 2026."
 }

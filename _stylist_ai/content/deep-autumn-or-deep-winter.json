@@ -5,7 +5,7 @@
   "description": "Torn between Deep Autumn and Deep Winter? Compare warm and cool fabrics at similar depths, separate preference from evidence and build an outfit before buying.",
   "category": "Color analysis",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-23",
   "sourcesChecked": "2026-10-28",
   "sortOrder": -2,
   "excerpt": "Torn between Deep Autumn and Deep Winter? Compare warm and cool fabrics at similar depths, separate preference from evidence and build an outfit before buying.",
@@ -37,6 +37,11 @@
       "html": "<ol><li>Use steady, soft light and the same background. Keep makeup, hair and camera position consistent.</li><li>Hold one fabric at the neckline, then the other. Keep the visible area similar.</li><li>Describe the overall outfit effect in ordinary words: softer, stronger, quieter, more contrast, or simply preferred.</li><li>Repeat in the opposite order. Check in the mirror as well as in photographs.</li><li>Mark a pair as uncertain if the light changed or you prefer different options on different attempts.</li></ol><p>Do not build a diagnosis around a shadow in one photograph. Our <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">photo setup guide</a> explains the camera checks. A repeated preference across several usable pairs is more helpful for shopping than a single dramatic comparison.</p>"
     },
     {
+      "id": "second-round",
+      "title": "What should I repeat if the first set of drapes was inconclusive?",
+      "html": "<p>Take your closest pair and photograph it twice, reversing the order. Include the same piece of a plain wall in every frame. If you tried espresso first and charcoal second, put charcoal first this time. Try to keep the neckline and amount of fabric the same.</p><table><thead><tr><th>What you find</th><th>What to keep from the comparison</th></tr></thead><tbody><tr><td>The wall in both espresso pictures looks yellower.</td><td>Set the photos aside. Check those two fabrics in the mirror in one steady light.</td></tr><tr><td>Whichever color you put on second seems better.</td><td>Look away for a moment. On another day, try each one with your usual trousers and shoes. Leave the season open.</td></tr><tr><td>You choose charcoal both times, but a warm rust scarf wins over berry.</td><td>Keep charcoal as a neutral and try the scarf with it. You have a combination worth wearing even if the pairs point in different directions.</td></tr></tbody></table><p><a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how white balance affects colors throughout a photo</a>. An unchanged wall is a useful warning when it changes color, although a steady wall alone can’t prove a camera captured both fabrics faithfully. For a cleaner repeat, check the <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/#camera-check\">camera setup</a> before adding more drapes.</p>"
+    },
+    {
       "id": "outfits",
       "title": "Turn the comparison into two wearable outfits",
       "html": "<p>Try a dark brown knit with olive trousers and a warm red accent. Then try a charcoal knit with navy trousers and a cool berry accent. These are our outfit ideas, not mandatory uniforms for either season.</p><p>Keep the shapes and occasion comparable. A favorite tailored coat will often win against an awkwardly fitting top for reasons beyond color. If a warm scarf works best but you prefer cool trousers, you can combine them; garments farther from the face can play a different role in the outfit.</p><p>For more warm, deep combinations, see <a href=\"/stylist_ai/blog/deep-autumn-outfit-ideas/\">Deep Autumn outfit ideas</a>. Keep the pieces you enjoy while you experiment.</p>"
@@ -65,6 +70,10 @@
     {
       "title": "The Concept Wardrobe: Dark Winter framework",
       "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/dark-winter-a-comprehensive-guide"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
     }
   ],
   "related": [
@@ -81,5 +90,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Two arrangements of warm and cool deep-colored fabrics beside a mirror and notebook."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-10-28. Added a second drape comparison with a lighting check. Sources for this addition checked December 23, 2026."
 }
