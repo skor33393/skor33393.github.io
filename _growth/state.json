@@ -46,7 +46,7 @@
     "2026-12-20-2200": "completed",
     "2026-12-21-2200": "completed",
     "2026-12-22-2200": "completed",
-    "2026-12-23-2200": "deployment_pending"
+    "2026-12-23-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1302,6 +1302,41 @@
         "run_id": "2026-12-22-2200",
         "status": "update",
         "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fashion/comments/1yrcpln/high_boots_or_short_ones/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/ankle-or-knee-high-boots-with-skirt/",
+        "run_id": "2026-12-23-2200",
+        "status": "new",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/handbags/comments/1yr3szf/do_you_buy_the_same_bag_in_multiple_colors/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yqc45g/new_set_of_drapes_to_try_to_refine_typing/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/deep-autumn-or-deep-winter/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yqy8mo/just_learned_about_this/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/what-is-color-analysis/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yrdkl3/how_do_i_look_more_feminine_and_highlight_hooded/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/hooded-eye-makeup-with-glasses/",
+        "run_id": "2026-12-23-2200",
+        "status": "new",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2312,6 +2347,41 @@
         "run_id": "2026-12-22-2200",
         "status": "update",
         "verified_at": "2026-12-22T18:27:47.455378+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Healthyhooha/comments/1yqmgkt/urine_flowing_down_perineumbuttocks/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urine-runs-backward-when-peeing/",
+        "run_id": "2026-12-23-2200",
+        "status": "new",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yrhkzt/tight_pelvic_floor_and_uti_symptoms/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/tight-vs-weak-pelvic-floor/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1yq2mb0/running_causing_pressure_as_if_i_have_to_pee/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/running-and-pelvic-floor/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yr209s/is_only_having_internal_work_done_normal_for/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-progress/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1yrvxiz/most_painful_flare_up_after_sex/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-sex-and-pelvic-floor/",
+        "run_id": "2026-12-23-2200",
+        "status": "update",
+        "verified_at": "2026-12-23T18:28:58.959706+00:00"
       }
     ]
   },
