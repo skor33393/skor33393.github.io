@@ -31,7 +31,7 @@
       {
         "id": "patterns",
         "title": "Notice the pattern before choosing a treatment",
-        "html": "<p>A sudden, difficult-to-delay urge followed by a leak is a different pattern from leaking during a sneeze; both can happen in the same person. Tell your clinician about each pattern rather than choosing a label yourself. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">See NIDDK’s symptom guide.</a></p><p>For a few ordinary days, keep a simple note of:</p><ul><li>When you drink, what you drink and roughly how much.</li><li>Bathroom visits and, if practical, urine amounts.</li><li>Leaks, the activity at the time and whether urgency came first.</li></ul><p>This follows the approach in <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis\">NIDDK’s bladder diary guidance</a>. Include an ordinary workday and a different kind of day if possible. You are collecting a useful picture, not trying to produce perfect results.</p>"
+        "html": "<p>A sudden, difficult-to-delay urge followed by a leak is a different pattern from leaking during a sneeze; both can happen in the same person. Tell your clinician about each pattern rather than choosing a label yourself. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">See NIDDK’s symptom guide.</a></p><p>For a few ordinary days, keep a simple note of:</p><ul><li>When you drink, what you drink and roughly how much.</li><li>Bathroom visits and, if practical, urine amounts.</li><li>Leaks, the activity at the time and whether urgency came first.</li></ul><p>This follows the approach in <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis\">NIDDK’s bladder diary guidance</a>. Include an ordinary workday and a different kind of day if possible. You are collecting a useful picture, not trying to produce perfect results.</p><p><a href=\"/pelvic_gym/articles/mixed-urinary-incontinence-in-women/#two-patterns\">If you also leak with a sudden urge, compare the two patterns before your appointment</a>.</p>"
       },
       {
         "id": "assessment",
@@ -556,6 +556,11 @@
         "html": "<p>Choose a comfortable, supported position. You might lie on your side or rest on your back with your knees supported, if that feels comfortable for you. There is no need to make a deep stretch or adopt a position that causes pain. NHS Fife describes comfortable lying positions for <a href=\"https://www.nhsfife.org/services/all-services/physiotherapy/pelvic-health-physiotherapy/pelvic-pain/\">abdominal breathing practice</a>.</p><p>Before you begin, notice whether you are trying very hard to get the exercise right. You do not need a dramatic movement, a particular image or a measurable “release.” Keep the first attempt short. If attention to the area feels distressing, stop and discuss a different approach with your clinician.</p>"
       },
       {
+        "id": "brace",
+        "title": "Should I keep bracing my core if I feel clenched and have trouble emptying?",
+        "html": "<p>Pause the activity that brings on symptoms and get medical advice. <strong>If you cannot pass urine or have severe abdominal pain, seek emergency care now.</strong> <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK explains why inability to urinate is an emergency</a>. Pelvic pain with difficulty peeing or having a bowel movement needs urgent advice. Seek emergency care for severe or worsening pelvic pain or pain with movement or touch. See <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance</a>.</p><p>It’s worth telling the clinician what you do <em>between</em> activities. Perhaps you tighten your middle to lift a bag and notice you’re still holding on long after you set it down. Difficulty with bowel movements or urination can occur with a <a href=\"https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor\">hypertonic pelvic floor</a>, but an exercise cue alone can’t establish what caused your symptoms.</p><p>After medical assessment, take two questions to the person who taught you the movement.</p><ol><li>“At which point in this specific task should I use the cue, and when can I let go?”</li><li>“Could you watch me finish the movement and check whether I can return to comfortable breathing and release?”</li></ol><p>If you can’t feel a release, avoid testing yourself with repeated hard squeezes or pushing down. Leave timed training on hold while you get individual advice. <a href=\"https://www.nhsfife.org/services/all-services/patient-advice/overactive-pelvic-floor-muscles/\">NHS Fife describes relaxation and professional support</a> for an overactive pelvic floor.</p>"
+      },
+      {
         "id": "breathing",
         "title": "Try a few easy breaths",
         "html": "<ol><li>Settle into your supported position and notice your usual breathing.</li><li>If helpful, place a hand lightly on your abdomen. Breathe in gently through your nose and let the abdomen move naturally.</li><li>Imagine the area between your sitting bones softening as you inhale. Allow this; do not push.</li><li>Let the breath out comfortably without adding a deliberate pelvic squeeze.</li><li>Try three or four breaths, then return to your usual breathing.</li></ol><p>This short sequence draws on <a href=\"https://www.nhsfife.org/services/all-services/physiotherapy/pelvic-health-physiotherapy/pelvic-pain/\">NHS Fife’s breathing guidance</a>. Keep the breaths comfortable rather than unusually large. If you feel dizzy, breathless or more uncomfortable, stop and return to normal breathing.</p>"
@@ -639,6 +644,14 @@
       {
         "title": "NIDDK: Treatment of interstitial cystitis",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/treatment"
+      },
+      {
+        "title": "Urinary retention symptoms and causes – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Hypertonic pelvic floor – Cleveland Clinic",
+        "url": "https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor"
       }
     ],
     "related": [
@@ -649,7 +662,7 @@
     "cta": "assessment",
     "keyword": "pelvic floor relaxation",
     "researchNote": "Researched 2026-10-24. Search intent: safe relaxation and breathing. Uses gentle release without bearing down, breath holding, self-internal treatment or forceful stretches. Assessment CTA for pain; source-derived paraphrases kept brief across the five-article set. New decision-support section checked 2026-10-27 against its linked primary sources; original publication and earlier source-check scope retained.",
-    "dateModified": "2026-11-26",
-    "sourceCheckNote": "The What if I feel clenched even when I am lying down? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. The What if I feel less tight but still sore? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The post-workout section was checked against NHS Fife on November 26, 2026. The activity-response table is an original conversation aid, not a clinical monitoring protocol."
+    "dateModified": "2026-12-24",
+    "sourceCheckNote": "The What if I feel clenched even when I am lying down? section was checked on November 7, 2026. Earlier source-check dates remain unchanged. The What if I feel less tight but still sore? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The post-workout section was checked against NHS Fife on November 26, 2026. The activity-response table is an original conversation aid, not a clinical monitoring protocol. Added a bracing example and guidance for difficulty emptying. Sources for this addition checked December 24, 2026."
   }
 ]

@@ -1,7 +1,7 @@
 {
   "slug": "first-makeup-color-combination",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-24",
   "sourcesChecked": "2026-12-17",
   "title": "I’m new to makeup. Which colors should I try together first?",
   "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "one-change",
       "title": "What if the colors work separately but feel busy together?",
       "html": "<p>Cover the lower half of your face with a plain card for a moment, then lower it. If you love the eye look on its own and miss it as soon as the lip comes back into view, soften the lip. If you love both colors and only dislike the sparkle, try keeping one shiny finish.</p><p>For example, imagine wearing a metallic lilac shadow and a glossy raspberry lip. You like the lilac when you blink. Keep it. Compare the gloss with a less reflective raspberry you already own. You have learned something useful even if the original gloss wins.</p><p>For a cheek color, wait until you have seen the eye and lip together. If you want to add warmth or echo a rosy lip, the <a href=\"/stylist_ai/blog/choose-peach-rose-blush/\">peach and rose comparison</a> will help you test that choice.</p><p><a href=\"/stylist_ai/blog/choose-peach-rose-blush/#peach-brown\">Try a lighter layer and two muted alternatives if peach blush looks orange</a>.</p>"
+    },
+    {
+      "id": "daytime",
+      "title": "How can I make my everyday makeup feel lighter and keep the base I like?",
+      "html": "<p>Keep the foundation, concealer and blush you feel comfortable in. Try this if your favorite combination is a berry lip and a dark line around the eyes, but you’d like a softer version for work.</p><table><thead><tr><th>Morning</th><th>What to wear</th><th>What to notice at conversation distance</th></tr></thead><tbody><tr><td>One</td><td>Your usual lip and liner. Put on your work shirt too.</td><td>Which detail do you want to keep exactly as it is?</td></tr><tr><td>Two</td><td>Keep the berry. Leave the lower lash line bare and keep your familiar upper line.</td><td>Can you see the shape of your eyes more easily? Do you miss the darker edge?</td></tr><tr><td>Three</td><td>Restore the original liner. Try a sheer version of the berry on your lips.</td><td>Does the eye makeup now have the emphasis you wanted?</td></tr></tbody></table><p>If the second version wins, you have a work look without having to replace the berry. If the third wins, keep both lip options in your bag. If you like the original best, wear it. You can enjoy a full makeup look in daylight.</p><p>Try the comparisons in the same mirror with your face relaxed. For the lash line, use only <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">products intended for the eye area</a>. A softer shade of lip pencil may be the color you want, but it belongs on your lips.</p>"
     },
     {
       "id": "soft-glam",
@@ -84,5 +89,5 @@
     "height": 800,
     "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026. Added a three-morning comparison of liner and lip intensity. Sources for this addition checked December 24, 2026."
 }

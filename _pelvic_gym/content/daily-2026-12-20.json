@@ -7,7 +7,7 @@
     "category": "Getting started",
     "keyword": "how to tell if pelvic floor therapy is working",
     "datePublished": "2026-12-20",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "sourcesChecked": "2026-12-20",
     "excerpt": "You can do the breathing exercise now, but your walk home still hurts. What does that mean for the next appointment?",
     "quickAnswer": "Pick one everyday task you want to feel easier. Compare how it goes on similar days, including how you feel afterward. Tell your therapist both what you can do differently and which symptoms are unchanged. Ask when you will review the plan together. The number of visits alone cannot tell you whether a treatment is helping.",
@@ -21,6 +21,11 @@
         "id": "baseline",
         "title": "Begin with one task you already do",
         "html": "<p>Imagine you usually walk from the bus stop to your apartment. Halfway up the block you start to feel a pelvic ache. At your first appointment you say, “I want to walk home and still feel comfortable making dinner.” That gives you a specific reason to come back and discuss the plan.</p><p>Use your usual activities, within any restrictions your clinician has given you. You do not have to repeat something painful to produce a result. If you have stopped walking home because of symptoms, say that too.</p><p><a href=\"https://www.bradfordhospitals.nhs.uk/pelvic-health-physiotherapy/\">Bradford Teaching Hospitals describes how a pelvic health treatment plan is tailored to the individual</a>. Ask what your therapist expects to change first and how you will both recognize it.</p>"
+      },
+      {
+        "id": "worse-emptying",
+        "title": "Should I wait for more sessions if burning and trouble emptying are getting worse?",
+        "html": "<p>No. Contact a medical clinician promptly and tell the physiotherapist too. If you <strong>cannot pass urine or have severe lower abdominal pain, seek emergency care now</strong>. A slow stream, small amounts and still feeling full can occur with <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">urinary retention</a>. You can pass some urine and still need assessment.</p><p>Burning can occur with infection. If you suspect a UTI and symptoms are getting worse quickly, or you have fever, chills, blood in your urine or back pain under the ribs, seek urgent advice. See <a href=\"https://www.nhs.uk/conditions/urinary-tract-infections-utis/\">NHS guidance on urinary infections</a>. Pelvic pain with difficulty peeing also needs <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">urgent medical advice</a>.</p><p>The two calls have different purposes.</p><ul><li><strong>Medical clinician.</strong> “My stream has slowed further and it burns after I go. I still feel full. Do I need a urine test or a check of how much is left?” <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">NIDDK explains the measurement after you pee</a>.</li><li><strong>Physiotherapist.</strong> “These symptoms have changed since our last visit. Which parts of the home plan should I pause while I’m being assessed?”</li></ul><p>The timing alone can’t tell you whether treatment caused the change. Avoid increasing repetitions or repeating a painful technique to demonstrate it. You can review longer-term progress once the new symptoms have been addressed.</p>"
       },
       {
         "id": "two-weeks",
@@ -86,6 +91,18 @@
       {
         "title": "Your pelvic health physiotherapy appointment – University Hospitals Sussex",
         "url": "https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/"
+      },
+      {
+        "title": "Urinary tract infections – NHS",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "Pelvic pain – NHS",
+        "url": "https://www.nhs.uk/symptoms/pelvic-pain/"
+      },
+      {
+        "title": "Diagnosis of urinary retention – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis"
       }
     ],
     "related": [
@@ -101,6 +118,6 @@
       "alt": "A woman with a notebook discusses her progress with a physiotherapist beside a window overlooking a walking path."
     },
     "researchNote": "Functional goals for a follow-up visit. The walk is an illustrative example, not a test, recovery timeline or patient account.",
-    "sourceCheckNote": "Earlier sources checked 2026-12-20. Added a treatment choice and consent discussion for ongoing therapy. Sources for this addition checked December 23, 2026."
+    "sourceCheckNote": "Earlier sources checked 2026-12-20. Added a treatment choice and consent discussion for ongoing therapy. Sources for this addition checked December 23, 2026. Added guidance for worsening urinary symptoms during treatment. Sources for this addition checked December 24, 2026."
   }
 ]

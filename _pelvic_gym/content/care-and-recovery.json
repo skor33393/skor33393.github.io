@@ -278,7 +278,7 @@
       {
         "id": "positions",
         "title": "Choose a position that stays comfortable",
-        "html": "<p>Supported sitting or side-lying can avoid the need to spend a long time flat on your back. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS advises avoiding prolonged flat-back exercise in later pregnancy</a> and stopping activity if you feel uncomfortable or unwell. A growing bump may change which positions work for you.</p><p>Do not treat a position change as losing progress. You are trying to practice a specific movement comfortably, not earn a harder version. If you have pelvic girdle pain or another restriction, ask which position your team recommends. The <a href=\"/pelvic_gym/articles/kegel-exercises-lying-sitting-standing/\">guide to exercise positions</a> explains general differences, but pregnancy advice takes priority.</p>"
+        "html": "<p>Supported sitting or side-lying can avoid the need to spend a long time flat on your back. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS advises avoiding prolonged flat-back exercise in later pregnancy</a> and stopping activity if you feel uncomfortable or unwell. A growing bump may change which positions work for you.</p><p>Do not treat a position change as losing progress. You are trying to practice a specific movement comfortably, not earn a harder version. If you have pelvic girdle pain or another restriction, ask which position your team recommends. The <a href=\"/pelvic_gym/articles/kegel-exercises-lying-sitting-standing/\">guide to exercise positions</a> explains general differences, but pregnancy advice takes priority.</p><p><a href=\"/pelvic_gym/articles/pelvic-pain-walking-pregnancy/#after-training\">If walking becomes painful after exercise, check when to contact your maternity team</a>.</p>"
       },
       {
         "id": "routine",
@@ -382,6 +382,11 @@
         "html": "<p>Tell the nurse if you are still in hospital. If you are home and urination has become much more frequent, contact your surgical team or doctor promptly. Report how much urine comes out each time, especially if your bladder still feels full. You do not need to wait for a routine exercise review.</p><p><a href=\"https://www.nth.nhs.uk/resources/hysterectomy/\">North Tees and Hartlepool’s hysterectomy guidance</a> says frequent small amounts or burning can indicate infection. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK also lists frequent small amounts as a possible sign of incomplete emptying</a>. Similar symptoms can call for different checks.</p><p>Try saying, “Since the catheter came out I have been going much more often. Each time I pass ___ and afterward I feel ___. Do I need a urine test or a check of how well my bladder empties?” If you did not have a catheter, give the time the change began instead.</p><p><strong>Seek immediate medical care if you cannot pass urine or have severe abdominal pain.</strong> Seek urgent advice for suspected infection with fever, shivering or blood in the urine. Follow the discharge instructions and leave bladder training or extra squeezes until your team has assessed the change.</p>"
       },
       {
+        "id": "pain-after-constipation",
+        "title": "I’ve opened my bowels but the new pelvic pain is still there. Can it wait?",
+        "html": "<p><strong>Get emergency help for pelvic pain that is severe, getting worse or hurts when you move or touch the area.</strong> This includes pain when changing positions. Heavy vaginal bleeding, feeling faint or having trouble breathing with pelvic pain also calls for emergency help. See <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance</a>. If you cannot urinate, <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">seek emergency care immediately</a>.</p><p>For other new or persistent pain during recovery, contact your surgical team promptly. If the clinic is closed, use the number on your discharge instructions or a local urgent medical service. Passing a bowel movement doesn’t establish what is causing the pain or how the operation site is healing.</p><p>Try leading with the operation and what changed. “I had a hysterectomy six weeks ago. I was constipated, and I’ve now passed stool. The new pelvic discomfort is still there. Where should I be assessed?” Mention fever, any change in bleeding or discharge, and whether you can pass urine. The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS hysterectomy recovery guide</a> flags clots and strong-smelling discharge as reasons to contact a doctor.</p><p>Follow the restrictions you were given. Leave exercises that aggravate symptoms on hold and ask the team what you can safely resume.</p>"
+      },
+      {
         "id": "restart",
         "title": "When might gentle practice restart?",
         "html": "<p><a href=\"https://www.leedsth.nhs.uk/patients/resources/having-a-hysterectomy/\">Leeds Teaching Hospitals</a> advises starting pelvic floor exercises gently after the catheter is removed and you can pass urine independently. If you still have a vaginal pack, follow the team's instructions about its removal before practice. <a href=\"https://www.dbth.nhs.uk/major-gynaecological-surgery/\">Doncaster and Bassetlaw's postoperative guidance</a> specifically says not to start while a catheter or pack remains in place.</p><p>Ask the ward team to confirm your starting point rather than trying to remove or work around any device yourself. If urination is difficult after catheter removal, report it. Pelvic floor contractions are not a way to force the bladder to empty.</p><p>Your first programme may be modest. The purpose is to regain an appropriate movement, not to prove how much effort you can tolerate immediately after surgery.</p><p>If only a trickle comes out after the catheter is removed, alert your care team promptly. See <a href=\"/pelvic_gym/articles/urinary-hesitancy-in-women/#after-catheter\">when to get urgent help with bladder emptying</a>.</p>"
@@ -463,6 +468,10 @@
       {
         "title": "Urinary tract infections – NHS",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "Pelvic pain – NHS",
+        "url": "https://www.nhs.uk/symptoms/pelvic-pain/"
       }
     ],
     "related": [
@@ -473,8 +482,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor exercises after hysterectomy",
     "researchNote": "Sources checked 2026-10-24. Postoperative guidance prioritizes individual surgery, catheter/pack removal, normal urination and separation of contractions from internal devices or heavy activity.",
-    "dateModified": "2026-12-22",
-    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026. Added an assessment pathway for frequent urination after surgery. Sources for this addition checked December 22, 2026."
+    "dateModified": "2026-12-24",
+    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026. Added an assessment pathway for frequent urination after surgery. Sources for this addition checked December 22, 2026. Added an out-of-hours example for new pain following constipation. Sources for this addition checked December 24, 2026."
   },
   {
     "slug": "pelvic-organ-prolapse-exercise",

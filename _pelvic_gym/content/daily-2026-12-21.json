@@ -7,7 +7,7 @@
     "category": "Life stages",
     "keyword": "pelvic pain when walking during pregnancy",
     "datePublished": "2026-12-21",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-24",
     "sourcesChecked": "2026-12-21",
     "excerpt": "Severe or worsening pelvic pain needs emergency care. If getting around has become difficult, tell your maternity team how your movement has changed.",
     "quickAnswer": "Seek emergency help now for severe or worsening pelvic pain, faintness or heavy bleeding. For other new pelvic pain in pregnancy, contact your maternity team promptly. Walking pain can come from the joints around the pelvis, but you need an assessment to find the cause. Stop the painful activity and leave exercises until you have advice.",
@@ -31,6 +31,11 @@
         "id": "cause",
         "title": "Could the pain be coming from the pelvic girdle?",
         "html": "<p>The pelvic girdle is the ring of bones around the base of your spine. Pregnancy-related pelvic girdle pain can affect the front around the pubic bone, the back of the pelvis or both. It can show up when you take stairs, roll in bed or move your legs apart to step out of a car.</p><p>These patterns give your team clues. They cannot tell you the baby’s position or whether you need stronger pelvic floor muscles. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-girdle-pain-and-pregnancy/\">The Royal College of Obstetricians and Gynaecologists</a> describes an assessment that looks at your movement and checks for other causes. Ask whether a physiotherapist who works with pregnancy-related pain can help.</p>"
+      },
+      {
+        "id": "after-training",
+        "title": "What if the pain starts after exercise and my therapy visit is weeks away?",
+        "html": "<p>Stop the activity and get urgent medical advice for pelvic pain in pregnancy. At 20 weeks or more, contact your midwife or maternity unit. <strong>Get emergency help for severe or worsening pain, pain that hurts with movement or touch, faintness or heavy bleeding.</strong> The <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guide</a> sets out when to seek urgent or emergency care. Seek medical advice now, even if you already have a physiotherapy appointment booked.</p><p>Describe the activity and what happened afterward separately. For example, “I’m 27 weeks pregnant. The class included high steps. I could finish the class, but afterward I struggled to walk to the car. The pain is across the front of my pelvis and this is how it feels now.” Tell the team about any bleeding, fluid loss, fever or change in how you feel.</p><p>You don’t need to repeat a step or a stretch for the call. If your team identifies pelvic girdle pain, ask whether to change tasks that put your weight on one leg, such as climbing stairs. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-girdle-pain-and-pregnancy/\">RCOG guidance</a> describes common triggers and how a physiotherapist can help you adjust movement. Follow your maternity team’s advice before resuming exercise. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS pregnancy exercise guide</a> also advises avoiding activities with a risk of falling.</p>"
       },
       {
         "id": "after",
@@ -73,6 +78,10 @@
       {
         "title": "Pelvic pain in pregnancy – NHS",
         "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/pelvic-pain/"
+      },
+      {
+        "title": "Exercise in pregnancy – NHS",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
       }
     ],
     "related": [
@@ -87,6 +96,7 @@
       "height": 800,
       "alt": "A pregnant woman sits on a bench by the front door, calling for advice with her walking shoes beside her."
     },
-    "researchNote": "A practical call example and changes to discuss after clinical assessment. No diagnosis or independent review claimed."
+    "researchNote": "A practical call example and changes to discuss after clinical assessment. No diagnosis or independent review claimed.",
+    "sourceCheckNote": "Earlier sources checked 2026-12-21. Added a post-activity example for readers awaiting therapy. Sources for this addition checked December 24, 2026."
   }
 ]

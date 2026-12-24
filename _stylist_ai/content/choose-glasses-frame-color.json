@@ -5,7 +5,7 @@
   "description": "Separate glasses fit from color and shape. Use a small comparison sheet to find frames you enjoy with your everyday clothes.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-04",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-24",
   "sourcesChecked": "2026-11-04",
   "sortOrder": -11,
   "excerpt": "Separate glasses fit from color and shape. Use a small comparison sheet to find frames you enjoy with your everyday clothes.",
@@ -35,6 +35,11 @@
       "id": "paired-photos",
       "title": "Why did the same pair win one photo and lose the next?",
       "html": "<p>Start by sorting your pictures by frame. If you have six photos of three pairs, give each pair a letter. Call the straight-on view A1 and the angled view A2. If your favorite and least favorite are both A, look at what changed between shots before ruling out that frame.</p><ol><li>Try each pair in the same spot. Keep your phone at the same height and distance. Take a front view, then a slight turn. Check that a reflection on one lens isn’t hiding an eye.</li><li>Compare A1 with B1 and C1. Which rim color do you like with your eyebrows and usual shirt? Now use the angled photos to compare how visible the sides are.</li><li>Try the leading pair again. If it slides, pinches or seems too wide, ask the optician to check the fit and whether another size is available in that color.</li></ol><p>For example, a translucent plum frame may look almost clear beside a bright window. If you love its shape but miss the color, ask to see a more opaque plum in the same size. <a href=\"https://www.warbyparker.com/learn/how-should-glasses-fit\">Warby Parker’s fit guide</a> explains the difference between overall frame width and the measurements along the arm.</p><p><a href=\"/stylist_ai/blog/hooded-eye-makeup-with-glasses/#frames\">If the rim covers the shadow you like, find a visible place for color on a hooded lid</a>.</p>"
+    },
+    {
+      "id": "smaller-frame",
+      "title": "Do I need a smaller frame or a softer color?",
+      "html": "<p>Suppose you love the shape of a dark brown pair, but in a photograph the frames seem to take over your face. Ask the optician if you can compare three pairs that fit you.</p><ul><li><strong>A.</strong> The original dark brown.</li><li><strong>B.</strong> The closest available version in a smaller eye size, still dark brown.</li><li><strong>C.</strong> The original size in a lighter brown or translucent finish.</li></ul><p>Compare A with B first. If you like seeing more space near your cheeks while keeping the strong outline, you may have found your answer in B. Now compare A with C. If the lighter pair gives you the look you wanted and you miss the generous shape in B, keep the original size and explore softer browns.</p><p>Use a mirror, or take pictures from the same distance under one light. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">White balance can shift colors in a photo</a>. If the shop only has a small translucent pair and a large dark pair, you can still choose a favorite. It’s just harder to say which detail made the difference. Ask the optician to check the final choice with your prescription.</p>"
     },
     {
       "id": "shortlist",
@@ -86,5 +91,5 @@
     "height": 800,
     "alt": "Gold, silver, translucent rose and dark tortoiseshell glasses beside cream, slate blue, rose and navy fabric swatches."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-04. Added paired-photo sorting and a fit check. Sources for this addition checked December 20, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-11-04. Added paired-photo sorting and a fit check. Sources for this addition checked December 20, 2026. Added a three-frame size and color comparison. Sources for this addition checked December 24, 2026."
 }
