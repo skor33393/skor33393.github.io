@@ -47,7 +47,7 @@
     "2026-12-21-2200": "completed",
     "2026-12-22-2200": "completed",
     "2026-12-23-2200": "completed",
-    "2026-12-24-2200": "deployment_pending"
+    "2026-12-24-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1338,6 +1338,41 @@
         "run_id": "2026-12-23-2200",
         "status": "new",
         "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ys6ryt/what_can_i_improve_does_my_makeup_look_too_heavy/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/RedditLaqueristas/comments/1ys8k8h/light_and_ethereal_polishes_like_this/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/sheer-shimmer-nail-polish/",
+        "run_id": "2026-12-24-2200",
+        "status": "new",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/WhatHairSuitsMe/comments/1ysjuvj/23_which_hair_color_would_suit_me_best/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/warm-or-cool-hair-color/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/glassesadvice/comments/1yso7wk/which_glasses_look_best_on_me/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-glasses-frame-color/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/GenXWomen/comments/1yshhzz/trying_not_to_buy_another_onewear_outfit_for_new/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/new-years-eve-outfit-wear-again/",
+        "run_id": "2026-12-24-2200",
+        "status": "new",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2383,6 +2418,41 @@
         "run_id": "2026-12-23-2200",
         "status": "update",
         "verified_at": "2026-12-23T18:28:58.959706+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Perimenopause/comments/1ys992k/hypertonic_pelvic_floor_what_fresh_hell_is_this/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-relaxation/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1ysm5t7/overactive_bladder_and_hypertonic_pelvic_floor/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/mixed-urinary-incontinence-in-women/",
+        "run_id": "2026-12-24-2200",
+        "status": "new",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fitpregnancy/comments/1ysf6od/pelvic_girdle_pain_after_working_out/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-pain-walking-pregnancy/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1ysq8by/pain_6_weeks_post_op/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ys4li5/pelvic_floor_dysfunction_and_pt/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-progress/",
+        "run_id": "2026-12-24-2200",
+        "status": "update",
+        "verified_at": "2026-12-24T18:18:37.202780+00:00"
       }
     ]
   },
