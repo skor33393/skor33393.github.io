@@ -48,7 +48,7 @@
     "2026-12-22-2200": "completed",
     "2026-12-23-2200": "completed",
     "2026-12-24-2200": "completed",
-    "2026-12-25-2200": "deployment_pending"
+    "2026-12-25-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1374,6 +1374,41 @@
         "run_id": "2026-12-24-2200",
         "status": "new",
         "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/makeuptips/comments/1ysp29b/not_even_sure_where_to_start_but_how_to_look_more/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ysajbf/how_do_you_choose_one_daily_eyeshadow/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/one-and-done-eyeshadow/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Makeup/comments/1yr4kot/your_makeup_graveyard/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/unused-makeup-drawer/",
+        "run_id": "2026-12-25-2200",
+        "status": "new",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/malefashionadvice/comments/1yr847o/is_there_something_off_with_the_color/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/unexpected-outfit-color-combinations/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/fashionhelp/comments/1yt3u17/christmas_dinner_with_coworkers_family_help/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/holiday-dinner-at-someones-home/",
+        "run_id": "2026-12-25-2200",
+        "status": "new",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2454,6 +2489,41 @@
         "run_id": "2026-12-24-2200",
         "status": "update",
         "verified_at": "2026-12-24T18:18:37.202780+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1ysz7bw/urinary_retention_indefinite_selfcatheterization/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ys6hbg/living_with_endometriosis_during_the_holiday/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/endometriosis-holiday-plans/",
+        "run_id": "2026-12-25-2200",
+        "status": "new",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/WomensHealth/comments/1yszf0l/are_there_really_no_nonvaginal_diagnostic_options/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yqnf0o/please_help_me/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ysvi5m/diet_exercise_suggestions/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/",
+        "run_id": "2026-12-25-2200",
+        "status": "update",
+        "verified_at": "2026-12-25T18:21:25.629355+00:00"
       }
     ]
   },
