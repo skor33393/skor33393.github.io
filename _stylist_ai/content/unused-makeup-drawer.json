@@ -1,0 +1,80 @@
+{
+  "slug": "unused-makeup-drawer",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "sourcesChecked": "2026-12-25",
+  "title": "Why do I keep buying makeup I never use?",
+  "seoTitle": "What to Do With Makeup You Never Use | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "makeup I never use",
+  "description": "Compare two rose lipsticks and a neglected lilac shadow. Find out which purchases you repeat, what to discard and how to avoid buying the same mistake twice.",
+  "excerpt": "One rose lipstick is nearly flat. The other still has a perfect point. What made you reach for the first one every morning?",
+  "quickAnswer": "Put the last product you bought beside the one you reached for this morning. If the colors look similar, check the finish, the time it takes to apply and how it feels to wear. Turn the difference into one shopping rule you can use in the store.",
+  "sections": [
+    {
+      "id": "safety",
+      "title": "Which products should leave the drawer first?",
+      "html": "<p>Before you try anything on, check the label, when you opened it and where you kept it. Follow expiry and discard instructions. The <a href=\"https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics\">FDA guide to cosmetic shelf life</a> explains why products age at different rates. An eye product that has spent months in a warm makeup bag needs more scrutiny than its tidy packaging suggests.</p><p>Discard makeup that has changed color or smell, and throw out eye makeup you used when you had an eye infection. Keep used products to yourself. The <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA’s safety advice</a> covers both disposal and sharing. If you’re unsure whether something is still usable, leave it out of the wear test.</p>"
+    },
+    {
+      "id": "twins",
+      "title": "Why did one rose lipstick get all the wear?",
+      "html": "<p>Look at the two swatches beside the gold tubes. Imagine the shorter lipstick is a sheer rose you put on in the elevator. The new one gives you the same rose in a single opaque coat. You like it in photographs, but you usually need a mirror and a little time to get the edge right.</p><p>Now imagine you’re leaving home with a coffee in one hand. Which tube goes into your bag? If you’d still take the short one, a third shade of rose is unlikely to change your morning.</p><table><thead><tr><th>What you notice</th><th>Try this with what you own</th><th>Next time you shop</th></tr></thead><tbody><tr><td>Same color, different effort</td><td>Wear the more precise one on a day you already plan to spend time on makeup.</td><td>If it stays in the drawer, skip another full-coverage rose.</td></tr><tr><td>Love the color, dislike the feel</td><td>Name the finish you enjoy wearing for a whole morning.</td><td>Look for that finish when your favorite runs out.</td></tr><tr><td>They do the same job</td><td>Keep one in the usual spot. Check both opening dates.</td><td>Write down the shade number before ordering a refill.</td></tr></tbody></table>"
+    },
+    {
+      "id": "lilac",
+      "title": "What if it’s the only lilac you own?",
+      "html": "<p>The lilac shadow in the illustration has no twin. Perhaps every time you pick it up, you picture a whole eye look with liner, three colors and a special outfit. Give it one smaller job.</p><p>If it’s still suitable for use around your eyes, try it alone on the lid with your regular clothes. Keep the rest of your makeup familiar. If you like it, put it beside your everyday mascara. If you wish you were wearing taupe again, that’s useful information too. Try the <a href=\"/stylist_ai/blog/one-and-done-eyeshadow/\">single-shadow comparison</a> if the problem is how much color shows.</p>"
+    },
+    {
+      "id": "note",
+      "title": "Save a shopping note that works at the counter",
+      "html": "<p><strong>My everyday lip</strong> — sheer rose, comfortable after coffee, easy without a mirror. One open. Replace when needed.</p><p><strong>My occasional color</strong> — lilac shadow. Already own one. Try it with the navy shirt before looking for another.</p><p>Keep a photo of the shade names and numbers with the note. Lighting and camera settings can shift the apparent color, as <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s guide to white balance</a> illustrates. Use the picture to identify what you own and the note to remember what you actually wear.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to finish a product I dislike?",
+      "answer": "No. Write down what made you avoid it. You can use that information even if the product never gets another outing."
+    },
+    {
+      "question": "Can I give an opened lipstick to a friend?",
+      "answer": "Avoid sharing makeup. For sealed purchases, check the retailer’s return terms or a local organization’s rules for unopened products."
+    },
+    {
+      "question": "What if I love buying unusual colors?",
+      "answer": "Keep a small space for experimentation. Before buying a new shade, name one look you want to try and check whether you already have something close."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shelf life and expiration dating of cosmetics – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics"
+    },
+    {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The two lipsticks and lilac shadow are examples. Check the instructions on your own products.",
+  "related": [
+    "three-product-makeup-routine",
+    "choose-lipstick-color"
+  ],
+  "ctaTitle": "Find a familiar color in your palette.",
+  "ctaText": "Install Stylist AI on iPhone and compare its makeup suggestions with the shades you already reach for. Start with a match from your own drawer.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/unused-makeup-drawer.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Two similar rose swatches beside a pointed lipstick, a well-used flat lipstick and a lilac compact in an open drawer."
+  }
+}

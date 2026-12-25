@@ -7,7 +7,7 @@
     "category": "Bladder & symptoms",
     "excerpt": "A slow start or weak stream is a symptom to explain before choosing pelvic floor exercises.",
     "datePublished": "2026-10-28",
-    "dateModified": "2026-12-19",
+    "dateModified": "2026-12-25",
     "sourcesChecked": "2026-10-28",
     "quickAnswer": "Urinary hesitancy means difficulty starting or maintaining urine flow. Pelvic floor coordination can contribute, but it is only one possible cause. Arrange assessment for a new or persistent change instead of adding Kegels. If you cannot urinate or have severe abdominal pain, seek immediate medical care.",
     "takeaways": [
@@ -30,6 +30,11 @@
         "id": "after-catheter",
         "title": "What if I can only pass a trickle after pelvic surgery?",
         "html": "<p><strong>If you cannot urinate or have severe abdominal pain, get emergency medical care now.</strong> <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK describes these urgent signs of retention</a>. If you are still in the hospital, alert the nurse immediately.</p><p>Passing a few drops after a catheter comes out does not establish that your bladder is empty. Tell the nurse promptly if only small amounts come out, you have trouble getting started or the bladder still feels full. If you have gone home, call the surgical team or the urgent number on your discharge instructions now for guidance. If you cannot reach them, seek urgent care.</p><p>Try this wording, “My catheter came out this morning. I’ve been to the toilet three times, but only a trickle comes out and I still feel full. Where can I have my bladder checked?” Mention any sling or prolapse repair and when you last passed urine normally. Do not delay the call to measure another trip.</p><p>The team may measure how much urine remains after you go. <a href=\"https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/twoc-urogynae\">Kingston and Richmond NHS explains this check after catheter removal</a>, and <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">NIDDK describes how it helps assess retention</a>. Pause exercise practice while the team evaluates the problem. A squeeze or a timer cannot measure residual urine.</p><p><a href=\"/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/#frequent-trips\">See what to tell the surgical team about frequent trips after a hysterectomy</a>.</p>"
+      },
+      {
+        "id": "repeat-trial",
+        "title": "What if I’ve failed more than one voiding trial after a hysterectomy?",
+        "html": "<p><strong>If you cannot pass urine after catheter removal or have severe abdominal pain, seek emergency care now.</strong> <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK explains why acute retention needs immediate care</a>. If a catheter is in place and seems blocked or leaks around the edges, contact your care team urgently, as advised in the <a href=\"https://www.nhs.uk/tests-and-treatments/urinary-catheters/living-with/\">NHS catheter guide</a>.</p><p>A trial without a catheter checks whether you can pee and how well the bladder empties. Passing some urine answers only the first question. The team can check what remains with a bladder scan or a catheter. This is called a <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis\">postvoid residual measurement</a>.</p><p>Ask the surgical or urology team to write down three things before you leave.</p><ol><li>“How much urine was left this time, and how did that compare with the last trial?”</li><li>“How will my bladder drain safely until the next check, and who will show me what I need to do?”</li><li>“Who will reassess me, when is that booked and what number do I call tonight if drainage stops?”</li></ol><p><a href=\"https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/twoc-urogynae\">Kingston and Richmond’s trial guide</a> describes agreeing on a plan if emptying is still difficult. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/treatment\">Continuing catheter drainage</a> may be part of it. If you’re already home without clear instructions, contact the team now. Leave the timing of another trial to them.</p>"
       },
       {
         "id": "timing",
@@ -114,6 +119,10 @@
       {
         "title": "Trial without catheter (urogynae) :: Kingston and Richmond NHS Foundation Trust",
         "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/twoc-urogynae"
+      },
+      {
+        "title": "Living with a urinary catheter – NHS",
+        "url": "https://www.nhs.uk/tests-and-treatments/urinary-catheters/living-with/"
       }
     ],
     "related": [
@@ -130,6 +139,6 @@
       "height": 800,
       "alt": "A fully clothed woman discussing a symptom notebook with a health professional in a calm consultation room."
     },
-    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026. The timing section was checked against NIDDK assessment and South Tees interval-based bladder-retraining guidance on December 13, 2026. Original comparison table; no universal stream-duration target or independent clinical review claimed. The paired pain and flow section includes an example for seeking urgent help. Sources for this addition checked December 17, 2026. Added a catheter removal scenario and urgent assessment steps. Sources for this addition checked December 19, 2026."
+    "sourceCheckNote": "Original guidance sources were checked on 2026-10-28. The new Can leakage and difficulty emptying happen together? section was checked against its linked sources October 29, 2026. The Does passing a small amount mean the bladder is empty? section was checked against its linked sources on November 4, 2026. The timing section was checked against NIDDK assessment and South Tees interval-based bladder-retraining guidance on December 13, 2026. Original comparison table; no universal stream-duration target or independent clinical review claimed. The paired pain and flow section includes an example for seeking urgent help. Sources for this addition checked December 17, 2026. Added a catheter removal scenario and urgent assessment steps. Sources for this addition checked December 19, 2026. Postoperative drainage, residual measurement and follow-up after repeated voiding trials. Sources for this addition checked December 25, 2026."
   }
 ]

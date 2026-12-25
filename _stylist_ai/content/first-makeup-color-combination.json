@@ -1,7 +1,7 @@
 {
   "slug": "first-makeup-color-combination",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "sourcesChecked": "2026-12-17",
   "title": "I’m new to makeup. Which colors should I try together first?",
   "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
@@ -20,6 +20,11 @@
       "id": "two-looks",
       "title": "Same navy shirt, same taupe shadow, two different looks",
       "html": "<p>Look at the two portraits above. On the left, a rosy lip leaves the eye and cheek colors easy to notice. On the right, the deeper berry lip draws the eye down. The small strokes underneath each portrait show which color changed.</p><table><thead><tr><th>Your aim</th><th>First pairing</th><th>One adjustment</th></tr></thead><tbody><tr><td>A soft everyday look</td><td>Taupe and rose</td><td>If the pink disappears against your lips, try a slightly deeper rose.</td></tr><tr><td>A bold lip</td><td>Taupe and berry</td><td>If the lip takes over, try a sheerer berry before changing the eye.</td></tr><tr><td>More emphasis on the eyes</td><td>Plum shadow and the original rose lip</td><td>Keep the lip as it was and compare the plum with the taupe.</td></tr></tbody></table><p>These are starting points. A taupe that looks like a subtle shadow on one person can look pale and dusty on someone else. If that happens, try a deeper brown or cocoa that gives you the amount of shading you had in mind. Use the <a href=\"/stylist_ai/blog/one-and-done-eyeshadow/\">single-shadow comparison</a> to choose the depth.</p>"
+    },
+    {
+      "id": "base-or-brows",
+      "title": "My foundation and eyebrows both look off. Where do I start?",
+      "html": "<p>Leave your brows bare while you try the base. Face a window and turn your head slightly. Can you see where the foundation stops along your jaw? If a distinct pink or orange band trails along the edge, try a sample of a nearby shade at the same depth. If the strip simply looks too light, compare one step deeper. <a href=\"https://www.maybelline.com/makeup-tips/face/face-makeup-tutorials-for-beginners/how-to-find-a-foundation-shade-for-your-skin-tone\">Maybelline’s shade guide</a> shows where to place the test stripes. Our <a href=\"/stylist_ai/blog/foundation-shade-color-season/#jaw\">jawline test</a> walks through reading them.</p><p>If the base blends in and you still want a change, brush your brows into place with a clean brow brush. On one side only, use your usual pencil in the gaps toward the tail, leaving the inner edge bare. Step back to conversation distance. Does that side frame the eye the way you hoped? You may prefer the brushed side alone, especially if the pencil usually looks heavy.</p><p>Try your first lip color after this comparison. That way you can tell if it’s the pink you dislike or the contrast with a darker brow. Follow the <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA’s eye makeup precautions</a> and use clean tools and products intended for the area.</p>"
     },
     {
       "id": "one-change",
@@ -74,6 +79,10 @@
     {
       "title": "Adobe guide to white balance in photography",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "How to find a foundation shade for your skin tone – Maybelline",
+      "url": "https://www.maybelline.com/makeup-tips/face/face-makeup-tutorials-for-beginners/how-to-find-a-foundation-shade-for-your-skin-tone"
     }
   ],
   "sourceNote": "The two portraits illustrate a styling exercise. The combinations are original examples and use no specific branded products.",
@@ -89,5 +98,5 @@
     "height": 800,
     "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026. Added a three-morning comparison of liner and lip intensity. Sources for this addition checked December 24, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026. Added a three-morning comparison of liner and lip intensity. Sources for this addition checked December 24, 2026. Jawline shade check and brow tool safety. Sources for this addition checked December 25, 2026."
 }

@@ -5,7 +5,7 @@
   "description": "Want to wear more color? Try six unexpected outfit combinations, learn how to adjust their proportions, and test new pairings with clothes you already own.",
   "category": "Outfit ideas",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-25",
   "sortOrder": 9,
   "excerpt": "You do not need a wardrobe full of statement pieces. Start with two colors and one outfit you already like.",
   "quickAnswer": "Try a familiar outfit with one new color partner: cobalt with chocolate, lavender with olive, or peach with burgundy. Keep the silhouette comfortable and change the amount of each color before deciding a pairing fails. A small accent is a useful first experiment, and enjoying the result matters more than following a formula.",
@@ -29,6 +29,11 @@
       "id": "proportions",
       "title": "Change the amount before changing the colors",
       "html": "<p>Suppose you like red and pale blue together on a hanger but feel uncomfortable in a red coat over a blue dress. Try reversing the emphasis: a mostly blue outfit with a red shoe or bag. You are testing the same relationship with a different visual balance.</p><p>There is no mandatory percentage. A useful exercise is to make three versions: a tiny accent, one full garment, then two large blocks of color. Keep the version that feels comfortable for the place you will wear it.</p>"
+    },
+    {
+      "id": "blue-or-gray",
+      "title": "Would gray jeans look better than blue with a brown jacket and green sweater?",
+      "html": "<p>Keep the chestnut jacket, olive sweater and shoes on. Start with blue jeans. If your eye jumps between the blue and green and you’d like the knit to stand out, try gray jeans about as light or dark as the blue pair. The jacket and sweater now carry most of the color.</p><p>Suppose the only gray pair you have is charcoal and the blue has faded to a soft mid-blue. You’ve also changed how dark the bottom half looks. Hold up dark indigo jeans or a folded navy towel over the charcoal pair in the mirror. If that looks just as good, it may be the stronger dark base you like. Keep the blue and skip buying gray.</p><p>For a quick check, take both outfit photos in the same spot with the jacket open the same amount. A change in light or <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">camera white balance</a> can make one photo look much warmer. Make the final choice with the fabrics in front of you.</p>"
     },
     {
       "id": "one-variable",
@@ -55,6 +60,10 @@
     {
       "title": "Adobe: Color wheel and color relationships",
       "url": "https://www.adobe.com/uk/creativecloud/design/discover/color-wheel.html"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
     }
   ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
@@ -72,5 +81,5 @@
     "mix-patterns-and-prints",
     "build-a-wardrobe-color-palette"
   ],
-  "sourceCheckNote": "Earlier sources checked 2026-12-12. Contextual link to the colorful-sneaker demonstration added December 15, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-12. Contextual link to the colorful-sneaker demonstration added December 15, 2026. Denim color and depth comparison in consistent light. Sources for this addition checked December 25, 2026."
 }

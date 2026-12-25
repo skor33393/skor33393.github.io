@@ -5,7 +5,7 @@
   "description": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
   "category": "Everyday style",
   "datePublished": "2026-11-09",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-25",
   "sourcesChecked": "2026-11-09",
   "sortOrder": -3,
   "excerpt": "Choose a single everyday eyeshadow by comparing depth, color direction and finish. Includes a Bright Winter example and a simple wear-test note.",
@@ -28,6 +28,11 @@
       "id": "pairs",
       "title": "Use the swatch board to separate three choices",
       "html": "<table><thead><tr><th>Column</th><th>What changes?</th><th>What it helps you decide</th></tr></thead><tbody><tr><td>Left</td><td>Pale taupe to deeper smoky taupe</td><td>How much visible shading you want</td></tr><tr><td>Middle</td><td>Rosy taupe to golden bronze</td><td>Which color direction you prefer at a similar depth</td></tr><tr><td>Right</td><td>Matte to fine satin shimmer</td><td>Whether you prefer a flatter or more reflective finish</td></tr></tbody></table><p>The illustrated powders are examples, not named products or measured swatches. A reflective shadow can look different when you turn your head. Compare it in motion as well as in a still photograph.</p>"
+    },
+    {
+      "id": "too-pale",
+      "title": "What if a pale taupe disappears on deep-set eyes?",
+      "html": "<p>Look straight ahead in even light before applying anything. Find the strip of lid you can see just above your upper lashes. Notice where your eye socket already casts a shadow. Adding color only to that darker fold can leave the visible lid looking exactly as pale as before.</p><p>Try a small amount of your usual matte taupe on the visible lid of one eye. On the other, try a slightly deeper matte taupe in the same place. Keep both eyes open when you compare them. Here’s how to read the result.</p><ul><li><strong>Both sides look bare.</strong> Close your eyes briefly. If the pigment is visible only then, check placement before buying a third shade.</li><li><strong>One eye looks softly defined.</strong> Use that depth as your reference. You can skip the extra shimmer if you like the matte finish.</li><li><strong>The deeper side looks heavy.</strong> Try that shade over a smaller area near the upper lashes, leaving the natural shadow in the fold alone.</li></ul><p>Use your own eye products and clean applicators. <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA guidance</a> advises stopping right away if eye makeup irritates you and seeing a doctor if irritation persists.</p>"
     },
     {
       "id": "bright-winter",
@@ -86,5 +91,5 @@
     "height": 800,
     "alt": "Three powder-swatch pairs compare eyeshadow depth, rosy versus golden tone, and matte versus satin finish."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-09. Palette-audit section added December 13, 2026; FDA sampling guidance checked. Hypothetical palette comparison is original; no brand, formula or wear testing claimed. The first-palette budget exercise uses hypothetical prices. Sources for this addition checked December 17, 2026. Added an original three-view shimmer comparison. Sources for this addition checked December 19, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-11-09. Palette-audit section added December 13, 2026; FDA sampling guidance checked. Hypothetical palette comparison is original; no brand, formula or wear testing claimed. The first-palette budget exercise uses hypothetical prices. Sources for this addition checked December 17, 2026. Added an original three-view shimmer comparison. Sources for this addition checked December 19, 2026. A placement and depth comparison with eye cosmetic precautions. Sources for this addition checked December 25, 2026."
 }

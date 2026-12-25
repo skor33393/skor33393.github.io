@@ -197,7 +197,7 @@
     "description": "Learn why painful periods should not automatically be blamed on a tight pelvic floor, when to seek care and how to discuss symptoms with your clinician.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-25",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Pelvic floor care may be one part of a plan, but severe period pain needs its own explanation.",
     "quickAnswer": "Painful periods and pelvic floor tension can coexist, but cramps alone do not prove a tight pelvic floor. Seek medical advice if pain disrupts daily life or changes. A pelvic health assessment may help identify muscle-related symptoms alongside evaluation of menstrual pain; stronger Kegels are not the default treatment.",
@@ -238,6 +238,11 @@
         "html": "<p>For the days you already notice symptoms, record the date, where the discomfort is, what it feels like and how it affects your day. Add bleeding changes, bladder or bowel symptoms, and any measures you tried. A simple note such as “could not finish my usual walk” makes the impact clear.</p><p>Include symptoms outside your period if they happen. You are not trying to prove a connection yourself; you are giving your clinician a clearer pattern to investigate. Do not wait several cycles to seek help for concerning pain.</p><p>Keep the record somewhere private that you control. This journal and the app-download button do not require you to send us a symptom history.</p>"
       },
       {
+        "id": "scan-options",
+        "title": "Can I get help for severe cramps if I can’t tolerate a vaginal scan?",
+        "html": "<p>Yes. Tell the clinician how the pain affects your life and what kind of examination you can manage. When investigating possible endometriosis, an ultrasound may be performed over the lower abdomen or internally through the vagina. Ask what an abdominal scan could show in your situation. <a href=\"https://www.nhs.uk/conditions/endometriosis/\">NHS endometriosis guidance</a> describes the tests a clinician may discuss.</p><p>Try this when booking. “I miss work because of the cramps. I don’t consent to an internal scan. Can we start with an abdominal ultrasound? What will we do if it doesn’t explain the pain?”</p><p>Ask the imaging service to confirm the route and preparation before the appointment. An external pelvic scan may require a full bladder, as in <a href=\"https://www.cuh.nhs.uk/patient-information/ultrasound-scan-of-the-pelvis-gynaecological/\">these hospital instructions</a>. Follow the instructions from your own service. You can ask questions and decline a proposed examination. See the <a href=\"https://www.nhs.uk/conditions/consent-to-treatment/\">NHS guide to consent</a>.</p><p><strong>Get emergency care now for severe or worsening pelvic pain, pain with movement or touch, or pelvic pain with faintness or heavy bleeding.</strong> If none of these signs apply but your period pain is worse than usual and pain relief hasn’t helped, get urgent medical advice. See <a href=\"https://www.nhs.uk/symptoms/period-pain/\">period pain guidance</a> and <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">pelvic pain warning signs</a>.</p>"
+      },
+      {
         "id": "appointment",
         "title": "Discuss the menstrual pain and the muscle question separately",
         "html": "<p>Try these questions at an appointment:</p><ol><li>What could explain the period pain, and is further investigation appropriate?</li><li>Could muscle tension or coordination contribute to any of my symptoms?</li><li>Would a pelvic health physiotherapy assessment add useful information?</li><li>If I receive a home plan, what is each exercise meant to help and what should make me stop?</li><li>When will we review the plan if pain continues?</li></ol><p>A clear answer might involve more than one service. Pelvic floor therapy should not become a reason to abandon evaluation of persistent menstrual symptoms. If endometriosis is part of your care, our <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/\">endometriosis and pelvic floor therapy guide</a> explains the limits of that role.</p><p>If bladder symptoms also change around your period, see <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/#cycle-and-bladder\">how to describe timing, urgency and pain separately</a>.</p>"
@@ -245,7 +250,7 @@
       {
         "id": "comfort",
         "title": "Make room for comfort while following your care plan",
-        "html": "<p><a href=\"https://www.nhs.uk/symptoms/period-pain/\">NHS self-care suggestions</a> include a warm bath, a wrapped heat pad or hot-water bottle, and gentle movement. Choose what is comfortable and ask a pharmacist or clinician about pain relief that suits you. These measures do not replace assessment when pain is severe or disruptive.</p><p>Do not force a stretch or add repeated contractions to chase relief. If an exercise aggravates symptoms, stop and ask the professional guiding your care how to adapt it. Pelvic Gym is an option for a strengthening routine only when that is appropriate to your assessed needs; it does not diagnose or treat the cause of menstrual pain.</p>"
+        "html": "<p><a href=\"https://www.nhs.uk/symptoms/period-pain/\">NHS self-care suggestions</a> include a warm bath, a wrapped heat pad or hot-water bottle, and gentle movement. Choose what is comfortable and ask a pharmacist or clinician about pain relief that suits you. These measures do not replace assessment when pain is severe or disruptive.</p><p>Do not force a stretch or add repeated contractions to chase relief. If an exercise aggravates symptoms, stop and ask the professional guiding your care how to adapt it. Pelvic Gym is an option for a strengthening routine only when that is appropriate to your assessed needs; it does not diagnose or treat the cause of menstrual pain.</p><p><a href=\"/pelvic_gym/articles/endometriosis-holiday-plans/#rsvp\">If endometriosis makes a family visit uncertain, try a flexible invitation reply</a>.</p>"
       }
     ],
     "faqs": [
@@ -286,6 +291,14 @@
       {
         "title": "Symptoms & Causes of Bladder Control Problems (Urinary Incontinence) - NIDDK",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes"
+      },
+      {
+        "title": "Ultrasound scan of the pelvis – Cambridge University Hospitals",
+        "url": "https://www.cuh.nhs.uk/patient-information/ultrasound-scan-of-the-pelvis-gynaecological/"
+      },
+      {
+        "title": "Consent to treatment – NHS",
+        "url": "https://www.nhs.uk/conditions/consent-to-treatment/"
       }
     ],
     "related": [
@@ -302,6 +315,6 @@
       "width": 1200,
       "height": 800
     },
-    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The Pain triggered by menstrual products rather than assuming ordinary cramps section was checked against its linked sources on November 1, 2026. The What if rectal aching or spasms happen around your period? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. Added guidance on urinary symptoms during a period. Sources for this addition checked December 20, 2026."
+    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The Pain triggered by menstrual products rather than assuming ordinary cramps section was checked against its linked sources on November 1, 2026. The What if rectal aching or spasms happen around your period? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. Added guidance on urinary symptoms during a period. Sources for this addition checked December 20, 2026. External ultrasound, consent and escalation of pain. Sources for this addition checked December 25, 2026."
   }
 ]

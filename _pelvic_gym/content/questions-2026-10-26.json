@@ -6,7 +6,7 @@
     "description": "Learn how pelvic floor therapy may fit into endometriosis care, why more Kegels may not help, and what to ask before starting a home exercise routine.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-25",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Understand the role of pelvic health physiotherapy, its limits, and the questions that make a home plan more useful.",
     "quickAnswer": "Pelvic health physiotherapy may help address muscle tension and movement-related problems that accompany endometriosis pain. It does not remove endometriosis or replace assessment and treatment by your medical team. The appropriate plan may focus on relaxation and coordination rather than strengthening. Do not assume that pelvic pain means you need more Kegels.",
@@ -42,9 +42,14 @@
         "html": "<p>Yes. You can ask for an appointment and a home plan that involve no internal touch. You can also tell your physiotherapist whether you want them to explain a movement without touching you at all. <a href=\"https://www.uhsussex.nhs.uk/resources/your-pelvic-health-physiotherapy-appointment/\">University Hospitals Sussex</a> confirms that treatment can continue if you decline an internal examination.</p><p>One way to start the conversation is, “I’d like to keep my clothes on and try something I can do sitting in a chair. Please talk me through it and wait for me to say if I want to continue.”</p><p>If this is familiar pain and you feel comfortable trying it, sit supported. Allow a gentle breath in and let your belly soften. Let the air leave without forcing it. You can keep your hands in your lap. There is no need to push down, squeeze or feel a particular movement. See <a href=\"https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-relaxation-5338/\">University Hospitals Plymouth’s relaxation guidance</a>.</p><p>Stop if that feels painful or distressing. If focusing on your body feels difficult, you might prefer to notice sounds around you, an option described in <a href=\"https://www.cuh.nhs.uk/patient-information/alternative-ways-of-managing-pain-associated-with-endometriosis/\">Cambridge University Hospitals’ guidance on coping with endometriosis pain</a>. These are comfort options. Skip strengthening timers for this purpose. Seek medical help for new or worsening symptoms, and emergency care for severe pelvic pain.</p>"
       },
       {
+        "id": "activity-flares",
+        "title": "Does pain after a workout mean my endometriosis is progressing?",
+        "html": "<p>A flare alone can’t tell you whether the disease has progressed. <a href=\"https://mft.nhs.uk/app/uploads/sites/4/2024/04/SMPIL-24-002-Understanding-severe-complex-endo.pdf\">Manchester University NHS Foundation Trust explains</a> why symptoms and the extent of endometriosis don’t always match. Pause the activity that hurts. <strong>Seek emergency care for severe or worsening pelvic pain, pain with movement or touch, faintness or heavy bleeding with pelvic pain.</strong> Check <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">other urgent symptoms</a> before deciding to wait.</p><p>If symptoms keep returning or disrupt daily life, <a href=\"https://www.nhs.uk/conditions/endometriosis/\">arrange a medical review</a>. Think of two recent days you can describe without repeating the painful movement to test it.</p><ul><li>“Last week I walked to the store and felt comfortable for the rest of the evening.”</li><li>“After my longer class, the familiar ache started that evening. I had to cancel my plans and it was still there at breakfast.”</li></ul><p>Tell your clinician what changed in the class, when you recovered and whether the pain felt different from your usual pattern. Ask what needs investigating and whether a shorter session or planned breaks would be appropriate after assessment. <a href=\"https://www.cuh.nhs.uk/patient-information/pacing-for-pain-management/\">This pacing guide</a> explains how to plan activity and rest. Avoid adding strengthening exercises to try to settle a flare.</p>"
+      },
+      {
         "id": "home-plan",
         "title": "Can I do the exercises at home?",
-        "html": "<p>A useful home plan is one your therapist has chosen and explained for you. Ask to practice the instructions during the appointment, then repeat back what you understood. Record the movement, position, rest, frequency and any limits the therapist gives you.</p><p>For example, a helpful note might say: “I understand the starting position, but I cannot tell when I have released the contraction.” That gives your therapist something to check. It is more actionable than silently adding extra repetitions.</p><p>If cost or appointment availability is a barrier, tell the clinic. Ask about referral options, public or community services, the cost of an assessment, and how follow-up might work. Availability varies. Copying a routine from a stranger is not a substitute for knowing whether their problem resembles yours.</p><p>Choose a simple way to record how your agreed goal is changing. You might note whether sitting through a meeting is easier, alongside any symptom flare. Bring that record to the review; it does not need to be a perfect diary.</p>"
+        "html": "<p>A useful home plan is one your therapist has chosen and explained for you. Ask to practice the instructions during the appointment, then repeat back what you understood. Record the movement, position, rest, frequency and any limits the therapist gives you.</p><p>For example, a helpful note might say: “I understand the starting position, but I cannot tell when I have released the contraction.” That gives your therapist something to check. It is more actionable than silently adding extra repetitions.</p><p>If cost or appointment availability is a barrier, tell the clinic. Ask about referral options, public or community services, the cost of an assessment, and how follow-up might work. Availability varies. Copying a routine from a stranger is not a substitute for knowing whether their problem resembles yours.</p><p>Choose a simple way to record how your agreed goal is changing. You might note whether sitting through a meeting is easier, alongside any symptom flare. Bring that record to the review; it does not need to be a perfect diary.</p><p><a href=\"/pelvic_gym/articles/endometriosis-holiday-plans/#rsvp\">See two ways to make a holiday visit easier to change if symptoms return</a>.</p>"
       },
       {
         "id": "surgery-work",
@@ -108,6 +113,14 @@
       {
         "title": "Pelvic floor relaxation – University Hospitals Plymouth",
         "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-relaxation-5338/"
+      },
+      {
+        "title": "Understanding severe endometriosis – Manchester University NHS Foundation Trust",
+        "url": "https://mft.nhs.uk/app/uploads/sites/4/2024/04/SMPIL-24-002-Understanding-severe-complex-endo.pdf"
+      },
+      {
+        "title": "Pacing for pain management – Cambridge University Hospitals",
+        "url": "https://www.cuh.nhs.uk/patient-information/pacing-for-pain-management/"
       }
     ],
     "related": [
@@ -117,6 +130,6 @@
     ],
     "cta": "assessment",
     "keyword": "pelvic floor therapy endometriosis",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026. Added a touch-free option and language for setting boundaries. Sources for this addition checked December 21, 2026."
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026. Added a touch-free option and language for setting boundaries. Sources for this addition checked December 21, 2026. Symptoms, disease extent, medical review and activity pacing. Sources for this addition checked December 25, 2026."
   }
 ]
