@@ -49,7 +49,7 @@
     "2026-12-23-2200": "completed",
     "2026-12-24-2200": "completed",
     "2026-12-25-2200": "completed",
-    "2026-12-26-2200": "deployment_pending"
+    "2026-12-26-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1410,6 +1410,41 @@
         "run_id": "2026-12-25-2200",
         "status": "new",
         "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/WhatHairSuitsMe/comments/1yt6d8y/blonde_or_black/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/blonde-or-black-hair/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1ytlt6d/any_makeup_tips_typed_myself_as_a_bright_winter/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/bright-winter-or-deep-winter/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/malefashionadvice/comments/1ytakek/brown_vs_black_chelsea_for_casual_semi_casual/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/black-or-brown-chelsea-boots/",
+        "run_id": "2026-12-26-2200",
+        "status": "new",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Makeup/comments/1yth7rs/does_anyone_actually_follows_color_analysis_when/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ysms5r/are_leg_warmers_considered_a_childish_accessory/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/how-to-style-leg-warmers/",
+        "run_id": "2026-12-26-2200",
+        "status": "new",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2525,6 +2560,41 @@
         "run_id": "2026-12-25-2200",
         "status": "update",
         "verified_at": "2026-12-25T18:21:25.629355+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Perimenopause/comments/1ystprz/i_wish_someone_would_have_told_me_about/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-menopause/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1ysc4h1/i_think_ive_ran_into_a_problem_postop/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urine-leaks-when-standing-after-peeing/",
+        "run_id": "2026-12-26-2200",
+        "status": "new",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1ytphg0/feels_like_a_uti_but_not_a_uti/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/vulval-burning-after-urination/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/pregnant/comments/1ytstfj/my_pelvic_pain_is_so_much_worse_than_i_expected/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-pain-walking-pregnancy/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yttd1a/suspected_grade_2_cystocele_2_years_after_tlh/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-heaviness-pressure/",
+        "run_id": "2026-12-26-2200",
+        "status": "update",
+        "verified_at": "2026-12-26T18:18:41.973334+00:00"
       }
     ]
   },
