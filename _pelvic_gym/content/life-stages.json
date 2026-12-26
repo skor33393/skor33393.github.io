@@ -446,6 +446,11 @@
         "html": "<p>Yes. Urgency describes a sudden need to pass urine that feels hard to put off. Urgency incontinence means urine escapes with that urge. <a href=\"https://www.plymouthhospitals.nhs.uk/display-pil/pil-pelvic-floor-health-4046\">University Hospitals Plymouth describes how a strong urge can sometimes lead to leakage</a>. You can ask for help with the sensation itself, especially if it keeps interrupting your day.</p><p>Suppose you used the bathroom, sat down to read and felt a strong urge again soon afterward. You stayed dry. At the next visit, separate what you felt from what happened.</p><ul><li><strong>The sensation.</strong> Was it a sudden urge, a constant pressure, burning, or a feeling that you hadn’t finished?</li><li><strong>The next visit to the bathroom.</strong> Was the amount small or about usual for you? Was it easy to start and finish?</li><li><strong>The impact.</strong> Did you leave a meeting, lose sleep or cancel a plan even though you didn’t leak?</li></ul><p>Bring any prior test results and say what has changed since then. A previous check for infection leaves other questions open. Ask whether another urine test or an assessment of emptying or menopause-related symptoms would be helpful. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis\">NIDDK describes how a clinician uses the history, a record of bathroom visits and urine testing</a>.</p><p>There is no need to wait for an accident before booking a review. Seek prompt care for blood in urine or painful urination, and immediate care if you cannot urinate. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">See NIDDK’s guidance on warning signs</a>. An urge alone cannot tell you whether strengthening belongs in your plan.</p>"
       },
       {
+        "id": "sudden-change",
+        "title": "Should I wait for a menopause appointment if I’m suddenly leaking at rest?",
+        "html": "<p>Contact a clinician promptly if you’ve started leaking while standing still, especially if you keep going to the toilet and pass very little. You can keep your menopause appointment and ask for the bladder symptoms to be assessed sooner. <strong>If you cannot pee or have severe abdominal pain, seek emergency care now.</strong> See <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK’s warning signs for urinary retention</a>.</p><p>Try giving the clinician two details separately. “The wetness starts even when I’m standing quietly, without coughing or feeling a rush to go. This week I’ve also had irritation and I’m passing small amounts much more often.” Mention when each symptom started and whether the bladder still feels full.</p><p><a href=\"https://womenshealth.gov/menopause/menopause-and-your-health\">Lower estrogen can contribute to urgency</a>, and <a href=\"https://www.nhs.uk/symptoms/vaginal-dryness/\">vaginal dryness can come with soreness and more frequent urination</a>. An infection or a problem emptying can need different care. Ask whether you need a urine test or an <a href=\"https://www.nhs.uk/conditions/urinary-incontinence/diagnosis/\">emptying check</a>. Seek urgent advice if you suspect a UTI and have fever, chills, blood in the urine, pain under your ribs or rapidly worsening symptoms. See the <a href=\"https://www.nhs.uk/conditions/urinary-tract-infections-utis/\">NHS UTI guide</a>. Wait for advice before changing treatment or increasing exercises.</p>"
+      },
+      {
         "id": "asking-for-help",
         "title": "How can I ask for help if I feel embarrassed or have never given birth?",
         "html": "<p>You can have bladder leaks without having been pregnant or given birth. Childbirth is one possible contributor, not a requirement: <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">NIDDK describes several possible causes and contributing factors</a>, including infections, constipation, medicines and changes around menopause. This list cannot identify your cause. New leakage should not automatically be put down to age or a weak pelvic floor.</p><p><a href=\"https://www.nhs.uk/conditions/urinary-incontinence/\">The NHS recommends seeing a GP for any type of urinary incontinence</a>. You do not need to wait until you can explain it confidently or until an exercise routine has failed. If saying it aloud feels difficult, write a short note and hand it over at the appointment.</p><p>Here is an example you can adapt: “I have started leaking urine, and it is affecting my day. I feel embarrassed discussing it. Could we talk through possible causes and the next step?” Add these details if you know them:</p><ul><li>When the change began and whether it is becoming more frequent.</li><li>Whether leaks follow a sudden urge, coughing or movement, or happen without warning.</li><li>Any pain, burning, blood, difficulty emptying, constipation or recent medicine changes.</li><li>One activity you want to do more comfortably.</li></ul><p>If you would be more comfortable with a female clinician, ask the practice whether that is available when booking. You can also ask the clinician to explain any proposed examination before you decide about it. Our <a href=\"/pelvic_gym/articles/find-pelvic-floor-physiotherapy/#consent\">appointment-comfort guide</a> offers practical questions about consent and support.</p><p>Seek immediate care if you cannot pass urine, and prompt medical advice for blood in urine or painful urination; <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes\">NIDDK advises seeking care promptly for these signs</a>. Pelvic Gym can support guided strengthening when that fits an assessed plan. It cannot establish why leakage began or replace the first medical conversation.</p>"
@@ -517,6 +522,22 @@
       {
         "title": "NIDDK on bladder assessment",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis"
+      },
+      {
+        "title": "Vaginal dryness - NHS",
+        "url": "https://www.nhs.uk/symptoms/vaginal-dryness/"
+      },
+      {
+        "title": "Diagnosis of urinary incontinence – NHS",
+        "url": "https://www.nhs.uk/conditions/urinary-incontinence/diagnosis/"
+      },
+      {
+        "title": "Urinary retention symptoms and causes – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Urinary tract infections – NHS",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
       }
     ],
     "related": [
@@ -528,8 +549,8 @@
     "keyword": "pelvic floor exercises menopause",
     "researchNote": "Researched 2026-10-24. Search intent: menopause, leaks and exercises. Distinguishes muscle training from GSM treatment; no hormone prescription or universal training claim. NICE NG23 is distinct from reserved NG123/NG210 sources.",
     "datePublished": "2026-10-24",
-    "dateModified": "2026-12-16",
-    "sourceCheckNote": "Original sources were checked October 24, 2026. The section on asking for help with bladder leaks was checked against its linked NHS and NIDDK sources on November 10, 2026. The appointment wording is an editorial example; no independent clinical review is claimed. The example distinguishes urgency, leakage and emptying symptoms. Sources for this addition checked December 16, 2026."
+    "dateModified": "2026-12-26",
+    "sourceCheckNote": "Original sources were checked October 24, 2026. The section on asking for help with bladder leaks was checked against its linked NHS and NIDDK sources on November 10, 2026. The appointment wording is an editorial example; no independent clinical review is claimed. The example distinguishes urgency, leakage and emptying symptoms. Sources for this addition checked December 16, 2026. Sudden leakage, small voids and overlapping symptoms around menopause. Sources for this addition checked December 26, 2026."
   },
   {
     "slug": "pelvic-floor-relaxation",

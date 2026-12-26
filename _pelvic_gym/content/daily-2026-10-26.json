@@ -88,7 +88,7 @@
     "description": "Understand why pelvic heaviness or vaginal pressure needs assessment, what to record, when to seek urgent care and why more Kegels are not an automatic answer.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-26",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Describe the feeling, notice accompanying symptoms and get a clear follow-up plan without trying to diagnose yourself.",
     "quickAnswer": "New or persistent pelvic heaviness deserves assessment. Prolapse is one possible cause, but a feeling of pressure alone cannot identify it or tell you whether your pelvic floor needs strengthening. Arrange medical advice and mention changes in bladder or bowel function, pain, bleeding or a vaginal bulge.",
@@ -112,6 +112,11 @@
         "id": "postnatal-review",
         "title": "I still feel a bulge after my postnatal check. Can I ask again?",
         "html": "<p>Yes. Contact your maternity team or doctor if the sensation persists, even if you were told that healing was underway. After a tear or stitches, it can help to ask about healing and pelvic support separately. A bulging feeling alone cannot distinguish between them.</p><ul><li><strong>Healing.</strong> “I’m worried about swelling near the stitches. Can you examine how the area is healing and tell me what needs follow-up?”</li><li><strong>Support.</strong> “By the time I finish a shower I feel a bulge at the opening. Did the last examination check for prolapse? What else could account for it?”</li></ul><p>Mention bladder or bowel changes. Ask who will review each concern and when. You do not need a photo or a self-examination before you call.</p><p>Seek urgent advice for worsening pain, fever, shivering, unpleasant-smelling discharge or concerns that the wound is coming apart. <a href=\"https://www.nice.org.uk/guidance/ng194/chapter/Recommendations\">NICE postnatal guidance</a> calls for urgent referral for ongoing healing concerns and same-day specialist assessment if the wound opens. Severe pelvic pain or heavy bleeding needs emergency care. Leave strengthening decisions until the cause and your recovery needs have been assessed.</p>"
+      },
+      {
+        "id": "after-hysterectomy",
+        "title": "Can I tell what a vaginal bulge is after a hysterectomy?",
+        "html": "<p>Arrange an examination for a new lump in or around the vagina, even if your hysterectomy was years ago. It’s hard to tell which structures are involved or how far they have moved by feel alone. You don’t need to keep checking or straining to reproduce it.</p><p>Two terms can help you follow the conversation. An <strong>anterior wall prolapse</strong> can involve the bladder bulging into the front wall of the vagina. A <strong>vault prolapse</strong> involves the top of the vagina descending after hysterectomy. More than one area can be involved. The <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/\">RCOG patient guide</a> explains how the type differs from the degree of descent.</p><p>Bring the operation name if you have it. You might say “I first noticed the bulge this week when I was on my feet. Can you explain which area you’re examining and what the findings mean for my day?” Mention any changes in bladder or bowel emptying. The <a href=\"https://www.nhs.uk/conditions/pelvic-organ-prolapse/\">NHS guide to prolapse assessment</a> explains possible examination positions and how to ask for a chaperone.</p><p>Seek urgent advice for pelvic pain with difficulty peeing or passing stool. <strong>Get emergency care if you cannot urinate or have severe abdominal pain, or if pelvic pain is severe or getting worse.</strong> See <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">urinary retention warnings</a> and <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">pelvic pain warnings</a>.</p>"
       },
       {
         "id": "record",
@@ -188,7 +193,7 @@
       "width": 1200,
       "height": 800
     },
-    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support. Follow-up section substantially revised December 14, 2026. NICE NG123 recommendation 1.6.6 checked in the official indexed recommendations extract; direct page inaccessible. NHS prolapse assessment guidance checked directly. Original follow-up note; no independent clinical review claimed. Added separate questions about healing and pelvic support after a postnatal visit. Sources for this addition checked December 21, 2026."
+    "sourceCheckNote": "Original sources were checked 2026-10-26. The new If symptoms interfere with work, describe the tasks section was checked against its linked primary sources October 31, 2026. The movement-related pressure and prior-investigation section was checked October 31, 2026 against NHS prolapse assessment guidance; the suggested appointment script is original decision support. Follow-up section substantially revised December 14, 2026. NICE NG123 recommendation 1.6.6 checked in the official indexed recommendations extract; direct page inaccessible. NHS prolapse assessment guidance checked directly. Original follow-up note; no independent clinical review claimed. Added separate questions about healing and pelvic support after a postnatal visit. Sources for this addition checked December 21, 2026. New bulge after hysterectomy, terminology and clinical examination. Sources for this addition checked December 26, 2026."
   },
   {
     "slug": "painful-periods-pelvic-floor",

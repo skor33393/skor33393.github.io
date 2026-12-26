@@ -5,7 +5,7 @@
   "description": "Compare Bright Winter and Deep Winter with focused fabric pairs and everyday outfit trials. Learn why dark eyes alone do not decide your palette.",
   "category": "Color analysis",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-11-06",
+  "dateModified": "2026-12-26",
   "sourcesChecked": "2026-10-28",
   "sortOrder": -1,
   "excerpt": "Compare Bright Winter and Deep Winter with focused fabric pairs and everyday outfit trials. Learn why dark eyes alone do not decide your palette.",
@@ -25,6 +25,11 @@
       "id": "compare",
       "title": "Try these comparisons in two stages",
       "html": "<p>First compare color direction with plain fabrics near the face. Choose a clear cobalt and a deep navy, or a clear cool pink and a deep berry. Match the fabric finish and visible area as closely as you can. These pairings are our practical suggestions; they change more than one color dimension and are not a diagnostic test.</p><p>Then change the outfit arrangement while keeping one garment fixed. Wear the same navy top with a small vivid scarf, then with a darker scarf. Notice whether you prefer the clear accent, the deeper combination or a smaller amount of either.</p><table><thead><tr><th>If you notice this</th><th>Try next</th></tr></thead><tbody><tr><td>A bright top feels like too much</td><td>Use that color as a smaller accent before rejecting it.</td></tr><tr><td>An all-dark outfit feels heavy</td><td>Add a lighter or clearer element while keeping the dark base.</td></tr><tr><td>One photo looks much better</td><td>Check whether the light, exposure or pose changed too.</td></tr><tr><td>You like both directions</td><td>Keep both and choose by occasion.</td></tr></tbody></table>"
+    },
+    {
+      "id": "lip-versus-shirt",
+      "title": "Does a great bright lipstick mean my Deep Winter result is wrong?",
+      "html": "<p>It gives you a reason to try a brighter accent. A small patch of raspberry on the lips can look terrific with an otherwise dark outfit, even if a whole raspberry sweater feels like too much.</p><p>Keep your base makeup and light the same. Use two clean lip products you already wear, ideally with similar coverage and shine. Pair each with a clear blue top and a deep navy one.</p><table><thead><tr><th>With this top</th><th>Try a bright raspberry lip</th><th>Try a deeper berry lip</th></tr></thead><tbody><tr><td>Clear blue</td><td>Do you enjoy the two bright colors together?</td><td>Do you prefer a quieter lip against that top?</td></tr><tr><td>Deep navy</td><td>Does the small bright detail make the outfit work?</td><td>Do you like the two deep colors, or do you miss the brighter accent?</td></tr></tbody></table><p>If navy and raspberry win, keep both in the outfit. If raspberry wins with either shirt, you’ve found a lipstick preference. Compare the shirts again on a day you skip lip color before changing your wardrobe. A picture taken under warmer lights can shift both colors because of <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">camera white balance</a>.</p><p>Found an old favorite in a drawer? Follow the product label and the <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA’s advice to discard makeup that has changed color or smell</a>.</p>"
     },
     {
       "id": "record",
@@ -60,6 +65,14 @@
     {
       "title": "The Concept Wardrobe: Dark Winter framework",
       "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/dark-winter-a-comprehensive-guide"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
     }
   ],
   "related": [
@@ -76,5 +89,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Cobalt and cool-pink clothing beside a deeper navy and berry outfit, with matching fabric swatches."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-10-28. Two-by-two wardrobe comparison, lighting and cosmetic care. Sources for this addition checked December 26, 2026."
 }

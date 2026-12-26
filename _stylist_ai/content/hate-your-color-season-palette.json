@@ -5,7 +5,7 @@
   "description": "Dislike your seasonal color-analysis result? Keep your favorite aesthetic, test small changes, and adapt a suggested palette without replacing your wardrobe.",
   "category": "Personal style",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-26",
   "sortOrder": 3,
   "excerpt": "A useful palette should help you get dressed. It does not have to replace your taste.",
   "quickAnswer": "You do not have to adopt a color-season palette you dislike. Keep the aesthetic you enjoy and test individual suggestions only where they help. You can change a shade’s placement, amount or styling without changing your appearance to qualify for another season. A palette is a styling aid, not an obligation.",
@@ -29,6 +29,11 @@
       "id": "makeup",
       "title": "For makeup, start with the look you want",
       "html": "<p>Separate color from finish and placement. If you love a softly glowing makeup look, identify whether it is the shimmer, the warm tones, the blended edges or the overall simplicity that appeals. Then change only one product or shade at a time, using what you already own.</p><p>You may find a version you prefer, or decide your original look is still your favorite. You do not need to alter your skin tone, hair or makeup to gain permission to wear a clothing palette. A changed appearance also does not guarantee that a particular analyst will assign the label you hoped for.</p>"
+    },
+    {
+      "id": "outside-palette",
+      "title": "Should I follow my season every time I do my makeup?",
+      "html": "<p>No. Decide what you want people to notice today. Say your palette suggests cool berry shades but the lip color you keep reaching for is a warm coral. Put on your usual navy shirt and try two different ways to wear that same coral.</p><p><strong>For a single bright detail,</strong> leave the rest of your look familiar. Keep your usual brows and a soft neutral eye. Check the lip in the mirror from a few steps back. Does it give the navy shirt the lift you like?</p><p><strong>For a repeated color,</strong> hold a peach scarf or a pair of coral earrings near your face. If the lip suddenly feels easier to wear, you can echo it with an accessory you already own. If the second warm detail feels busy, go back to navy alone.</p><p>Use the shade in your palette as a third option when you actually want a quieter look. Keep the coral lipstick on your lips. For a warm eye accent, choose a product labeled for that area, following <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA eye cosmetic guidance</a>.</p>"
     },
     {
       "id": "analyst",
@@ -77,6 +82,10 @@
     {
       "title": "Adobe: Understanding white balance",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
     }
   ],
   "sourceNote": "Outfit examples and decision exercises are our styling suggestions, not measured rules about attractiveness.",
@@ -94,5 +103,5 @@
     "season-neutrals-do-not-suit-me",
     "build-a-wardrobe-color-palette"
   ],
-  "sourceCheckNote": "Earlier sources checked 2026-10-26. Feedback section materially revised December 15, 2026; Adobe photographic-color guidance checked. Original feedback matrix distinguishes color, coordination, silhouette and personal preference."
+  "sourceCheckNote": "Earlier sources checked 2026-10-26. Feedback section materially revised December 15, 2026; Adobe photographic-color guidance checked. Original feedback matrix distinguishes color, coordination, silhouette and personal preference. Two ways to use a favorite accent and eye-area product guidance. Sources for this addition checked December 26, 2026."
 }

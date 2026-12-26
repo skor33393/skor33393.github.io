@@ -135,6 +135,11 @@
         "html": "<p>Burning around urination can have more than one explanation. A previous pelvic-pain diagnosis does not establish the cause of a new episode, and a history of a UTI does not prove that all later burning is infection. If symptoms persist after treatment, arrange follow-up. The <a href=\"https://www.nhs.uk/conditions/urinary-tract-infections-utis/\">NHS advises speaking to a clinician about continuing symptoms and asking about specialist referral</a>.</p><p>Bring the name and date of each test and the treatment start and finish dates. Describe separately what improved, what stayed the same and what is new. A useful message is: “The original urinary symptoms improved, but burning continues in a different area. What needs reassessing, and when should I contact you again?”</p><table><thead><tr><th>Bring to the review</th><th>Why it is useful</th></tr></thead><tbody><tr><td>Test names, dates and available results</td><td>Clarifies what was actually checked</td></tr><tr><td>Medicine and supplement list</td><td>Allows a clinician or pharmacist to review possible treatment-related concerns</td></tr><tr><td>Symptom locations and changes over time</td><td>Avoids treating several different sensations as one unchanged problem</td></tr></tbody></table><p>Symptoms starting after a medicine are a reason to report the timing, not proof that the medicine caused them. Do not use an exercise response to decide whether infection or nerve injury is present. Pelvic Gym cannot make that distinction.</p><p>Seek urgent medical advice for suspected UTI symptoms that worsen quickly or have not improved within 48 hours of starting treatment, or for fever or shivering, blood in urine, or pain in the lower abdomen or back under the ribs. Use your local urgent-care service; do not wait to finish a symptom record.</p>"
       },
       {
+        "id": "after-surgery",
+        "title": "What if burning returns after a negative urine test following surgery?",
+        "html": "<p>Contact your surgical team or primary care clinician promptly about the return of stinging or frequent urination. A result from last week describes a sample from last week. The <a href=\"https://www.nhs.uk/conditions/urinary-tract-infections-utis/\">NHS explains that urine tests can sometimes miss an infection</a>. That possibility alone doesn’t establish what’s causing today’s symptoms.</p><p>Give the team three points in time. For example, “I had surgery in October. I gave a urine sample last Tuesday, when I was feeling better. On Friday the stinging returned, and now I’m going every hour.” If you were still symptomatic at the time of testing, say that instead. Include any recent treatment changes and whether the burning also happens between toilet visits.</p><p>Ask whether you need another sample or an examination. See the <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS recovery guide for hysterectomy</a> for bladder changes after that operation. Get urgent advice for suspected infection with fever, chills, blood in the urine, lower abdominal or flank pain, or rapidly worsening symptoms. <strong>Get emergency care if you cannot urinate or have severe abdominal pain</strong> (<a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK</a>). Avoid treating unexplained burning as muscle tension on your own.</p>"
+      },
+      {
         "id": "persistent",
         "title": "What if the skin looks normal or the discomfort keeps returning?",
         "html": "<p>The <a href=\"https://www.nhs.uk/conditions/vulvodynia/\">NHS explains that vulvodynia can cause burning or soreness without an obvious change in appearance</a>. It describes vulvodynia as vulval pain lasting at least three months without a specific identifiable cause. Do not wait three months to ask about pain; that definition is not a waiting period for care.</p><p>An assessment may consider the skin, infections and other explanations. <a href=\"https://www.acog.org/womens-health/faqs/disorders-of-the-vulva-common-causes-of-vulvar-pain-burning-and-itching\">ACOG’s vulval-disorders information</a> also describes irritation and hormone-related changes among the issues clinicians consider. The appropriate question is what has been assessed in your case, rather than which online symptom list looks closest.</p><p>Ask what the proposed examination would show, whether samples are needed and how the findings would change treatment. You can explain any concerns about touch or positioning before consenting. If a cause remains unclear, ask who will coordinate the next review.</p>"
@@ -198,6 +203,14 @@
       {
         "title": "NHS: Urinary tract infections",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "Recovery after hysterectomy – NHS",
+        "url": "https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/"
+      },
+      {
+        "title": "Urinary retention symptoms and causes – NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
       }
     ],
     "related": [
@@ -208,7 +221,7 @@
     "cta": "assessment",
     "researchNote": "Clinical source-led general assessment guidance. Does not extrapolate individual forum medication use or endorse hot-water treatment, self-diagnosis or strengthening for unexplained pain.",
     "datePublished": "2026-10-31",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-26",
     "sourcesChecked": "2026-10-31",
     "illustration": {
       "src": "/pelvic_gym/assets/illustrations/vulval-burning-after-urination.webp",
@@ -216,6 +229,6 @@
       "height": 800,
       "alt": "A fully clothed woman discussing symptom notes with a clinician in a calm consultation room."
     },
-    "sourceCheckNote": " The What if burning starts after a new condom, lubricant or wash? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The What if burning continues after UTI treatment? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed."
+    "sourceCheckNote": " The What if burning starts after a new condom, lubricant or wash? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The What if burning continues after UTI treatment? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. Symptom recurrence after testing and postoperative follow-up. Sources for this addition checked December 26, 2026."
   }
 ]

@@ -5,7 +5,7 @@
   "description": "Compare blonde, black and a middle option with your everyday wardrobe, then prepare a salon brief that includes upkeep and hair condition.",
   "category": "Color analysis",
   "datePublished": "2026-10-29",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-26",
   "sourcesChecked": "2026-10-29",
   "sortOrder": 0,
   "excerpt": "Compare blonde, black and a middle option with your everyday wardrobe, then prepare a salon brief that includes upkeep and hair condition.",
@@ -35,6 +35,11 @@
       "id": "already-dyed-black",
       "title": "Already dyed black and wondering about brown?",
       "html": "<p>Separate two decisions: whether you enjoy the current look, and whether you want another color process. A preference in a photograph is not a reason to make both decisions immediately. Start by wearing your usual clothes and hairstyle with the shade you have.</p><p>Make a small comparison note with three rows:</p><table><thead><tr><th>Look</th><th>What to record</th></tr></thead><tbody><tr><td>Current black with an everyday outfit</td><td>What you like about the overall effect, and what feels unfamiliar.</td></tr><tr><td>Current black with a different familiar top</td><td>Whether the clothing changes your preference.</td></tr><tr><td>A brown reference with similar styling</td><td>Whether you want less depth, a different tone or a different hairstyle.</td></tr></tbody></table><p>If an older brown-haired photo is your favorite, check whether it also has different light or makeup. Use a salon sample or comparable reference to discuss the color direction, rather than assuming that changing the dye will recreate the entire photograph.</p><p>For an actual change, tell a colorist what was used and when, and ask what is realistic for your hair now. This guide does not provide a color-removal formula or a waiting period. You can keep black because you like it, choose a softer direction later, or decide that changing the clothes is enough.</p>"
+    },
+    {
+      "id": "everyday-contrast",
+      "title": "What if blonde wins in photos and black wins in the mirror?",
+      "html": "<p>Think about the last seven days you actually got dressed. Give each hair option the same chance with the two outfits you wore most often. For example, take the bright white tee you wore on errands and the deep green shirt you wore to work. Use the same hairstyle, usual brow makeup and lighting for both choices.</p><table><thead><tr><th>Last week</th><th>What you liked</th><th>Days you would pick it</th></tr></thead><tbody><tr><td>White tee, minimal makeup</td><td>The outline of dark hair against the tee.</td><td>Black on three days.</td></tr><tr><td>Green work shirt, usual makeup</td><td>The light around the face with blonde hair.</td><td>Blonde on two days.</td></tr><tr><td>Evening outfit, stronger lip</td><td>Either color with the lip you enjoy.</td><td>Two ties.</td></tr></tbody></table><p>In this example black has a small edge. But suppose you only wear the white tee at home and the green shirt is how you want to look for a new job. You might still choose blonde. The tally tells you which mornings will feel different.</p><p>If one version seems to need darker brows every morning, include that step in your decision. Try a familiar brow pencil if you want to preview it. <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA guidance</a> advises against dyeing brows at home. If you decide to color your hair, follow the <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes\">hair dye safety instructions</a> for the product you use.</p>"
     },
     {
       "id": "tone",
@@ -74,6 +79,14 @@
     {
       "title": "American Academy of Dermatology: Preventing hair damage",
       "url": "https://www.aad.org/public/diseases/hair-loss/insider/stop-damage"
+    },
+    {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "Hair dyes – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes"
     }
   ],
   "related": [
@@ -90,5 +103,5 @@
     "height": 800,
     "alt": "Illustration of blonde, brown and black salon hair swatches beside a mirror and folded fabrics."
   },
-  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions."
+  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions. Weekly outfit example and hair dye precautions. Sources for this addition checked December 26, 2026."
 }
