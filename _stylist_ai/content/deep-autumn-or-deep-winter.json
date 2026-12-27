@@ -5,7 +5,7 @@
   "description": "Torn between Deep Autumn and Deep Winter? Compare warm and cool fabrics at similar depths, separate preference from evidence and build an outfit before buying.",
   "category": "Color analysis",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-27",
   "sourcesChecked": "2026-10-28",
   "sortOrder": -2,
   "excerpt": "Torn between Deep Autumn and Deep Winter? Compare warm and cool fabrics at similar depths, separate preference from evidence and build an outfit before buying.",
@@ -45,6 +45,11 @@
       "id": "outfits",
       "title": "Turn the comparison into two wearable outfits",
       "html": "<p>Try a dark brown knit with olive trousers and a warm red accent. Then try a charcoal knit with navy trousers and a cool berry accent. These are our outfit ideas, not mandatory uniforms for either season.</p><p>Keep the shapes and occasion comparable. A favorite tailored coat will often win against an awkwardly fitting top for reasons beyond color. If a warm scarf works best but you prefer cool trousers, you can combine them; garments farther from the face can play a different role in the outfit.</p><p>For more warm, deep combinations, see <a href=\"/stylist_ai/blog/deep-autumn-outfit-ideas/\">Deep Autumn outfit ideas</a>. Keep the pieces you enjoy while you experiment.</p>"
+    },
+    {
+      "id": "two-consultations",
+      "title": "What if two in-person analyses gave me different seasons?",
+      "html": "<p>Lay the two color cards beside an item you wear every week. Use the actual swatches if you have them. A name like “espresso” can refer to a nearly black brown on one card and a much redder shade on another.</p><p>Imagine the two consultations agreed on a dark teal jacket and a deep navy shirt. The first analyst preferred rust over cranberry. The second preferred cranberry over a pale peach. Those last two comparisons answer different questions. Neither tells you which of rust and cranberry you prefer at a similar depth.</p><ol><li>Keep the two agreed pieces in your rotation.</li><li>Find a dark rust and a dark cranberry in similar fabrics. Try each under the teal jacket.</li><li>Send one precise question if your consultation includes follow-up. “Which of these two colors would you put next to my face, and what difference did you see during our appointment?”</li></ol><p>If the only evidence you have is photos taken in different studios, check the lighting first. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how the camera can shift the color of the same object</a>. Save a third consultation for a decision you still can’t make, such as choosing between two expensive coats.</p>"
     },
     {
       "id": "uncertain",
@@ -91,5 +96,5 @@
     "height": 800,
     "alt": "Two arrangements of warm and cool deep-colored fabrics beside a mirror and notebook."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-10-28. Added a second drape comparison with a lighting check. Sources for this addition checked December 23, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-10-28. Added a second drape comparison with a lighting check. Sources for this addition checked December 23, 2026. Worked example for comparing two reports and checking lighting. Sources for this addition checked December 27, 2026."
 }

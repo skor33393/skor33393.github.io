@@ -5,7 +5,7 @@
   "description": "Compare lipstick warmth, depth and coverage separately. Use a three-pair swatch plan and a simple wear note to choose a color you want to use.",
   "category": "Everyday style",
   "datePublished": "2026-11-08",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-27",
   "sourcesChecked": "2026-11-08",
   "sortOrder": -2,
   "excerpt": "Compare lipstick warmth, depth and coverage separately. Use a three-pair swatch plan and a simple wear note to choose a color you want to use.",
@@ -15,6 +15,11 @@
       "id": "effect",
       "title": "Name the effect before the shade",
       "html": "<p>“My best lipstick” is too broad to guide a purchase. Try a more concrete brief: “A soft rose I can wear with my navy work clothes,” or “A deeper berry that becomes the focus of a simple outfit.” These are different tasks and can have different answers for the same person.</p><p>Start with a color you already use, even if you only partly like it. Write what you want to change: warmer, cooler, lighter, deeper, sheerer or less glossy. Avoid replacing everything because one shade looked different from its online picture.</p><p>For a first look, see <a href=\"/stylist_ai/blog/first-makeup-color-combination/#two-looks\">how rose and berry lips change the same taupe eye look</a>.</p>"
+    },
+    {
+      "id": "dry-edges",
+      "title": "Is the color wrong, or is the lipstick catching on dry edges?",
+      "html": "<p>If a lipstick stings, burns or tingles, take it off and stop using it. Give chapped lips time to settle before trying to judge a shade. The <a href=\"https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips\">American Academy of Dermatology</a> suggests a non-irritating balm several times a day and before bed. If chapping doesn’t improve in two to three weeks, see a dermatologist.</p><p>Once your lips feel comfortable, pick a familiar shade. Apply a light layer in the center and soften it toward the edge. Look at the color from a few steps back. Then add the same lipstick up to the outline you normally follow.</p><ul><li><strong>You liked it until the edge was defined.</strong> Keep the light application and see whether you prefer wearing it without liner.</li><li><strong>The outline looks good but the second coat feels too dark.</strong> Keep one coat. Try blotting once before looking for a paler shade.</li><li><strong>You like neither version.</strong> Try a different color in a finish you already find comfortable.</li></ul><p>Use your own products. <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA guidance</a> advises throwing away cosmetics that have changed color or smell.</p>"
     },
     {
       "id": "three-pairs",
@@ -75,6 +80,10 @@
     {
       "title": "FDA guidance on using cosmetics safely",
       "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
+    },
+    {
+      "title": "Care for dry, chapped lips – American Academy of Dermatology",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips"
     }
   ],
   "related": [
@@ -91,5 +100,5 @@
     "height": 800,
     "alt": "Three columns compare peach and cool rose, pale and deeper rose, and sheer and opaque lipstick swatches."
   },
-  "sourceCheckNote": "The Soft Summer comparison was added November 9, 2026 as an original styling exercise; earlier factual sources retain their recorded check dates. Added the lipstick-as-typing-test comparison using the linked photographic source and original styling examples. Checked November 13, 2026; this does not imply a new review of every earlier section. The reference-image shopping exercise was added for readers translating a screen look into a real shade. Sources for this addition checked December 16, 2026. Added an original deep red lip and brown eye example. Sources for this addition checked December 19, 2026."
+  "sourceCheckNote": "The Soft Summer comparison was added November 9, 2026 as an original styling exercise; earlier factual sources retain their recorded check dates. Added the lipstick-as-typing-test comparison using the linked photographic source and original styling examples. Checked November 13, 2026; this does not imply a new review of every earlier section. The reference-image shopping exercise was added for readers translating a screen look into a real shade. Sources for this addition checked December 16, 2026. Added an original deep red lip and brown eye example. Sources for this addition checked December 19, 2026. Lip comfort guidance and a single-shade edge comparison. Sources for this addition checked December 27, 2026."
 }
