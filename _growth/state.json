@@ -50,7 +50,7 @@
     "2026-12-24-2200": "completed",
     "2026-12-25-2200": "completed",
     "2026-12-26-2200": "completed",
-    "2026-12-27-2200": "deployment_pending"
+    "2026-12-27-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1446,6 +1446,41 @@
         "run_id": "2026-12-26-2200",
         "status": "new",
         "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yud32f/which_outfit_for_nye/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/new-years-eve-outfit-wear-again/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/womensfashion/comments/1ysgnxh/how_do_you_keep_your_winter_outfits_from_feeling/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/winter-outfits-same-coat/",
+        "run_id": "2026-12-27-2200",
+        "status": "new",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/colouranalysis/comments/1ysvca6/reposting_with_more_specific_autumn_vs_winter/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/deep-autumn-or-deep-winter/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/makeuptips/comments/1yrgouf/why_does_lipstick_look_terrible_on_me/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-lipstick-color/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ytog1z/foundation_issues/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/why-foundation-cakes-right-away/",
+        "run_id": "2026-12-27-2200",
+        "status": "new",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2596,6 +2631,41 @@
         "run_id": "2026-12-26-2200",
         "status": "update",
         "verified_at": "2026-12-26T18:18:41.973334+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yutxzl/tight_muscles_at_the_entrance_of_the_pelvic_floor/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-hesitancy-in-women/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicOrganProlapse/comments/1yudrwo/9_days_post_op_from_prolapse_repair_is_this_normal/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/urinary-urgency-in-women/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Interstitialcystitis/comments/1yugczd/confused/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/bladder-pain-flare-or-uti/",
+        "run_id": "2026-12-27-2200",
+        "status": "new",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yu66tl/5_days_post_op/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/BabyBumpsandBeyondAu/comments/1yrqss7/experiences_during_birth_with_a_hypertonic/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/",
+        "run_id": "2026-12-27-2200",
+        "status": "update",
+        "verified_at": "2026-12-27T18:22:23.838322+00:00"
       }
     ]
   },
