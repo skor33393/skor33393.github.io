@@ -51,7 +51,7 @@
     "2026-12-25-2200": "completed",
     "2026-12-26-2200": "completed",
     "2026-12-27-2200": "completed",
-    "2026-12-28-2200": "deployment_pending"
+    "2026-12-28-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1482,6 +1482,41 @@
         "run_id": "2026-12-27-2200",
         "status": "new",
         "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Weddingattireapproval/comments/1yvaldv/wedding_guest_outfit_styling/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-shoe-color-for-dress/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yv61o4/is_this_outfit_nye_appropriate/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/coat-over-backless-dress/",
+        "run_id": "2026-12-28-2200",
+        "status": "new",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/WeddingAttireHelp/comments/1yv1xxq/which_dress_should_i_wear_to_nye_wedding_dress/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yvqhz1/looking_for_products_to_recreate_this_look/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/adapt-a-soft-glam-makeup-look/",
+        "run_id": "2026-12-28-2200",
+        "status": "new",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yubldr/how_do_i_dress_like_my_style_if_im_a_spring/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2667,6 +2702,41 @@
         "run_id": "2026-12-27-2200",
         "status": "update",
         "verified_at": "2026-12-27T18:22:23.838322+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1yunlmv/doctors_act_like_birth_control_will_cure_endo/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ytxd01/how_do_you_manage_endobellybloating/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Mommit/comments/1yuc3c1/i_miss_being_able_to_bounce_and_jump/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-when-jumping/",
+        "run_id": "2026-12-28-2200",
+        "status": "new",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yv6upw/can_you_use_stairs_after_laprascopic_hysterectomy/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/vaginismus/comments/1yupqxp/how_much_time_to_cure_vaginismus/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-sex-and-pelvic-floor/",
+        "run_id": "2026-12-28-2200",
+        "status": "update",
+        "verified_at": "2026-12-28T18:23:57.608882+00:00"
       }
     ]
   },
