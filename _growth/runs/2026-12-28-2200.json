@@ -1,0 +1,737 @@
+{
+  "run_id": "2026-12-28-2200",
+  "status": "deployment_pending",
+  "scheduled_for": "2026-12-28T22:00:00+04:00",
+  "started_at": "2026-12-28T18:02:57.274Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-28",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "complete": false,
+    "watermark_advanced": false,
+    "windows": [
+      "The Nov 9 watermark is unchanged. Reviewed dated questions after that cutoff, prioritizing Dec 28, then Dec 22–28.",
+      "Selected questions carry Dec 26–28 original blocks or a recent relative label with visible Dec 26–28 activity, using public web search as fallback. Questions are editorial paraphrases."
+    ],
+    "method": "Public web index and limited accessible direct pages. Selected results were indexed extracts. Ranked dated useful questions by visible score and reply activity within the same platform. Scores are indexed snapshots. Reply counts are lower bounds on visible entries, including follow-ups or moderation. Indexed score may change. No reply total inferred from a partial thread."
+  },
+  "access_limits": [
+    "Quora originals blocked by robots for both searches. Undated or irrelevant snippets excluded.",
+    "Direct Reddit opens of selected questions were unavailable. Dated indexed question text used where identified.",
+    "US English Google search showed a traffic challenge on the first query. No further searches for either niche on that service. Stopped without requesting further results. No PAA, related searches or confirmed rising queries."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "http_status": 429,
+    "observed_at": "2026-12-28T18:04:38.629Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "attempts": [
+      {
+        "country": "US",
+        "status": 429,
+        "observed_at": "2026-12-28T18:04:38.629Z",
+        "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+        "limit": "HTTP 429. Stopped.",
+        "query": null,
+        "growth": null,
+        "breakout": null,
+        "top_score": null
+      }
+    ],
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": "US",
+    "window": "past 7 days",
+    "category": "All",
+    "search_type": "Web Search",
+    "comparison_window": null,
+    "query": null,
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Top and Rising",
+      "Canada",
+      "30 days",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-28T18:04:42.686Z",
+    "url": "https://www.google.com/search?q=how+to+choose+eyebrow+pencil+color&hl=en&gl=us",
+    "people_also_ask": null,
+    "language": "en",
+    "country": "US"
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-28-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-28-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "source_checks": {
+    "storeP": {
+      "title": "Pelvic Gym on the App Store",
+      "url": "https://apps.apple.com/us/app/pelvic-gym-kegel-trainer/id6478076577",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "storeS": {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "shop": {
+      "title": "FTC guide to online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "light": {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "eye": {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "formal": {
+      "title": "Black tie dress code – Emily Post",
+      "url": "https://emilypost.com/advice/black-tie-dress-code",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "pain": {
+      "title": "Pelvic pain and urgent symptoms – NHS",
+      "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "tone": {
+      "title": "Hypertonic pelvic floor – Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "hyst": {
+      "title": "Hysterectomy recovery – NHS",
+      "url": "https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "steps": {
+      "title": "Laparoscopic hysterectomy – University Hospitals Sussex",
+      "url": "https://www.uhsussex.nhs.uk/resources/laparoscopic-hysterectomy/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "bloat": {
+      "title": "Bloating – NHS",
+      "url": "https://www.nhs.uk/symptoms/bloating/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "endoSelf": {
+      "title": "Self-care during endometriosis flares – Birmingham Women’s and Children’s NHS Foundation Trust",
+      "url": "https://bwc.nhs.uk/news/endometriosis-selfcare-tips-from-our-clinical-endometriosis-specialists-8089/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "vag": {
+      "title": "Vaginismus – NHS",
+      "url": "https://www.nhs.uk/conditions/vaginismus/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "vagT": {
+      "title": "Symptoms and treatment of vaginismus – Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diseases/15723-vaginismus",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "impact": {
+      "title": "Exercise and bladder leaks – NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-incontinence/10-ways-to-stop-leaks/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "stress": {
+      "title": "Stress incontinence – Wirral Community Health and Care NHS Foundation Trust",
+      "url": "https://www.wchc.nhs.uk/services/pelvic-health/stress-incontinence/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "activity": {
+      "title": "When pelvic floor symptoms affect exercise – Continence Health Australia",
+      "url": "https://www.continence.org.au/living-with-incontinence/pelvic-floor-exercises/when-pelvic-floor-symptoms-affect-exercise/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "water": {
+      "title": "Signs that labour has begun – NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "urine": {
+      "title": "Diagnosing urinary incontinence – NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-incontinence/diagnosis/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "treat": {
+      "title": "Non-surgical treatment for urinary incontinence – NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-incontinence/treatment/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "endoNhs": {
+      "title": "Endometriosis – NHS",
+      "url": "https://www.nhs.uk/conditions/endometriosis/",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    },
+    "retain": {
+      "title": "Symptoms of urinary retention – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+      "checked": "2026-12-28",
+      "method": "Official guidance or listing opened and checked"
+    }
+  },
+  "selected": [
+    {
+      "question_url": "https://www.reddit.com/r/Weddingattireapproval/comments/1yvaldv/wedding_guest_outfit_styling/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-28",
+      "publication_label": "today",
+      "votes": 331,
+      "comments": null,
+      "visible_reply_minimum": 11,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How can I choose shoes and a bag for a garden wedding when the dark shoes feel heavy?",
+      "slug": "choose-shoe-color-for-dress",
+      "anchor": "garden-party",
+      "reader_decision": "Decide whether to change shoe color or shape first.",
+      "overlap": "The general dress shoe page lacks this outdoor comparison.",
+      "original_resource": "Compare three shoes with one floral dress and vary the bag last.",
+      "app_role": "Use the palette to find a repeat of one flower color.",
+      "reason": "Strongest visible submission score and a specific styling decision.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-shoe-color-for-dress/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yv61o4/is_this_outfit_nye_appropriate/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-27",
+      "publication_label": "today",
+      "votes": 301,
+      "comments": null,
+      "visible_reply_minimum": 5,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "What coat should I wear with a backless party dress in winter?",
+      "slug": "coat-over-backless-dress",
+      "anchor": "two-layers",
+      "reader_decision": "Decide what to wear outside and what to keep on inside.",
+      "overlap": "The NYE guide covers rewear. An open back introduces a distinct fit, coverage and lining problem.",
+      "original_resource": "Illustrated front and back comparison and seated jacket test.",
+      "app_role": "Compare an ivory frame and a burgundy coat with a black dress.",
+      "reason": "High visible score and a direct question about outerwear.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/coat-over-backless-dress/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/WeddingAttireHelp/comments/1yv1xxq/which_dress_should_i_wear_to_nye_wedding_dress/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-27",
+      "publication_label": "today",
+      "votes": 49,
+      "comments": null,
+      "visible_reply_minimum": 120,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "Which dress fits a formal New Year’s Eve wedding if only one sparkles?",
+      "slug": "wedding-guest-dress-color",
+      "anchor": "formal-sparkle",
+      "reader_decision": "Distinguish a named dress length from a suggestion of sparkle.",
+      "overlap": "Existing New Year wedding section covers cocktail invitations. Add formal attire and two floor-length options.",
+      "original_resource": "Check a plain column and beaded gown against two lines of the invitation.",
+      "app_role": "Choose a small accessory color after confirming the outfit.",
+      "reason": "Largest visible reply count for a dress decision and different intent from coat selection.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/wedding-guest-dress-color/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yvqhz1/looking_for_products_to_recreate_this_look/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-28",
+      "publication_label": "today",
+      "votes": 26,
+      "comments": null,
+      "visible_reply_minimum": 4,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "Can I change the eyes and lips of a soft glam look without replacing everything?",
+      "slug": "adapt-a-soft-glam-makeup-look",
+      "anchor": "two-changes",
+      "reader_decision": "Decide which color or finish to change in a full makeup reference.",
+      "overlap": "Matching a burgundy eye from a picture covers one feature. This is a deliberate change to two features together.",
+      "original_resource": "Two painted portraits and a four-way eye and lip trial.",
+      "app_role": "Compare a rose and cinnamon palette color at a similar depth.",
+      "reason": "Clear desired changes and more votes than the short routine question.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/adapt-a-soft-glam-makeup-look/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yubldr/how_do_i_dress_like_my_style_if_im_a_spring/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": null,
+      "publication_label": "yesterday",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 21,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Only a relative publication label, dated replies and question text available. No verified submission score. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How can I use a Spring palette while keeping my dark alternative style?",
+      "slug": "hate-your-color-season-palette",
+      "anchor": "spring-in-black",
+      "reader_decision": "Keep an all-black silhouette and decide where a warm accent belongs.",
+      "overlap": "The black texture example lacks a Spring styling decision.",
+      "original_resource": "One coral detail at the lip, sleeve or bag.",
+      "app_role": "Pick a single warm palette color and vary its area.",
+      "reason": "Substantial visible conversation across duplicated questions. Counted one thread only.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/hate-your-color-season-palette/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/endometriosis/comments/1yunlmv/doctors_act_like_birth_control_will_cure_endo/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-27",
+      "publication_label": "yesterday",
+      "votes": 270,
+      "comments": null,
+      "visible_reply_minimum": 4,
+      "last_visible_activity": "2026-12-27",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "What can help at home when hormonal treatment has not controlled endometriosis pain?",
+      "slug": "pelvic-floor-therapy-endometriosis",
+      "anchor": "pain-despite-treatment",
+      "reader_decision": "Recognize warning signs and request a treatment review.",
+      "overlap": "Add treatment limits and a flare decision to the existing home plan.",
+      "original_resource": "A call script comparing what improved with what still interrupts daily life.",
+      "app_role": "No app treatment for pain. Use timed exercise only for a separately assessed plan.",
+      "reason": "Highest visible relevant score and an explicit home management question.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-endometriosis/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/endometriosis/comments/1ytxd01/how_do_you_manage_endobellybloating/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-26",
+      "publication_label": "2 days ago",
+      "votes": 21,
+      "comments": null,
+      "visible_reply_minimum": 11,
+      "last_visible_activity": "2026-12-27",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "What should I do if bloating continues after endometriosis pain improves?",
+      "slug": "pelvic-floor-and-constipation",
+      "anchor": "persistent-bloating",
+      "reader_decision": "Decide when bloating needs its own evaluation before assuming constipation.",
+      "overlap": "Extend the bowel symptom guide to distinguish bloating from incomplete emptying.",
+      "original_resource": "Two contrasting appointment descriptions and urgent signs.",
+      "app_role": "Do not use timed squeezing for bloating. Only follow separate assessed training.",
+      "reason": "Several replies and relevant score. A different concern from managing pain.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-and-constipation/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Mommit/comments/1yuc3c1/i_miss_being_able_to_bounce_and_jump/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-26",
+      "publication_label": "yesterday",
+      "votes": 18,
+      "comments": null,
+      "visible_reply_minimum": 13,
+      "last_visible_activity": "2026-12-27",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "Why do I leak when jumping even though walking is fine?",
+      "slug": "leaking-when-jumping",
+      "anchor": "dance",
+      "reader_decision": "Choose how to modify a jumping activity and what to describe at assessment.",
+      "overlap": "No jumping-specific guidance in the running or coughing articles.",
+      "original_resource": "Three ways to keep the rhythm without repeated landings and a pregnancy triage note.",
+      "app_role": "Time a clinician-approved routine away from the activity if appropriate.",
+      "reason": "Clear impact-specific activity limitation with substantial participation.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/leaking-when-jumping/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yv6upw/can_you_use_stairs_after_laprascopic_hysterectomy/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-28",
+      "publication_label": "today",
+      "votes": 14,
+      "comments": null,
+      "visible_reply_minimum": 17,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "Can I use stairs at home after laparoscopic hysterectomy?",
+      "slug": "pelvic-floor-exercises-after-hysterectomy",
+      "anchor": "home-stairs",
+      "reader_decision": "Discuss a required flight of stairs separately from carrying loads and exercise.",
+      "overlap": "Expand the existing first-week guidance with a home layout decision.",
+      "original_resource": "Two-floor home plan and discharge question.",
+      "app_role": "Stairs do not clear a workout. Use the app only after separate clearance.",
+      "reason": "Same-day question with substantial visible replies and procedure-specific NHS support.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/vaginismus/comments/1yupqxp/how_much_time_to_cure_vaginismus/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-27",
+      "publication_label": "yesterday",
+      "votes": 6,
+      "comments": null,
+      "visible_reply_minimum": 15,
+      "last_visible_activity": "2026-12-27",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How long does it take for vaginismus treatment to help?",
+      "slug": "painful-sex-and-pelvic-floor",
+      "anchor": "vaginismus-time",
+      "reader_decision": "Set a personal goal and ask when to review care.",
+      "overlap": "Existing vaginismus paragraph describes symptoms but lacks treatment timing.",
+      "original_resource": "Review based on comfort and control without a penetration target.",
+      "app_role": "Avoid unsupervised exercises for pain. Only follow a separate approved plan.",
+      "reason": "Specific timeline question with more engagement than the generic relaxation thread.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-sex-and-pelvic-floor/"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/colouranalysis/comments/1yu5p6v/help_me_w_the_color_analysis_part_1_cool_vs_warm/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-26",
+      "publication_label": "2 days ago",
+      "votes": 8,
+      "comments": null,
+      "visible_reply_minimum": 20,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "Am I warm or cool?",
+      "reason": "Repeated comparisons already in the neutral undertone guide. Cannot type an individual from forum photos.",
+      "decision": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/transfashionadvice/comments/1yv5zde/extremely_basic_makeup_on_a_tight_schedule/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-28",
+      "publication_label": "today",
+      "votes": 10,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How can I put together makeup quickly?",
+      "reason": "Existing three-product guide addresses this.",
+      "decision": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Perimenopause/comments/1ystprz/i_wish_someone_would_have_told_me_about/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-24",
+      "publication_label": "3 days ago",
+      "votes": 93,
+      "comments": null,
+      "visible_reply_minimum": 9,
+      "last_visible_activity": "2026-12-27",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How should I address leaks at perimenopause?",
+      "reason": "Already used in a prior run.",
+      "decision": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yukljg/hypertonic_pelvic_floor_cant_release_tension_help/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-27",
+      "publication_label": "yesterday",
+      "votes": 2,
+      "comments": null,
+      "visible_reply_minimum": 6,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "What if tension comes back after a breath?",
+      "reason": "Covered in existing relaxation and therapy progress pages, fewer visible replies.",
+      "decision": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/BabyBumpsandBeyondAu/comments/1yvcs0a/how_was_your_post_partum_journey_when_did_your/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-28T18:11:46Z",
+      "posted": "2026-12-28",
+      "publication_label": "today",
+      "votes": 2,
+      "comments": null,
+      "visible_reply_minimum": 10,
+      "last_visible_activity": "2026-12-28",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Public indexed extract. Dated submission score as indexed. Conservative minimum from visible dated replies, including possible follow-ups. Activity refers to latest observed dated block. No total inferred.",
+      "question": "How long does postpartum recovery take?",
+      "reason": "Existing general recovery guide. The jumping question names a specific unanswered activity.",
+      "decision": "skip"
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 2,
+      "updated": 3,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    }
+  },
+  "review_status": "No clinician review claimed. No draft diary published.",
+  "supporting_updated_urls": [
+    "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/",
+    "https://bestme.mobi/stylist_ai/blog/new-years-eve-outfit-wear-again/",
+    "https://bestme.mobi/stylist_ai/blog/choose-dress-hem-length/",
+    "https://bestme.mobi/stylist_ai/blog/match-eyeshadow-from-photo/",
+    "https://bestme.mobi/stylist_ai/blog/light-spring-makeup-colors/",
+    "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-pain-after-bowel-movement/",
+    "https://bestme.mobi/pelvic_gym/articles/running-and-pelvic-floor/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-heaviness-pressure/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-therapy-progress/"
+  ],
+  "publication_summary": {
+    "new": 3,
+    "updated": 7,
+    "stylist_ai": 5,
+    "pelvic_gym": 5,
+    "stylist_ai_unfilled": 0,
+    "pelvic_gym_unfilled": 0,
+    "supporting_link_updates": 10
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 62250258,
+    "git_object_bytes": 113136640,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 937749742,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "validation": {
+    "checked_layouts": 20,
+    "protected_files_unchanged": 199,
+    "publication_dates_preserved": 183,
+    "journal_validators": "passed for 61 Pelvic Gym pages and 139 Stylist AI pages",
+    "other_checks": [
+      [
+        "python3",
+        "_pelvic_gym/tools/validate.py"
+      ],
+      [
+        "python3",
+        "_growth/validate.py"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/analytics.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/analytics.js"
+      ],
+      [
+        "node",
+        "_pelvic_gym/tools/test-analytics.cjs"
+      ],
+      [
+        "node",
+        "_stylist_ai/test-analytics.cjs"
+      ],
+      [
+        "python3",
+        "_stylist_ai/test-city-guides.py"
+      ],
+      [
+        "python3",
+        "_stylist_ai/audit-city-editorials.py"
+      ],
+      [
+        "git",
+        "diff",
+        "--check"
+      ]
+    ],
+    "incoming_links": {
+      "choose-shoe-color-for-dress": [
+        "choose-handbag-color"
+      ],
+      "coat-over-backless-dress": [
+        "new-years-eve-outfit-wear-again"
+      ],
+      "wedding-guest-dress-color": [
+        "choose-dress-hem-length"
+      ],
+      "adapt-a-soft-glam-makeup-look": [
+        "match-eyeshadow-from-photo"
+      ],
+      "hate-your-color-season-palette": [
+        "light-spring-makeup-colors"
+      ],
+      "pelvic-floor-therapy-endometriosis": [
+        "painful-periods-pelvic-floor"
+      ],
+      "pelvic-floor-and-constipation": [
+        "pelvic-pain-after-bowel-movement"
+      ],
+      "leaking-when-jumping": [
+        "running-and-pelvic-floor"
+      ],
+      "pelvic-floor-exercises-after-hysterectomy": [
+        "pelvic-heaviness-pressure"
+      ],
+      "painful-sex-and-pelvic-floor": [
+        "pelvic-floor-therapy-progress"
+      ]
+    },
+    "visual_review": "Desktop and mobile illustration layouts, all ten mobile sections, badges, Smart App Banner metadata, FAQ controls, topic hubs, Pelvic Gym search and filters, and private historical charts passed.",
+    "build": "54 Pelvic Gym and 132 Stylist AI article records, including separate city collection."
+  },
+  "illustrations": {
+    "new": 3,
+    "method": "built-in image_gen",
+    "production_assets": [
+      {
+        "path": "stylist_ai/blog/assets/illustrations/coat-over-backless-dress-400.webp",
+        "bytes": 11930
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/coat-over-backless-dress-800.webp",
+        "bytes": 36548
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/coat-over-backless-dress.webp",
+        "bytes": 104202
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/adapt-a-soft-glam-makeup-look-400.webp",
+        "bytes": 16228
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/adapt-a-soft-glam-makeup-look-800.webp",
+        "bytes": 60948
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/adapt-a-soft-glam-makeup-look.webp",
+        "bytes": 158636
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/leaking-when-jumping-400.webp",
+        "bytes": 19034
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/leaking-when-jumping-800.webp",
+        "bytes": 64850
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/leaking-when-jumping.webp",
+        "bytes": 152780
+      }
+    ],
+    "master_location": "Outside publishing repository",
+    "prompt_record": "_growth/illustration-prompts/2026-12-28.json"
+  },
+  "prepared_at": "2026-12-28T18:19:29.158899+00:00"
+}

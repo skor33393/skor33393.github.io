@@ -5,7 +5,7 @@
   "description": "Dislike your seasonal color-analysis result? Keep your favorite aesthetic, test small changes, and adapt a suggested palette without replacing your wardrobe.",
   "category": "Personal style",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-28",
   "sortOrder": 3,
   "excerpt": "A useful palette should help you get dressed. It does not have to replace your taste.",
   "quickAnswer": "You do not have to adopt a color-season palette you dislike. Keep the aesthetic you enjoy and test individual suggestions only where they help. You can change a shade’s placement, amount or styling without changing your appearance to qualify for another season. A palette is a styling aid, not an obligation.",
@@ -24,6 +24,11 @@
       "id": "wearing-black",
       "title": "What if I want to wear black, whatever my season?",
       "html": "<p>You can keep black as the main color of your wardrobe. You do not have to add a flattering scarf, change your hair or earn a different season label first. If the outfit feels flat, identify the detail you want to change before replacing its color.</p><p>Try this small comparison with a black top and trousers you already wear. Keep the shoes and overall outline the same, then change one visible surface:</p><table><thead><tr><th>Version</th><th>One change to try</th><th>Question to answer</th></tr></thead><tbody><tr><td>Simple and smooth</td><td>Wear the original plain top with your usual trousers.</td><td>Do you already enjoy the uninterrupted look?</td></tr><tr><td>A textured layer</td><td>Add an open ribbed cardigan or another textured piece you own.</td><td>Does the extra detail feel useful, or just bulky?</td></tr><tr><td>A small change of finish</td><td>Keep the original clothes and compare a smooth bag with a woven or textured one.</td><td>Is an accessory enough to create the variation you wanted?</td></tr></tbody></table><p>You are choosing between outfits, not testing whether black has become a different seasonal color. Check the pieces in the light where you will wear them, including whether their slightly different blacks bother you. Matching every surface exactly is optional; keeping a difference you like is also a choice.</p><p>There is no need to buy all three versions. Photograph the combination you would repeat and describe it in ordinary terms, such as “black trousers, plain tee, ribbed cardigan.” If you later want one colored accessory, Stylist AI can supply palette ideas to compare. Keeping the entire outfit black is an equally usable outcome.</p>"
+    },
+    {
+      "id": "spring-in-black",
+      "title": "How can I keep a dark alternative style with a Spring palette?",
+      "html": "<p>Start with an outfit that already feels right. Picture a black mesh top over an opaque tank, wide black trousers, heavy boots and a silver chain. Keep the shape, the boots and the metal. Choose one color you’re curious about from the Spring palette, perhaps a clear coral.</p><ol><li><strong>At the edge.</strong> Tie a narrow coral ribbon to the bag. Look at the whole outfit in motion. Does that flash of color feel playful in a way you like?</li><li><strong>Through the fabric.</strong> Take the ribbon off and try a coral cuff under one mesh sleeve. You’ll see the color broken up by the black pattern.</li><li><strong>At the face.</strong> Return to black sleeves and try a coral lip with your usual dark liner around the eyes. Decide whether you still like the balance between eyes and mouth.</li></ol><p>If you only like the second version, look for other ways to show a little color through black. A printed lining inside a turned-back cuff can do it. If you prefer the original, wear it. Compare the looks in one light, since <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">a camera’s white balance can shift a color</a> between shots.</p>"
     },
     {
       "id": "makeup",
@@ -103,5 +108,5 @@
     "season-neutrals-do-not-suit-me",
     "build-a-wardrobe-color-palette"
   ],
-  "sourceCheckNote": "Earlier sources checked 2026-10-26. Feedback section materially revised December 15, 2026; Adobe photographic-color guidance checked. Original feedback matrix distinguishes color, coordination, silhouette and personal preference. Two ways to use a favorite accent and eye-area product guidance. Sources for this addition checked December 26, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-10-26. Feedback section materially revised December 15, 2026; Adobe photographic-color guidance checked. Original feedback matrix distinguishes color, coordination, silhouette and personal preference. Two ways to use a favorite accent and eye-area product guidance. Sources for this addition checked December 26, 2026. Added an alternative wardrobe example comparing the same Spring accent in three places. Sources for this addition checked December 28, 2026."
 }

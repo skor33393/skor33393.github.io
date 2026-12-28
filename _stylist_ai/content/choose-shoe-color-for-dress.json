@@ -5,7 +5,7 @@
   "description": "Choose dress shoes by comparing tonal color, a repeated neutral and a metallic. Includes a dusty-blue example, an outfit worksheet and a practical try-on plan.",
   "category": "Accessories",
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-28",
   "sourcesChecked": "2026-11-01",
   "sortOrder": -2,
   "excerpt": "Choose dress shoes by comparing tonal color, a repeated neutral and a metallic. Includes a dusty-blue example, an outfit worksheet and a practical try-on plan.",
@@ -20,6 +20,11 @@
       "id": "three-directions",
       "title": "Dusty blue dress: tonal, brown or silver?",
       "html": "<figure class=\"evidence-module\"><div><h3>Three starting points</h3><ul class=\"example-swatches\"><li><i style=\"--color:#7c99b6\" aria-hidden=\"true\"></i>Dusty blue: a related color</li><li><i style=\"--color:#654735\" aria-hidden=\"true\"></i>Chocolate: a darker neutral</li><li><i style=\"--color:#c7cbd0\" aria-hidden=\"true\"></i>Silver: a reflective accent</li></ul></div><figcaption>Original styling options for a dusty-blue dress. These are alternatives to try, not a required matching formula.</figcaption></figure><h3>Tonal blue</h3><p>A blue shoe near the dress color can make the outfit feel connected. It need not be identical: compare a slightly darker blue as well. A nearly matching pair in a visibly different tone may bother you more than an intentional contrast, so check the real items together.</p><h3>Chocolate brown</h3><p>Brown creates a deeper accent in this example. Try it with a brown bag you already own, then without the matching bag. Decide whether you enjoy the repeated color or prefer the shoes as the only brown detail. Keep the shoe finish in mind: polished leather and matte suede can give the same color a different mood.</p><h3>Metallic silver</h3><p>Silver adds a reflective detail. A small silver earring can echo it, but you do not have to replace every other metal in the outfit. Compare how much of the shoe is visible below the hem. A narrow glimpse and a fully visible shoe make different contributions.</p>"
+    },
+    {
+      "id": "garden-party",
+      "title": "Are my shoes too dark for a garden wedding?",
+      "html": "<p>Try changing how much of the shoe you see before you change the color. Imagine a pale green dress printed with small inky leaves and coral flowers. The black platform loafers you love take up almost as much attention as the print.</p><table><thead><tr><th>Keep the dress on</th><th>What to look for</th></tr></thead><tbody><tr><td>Start with the black loafers.</td><td>Cover the shoes in the mirror with your hand, then uncover them. Is the interruption at the ankle what bothers you?</td></tr><tr><td>Try a black flat with a lower front.</td><td>If this works, keep the dark color. The smaller shape may be all you wanted.</td></tr><tr><td>Compare a similar flat in light tan.</td><td>If you like the softer break at the ankle, try that pair with the bag you already have.</td></tr></tbody></table><p>Leave the bag until last. A small coral bag could bring out the flowers. Hold a folded top in a similar color at your hip to see the effect first. If the bag and shoes both pull your eye away from the dress, put the quieter bag back.</p><p>Check whether the ceremony is on grass or a terrace before settling on a heel. If you need to order another pair, check the shop’s <a href=\"https://consumer.ftc.gov/articles/online-shopping\">return terms and costs</a> first.</p>"
     },
     {
       "id": "other-dresses",
@@ -69,6 +74,10 @@
     {
       "title": "Guy’s and St Thomas’ NHS Foundation Trust: Choosing shoes to reduce foot pain",
       "url": "https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain"
+    },
+    {
+      "title": "FTC guide to online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
     }
   ],
   "related": [
@@ -86,5 +95,5 @@
     "height": 800,
     "alt": "A dusty-blue dress with three low-heeled slingback options in blue, chocolate brown and metallic silver."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-01. Graduation section added December 14, 2026; Guy’s and St Thomas’ shoe-fitting guidance checked. Original ceremony checklist; no universal dress code or footwear-performance claim."
+  "sourceCheckNote": "Earlier sources checked 2026-11-01. Graduation section added December 14, 2026; Guy’s and St Thomas’ shoe-fitting guidance checked. Original ceremony checklist; no universal dress code or footwear-performance claim. Added a shoe shape and color comparison for a garden wedding. Sources for this addition checked December 28, 2026."
 }

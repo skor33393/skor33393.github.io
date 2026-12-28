@@ -1,0 +1,76 @@
+{
+  "slug": "adapt-a-soft-glam-makeup-look",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "sourcesChecked": "2026-12-28",
+  "title": "How do I adapt a soft glam makeup look from a photo?",
+  "seoTitle": "Soft Glam Makeup From a Photo With Two Changes | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "how to recreate soft glam makeup from a photo",
+  "description": "Try a champagne lid and a brown lip with your usual makeup. Compare four versions of the same soft glam look before you buy a new lipstick or eyeshadow.",
+  "excerpt": "The rose lip caught your eye, but you’d wear brown. Can you change it and still keep the soft, rosy feel of the photo?",
+  "quickAnswer": "Pick one detail you want to keep, such as the soft edge of the blush. Start with the closest shades you own. Change the lip first, then add a little shimmer to the lid. Compare each version at conversation distance so you can see when the look starts to feel different.",
+  "sections": [
+    {
+      "id": "two-changes",
+      "title": "What changed between these two faces?",
+      "html": "<p>Cover the mouths in the illustration. Look at the center of each eyelid. The right portrait has a small patch of champagne light over the brown shadow. The outer edge stays soft. Now cover the eyes. The lip on the right is a warmer cinnamon brown. It still has a soft shine.</p><p>Those changes are easier to see separately. If you looked at the right portrait first, you might have decided you needed a warmer foundation or a different blush. Try leaving both alone until you’ve seen what the new lip does.</p>"
+    },
+    {
+      "id": "four-versions",
+      "title": "Which change actually earns a place in your routine?",
+      "html": "<p>Set out one familiar neutral eye shadow, one eye-safe shimmer and two lip colors. Keep the same cheek color and lighting for all four looks. You can do this over two mornings.</p><table><thead><tr><th>Eyes</th><th>Rose lip</th><th>Brown lip</th></tr></thead><tbody><tr><td>Matte taupe</td><td>Start here. Name the detail you want to keep, such as the soft pink cheek.</td><td>Change just the lip. Does your eye go to the mouth first now?</td></tr><tr><td>Taupe with a champagne highlight</td><td>Return to rose. Add a small gleam in the middle of each lid. Check with eyes open.</td><td>Try both changes together. Look away, then glance back at the whole face. Where do you look first?</td></tr></tbody></table><p>Use your own products and clean hands. The <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">FDA’s eye cosmetic guidance</a> explains why a cosmetic made for the lips may be unsuitable near the eyes. Use a shimmer labeled for eye use.</p>"
+    },
+    {
+      "id": "balance",
+      "title": "What if the brown lip takes over?",
+      "html": "<p>Try one light pass of the same lipstick and soften the outline. If that brings the cheeks back into focus, you’ve found a way to wear the color you already own. If you still miss the rose, try a pinkish brown instead of going straight to a darker shade.</p><p>For the opposite problem, imagine the lip looks right but the eyes seem too shiny. Keep the lip. On your next try, put the shimmer on a smaller patch. Look straight ahead, then turn toward a window. Decide how much of that glint you want to see when you move.</p>"
+    },
+    {
+      "id": "shopping",
+      "title": "How can I tell what’s missing from my makeup bag?",
+      "html": "<p>Finish this sentence before searching for a product. “The closest thing I have is ___, and I want the same ___ with a little more ___.” For example, “My rose lipstick has the right depth and shine. I want a little more brown.” That gives you something specific to compare at a counter.</p><p>A phone photo can make a shade look warmer or cooler. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how white balance affects a picture</a>. Use the photo to locate the brightest spot and the darkest edge. Use your own mirror to choose the colors.</p><p>If you like the brown lip with matte eyes best, you can skip the shimmer purchase. For a closer look at one part of the eye, see <a href=\"/stylist_ai/blog/match-eyeshadow-from-photo/\">how to break down a burgundy eye look</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need the exact products in the picture?",
+      "answer": "Start with similar colors and finishes you already own. Change one thing you can name before looking for a specific product."
+    },
+    {
+      "question": "Can I use a cool shimmer?",
+      "answer": "Try a pale pearl instead of champagne and keep the same lipstick. Look for a similar amount of reflection when you turn."
+    },
+    {
+      "question": "Which look works for an evening event?",
+      "answer": "Try your two favorites under a lamp similar to the lighting at the venue. Check them with the neckline and earrings you plan to wear."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eye cosmetic safety – FDA",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+    },
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The portraits illustrate color and finish choices. They show no specific products.",
+  "related": [
+    "choose-lipstick-color",
+    "one-and-done-eyeshadow"
+  ],
+  "ctaTitle": "Find two lip colors to compare.",
+  "ctaText": "Install Stylist AI on iPhone to explore your palette. Pick a rose and a brown that look about equally deep, then try the closest shades in your makeup bag with the same eye look.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/adapt-a-soft-glam-makeup-look.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Two portraits compare a matte taupe lid and rose lipstick with champagne lid shimmer and a warmer cinnamon lip."
+  }
+}

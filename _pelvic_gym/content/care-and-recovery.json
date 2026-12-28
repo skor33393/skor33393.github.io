@@ -427,6 +427,11 @@
         "html": "<p>Follow the team’s instructions for your operation. Unless they’ve given you different limits, recovery usually includes both rest and short walks. The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS recovery guide</a> describes early walking and avoiding heavy lifting. The <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG abdominal hysterectomy guide</a> explains how getting moving helps reduce the risk of blood clots.</p><p>Imagine the first morning at home. There are three separate decisions.</p><ul><li><strong>Breakfast.</strong> If you’re cleared to walk and feel steady, a short trip to the table can be part of getting moving.</li><li><strong>Clearing up.</strong> Reaching the kitchen doesn’t mean you need to stand there doing dishes. Leave the heavy pot for someone else.</li><li><strong>Rest.</strong> Take a break. If the discharge sheet is unclear, ask “What counts as a short walk for me, and what should make me stop and call?”</li></ul><p>Keep the plan for restarting pelvic floor exercises separate. Contact the team urgently for increasing abdominal pain, fever or a painful swollen leg. <strong>Get emergency help for chest pain, breathlessness, coughing up blood or severe abdominal pain.</strong> See the <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG warning signs</a> and <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes\">NIDDK guidance on severe abdominal pain and retention</a>.</p>"
       },
       {
+        "id": "home-stairs",
+        "title": "Can I climb stairs after a laparoscopic hysterectomy?",
+        "html": "<p><a href=\"https://www.uhsussex.nhs.uk/resources/laparoscopic-hysterectomy/\">University Hospitals Sussex’s laparoscopic hysterectomy guidance</a> says patients can generally manage stairs on returning home. Check your own discharge instructions first. Additional procedures, complications or specific restrictions can change what your surgeon advises.</p><p>Suppose the bedroom is upstairs and the only bathroom is downstairs. Before discharge, tell the team how many steps there are and whether you have a rail. Ask, “Can I manage that flight when I get home? Could someone watch me try steps here before I leave?” If you’re already home and feel unsteady, get help and check with the team before trying the stairs alone.</p><p>Arrange for someone else to carry the laundry or overnight bag. <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS recovery advice</a> covers avoiding heavy lifting while you heal. Ask separately when you can resume your exercise routine. Getting to the bedroom does not establish readiness for a stair workout or a pelvic floor training session.</p>"
+      },
+      {
         "id": "daily-life",
         "title": "Plan daily activity separately from exercise repetitions",
         "html": "<p>The <a href=\"https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/\">NHS</a> encourages early short walks as part of postoperative care while emphasizing the time needed for tissue healing. “I can do my pelvic floor practice” does not answer whether you can lift a full laundry basket, resume your gym class or return to a physical job.</p><p>Make a practical list of the jobs waiting at home. Include pet care, shopping, changing bedding and anything involving children. Ask which tasks need help and for how long. Agree a way to increase activity and a review point, rather than treating one good morning as clearance for everything.</p><p>Ask about constipation management as well. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/\">RCOG's abdominal hysterectomy guide</a> discusses keeping stools easy to pass and the possible need for laxatives. Follow the medication advice you were given; do not strain to finish a bowel movement.</p><p>If the first bowel movement is proving difficult, review <a href=\"/pelvic_gym/articles/pelvic-floor-and-constipation/#after-surgery\">the warning signs and what to tell your surgical team</a>.</p>"
@@ -502,6 +507,10 @@
       {
         "title": "Pelvic pain – NHS",
         "url": "https://www.nhs.uk/symptoms/pelvic-pain/"
+      },
+      {
+        "title": "Laparoscopic hysterectomy – University Hospitals Sussex",
+        "url": "https://www.uhsussex.nhs.uk/resources/laparoscopic-hysterectomy/"
       }
     ],
     "related": [
@@ -512,8 +521,8 @@
     "cta": "assessment",
     "keyword": "pelvic floor exercises after hysterectomy",
     "researchNote": "Sources checked 2026-10-24. Postoperative guidance prioritizes individual surgery, catheter/pack removal, normal urination and separation of contractions from internal devices or heavy activity.",
-    "dateModified": "2026-12-27",
-    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026. Added an assessment pathway for frequent urination after surgery. Sources for this addition checked December 22, 2026. Added an out-of-hours example for new pain following constipation. Sources for this addition checked December 24, 2026. Aftercare in the first week and warning signs after surgery. Sources for this addition checked December 27, 2026."
+    "dateModified": "2026-12-28",
+    "sourceCheckNote": "Earlier sources checked 2026-10-24. The follow-up questions address differing activity instructions. Sources for this addition checked December 17, 2026. The next-day example illustrates how to describe a change in recovery. Sources for this addition checked December 18, 2026. Added a phased return-to-work example. Sources for this addition checked December 20, 2026. Added a holiday discharge plan for home support and out-of-hours care. Sources for this addition checked December 21, 2026. Added an assessment pathway for frequent urination after surgery. Sources for this addition checked December 22, 2026. Added an out-of-hours example for new pain following constipation. Sources for this addition checked December 24, 2026. Aftercare in the first week and warning signs after surgery. Sources for this addition checked December 27, 2026. Added a discharge planning example for stairs at home after laparoscopy. Sources for this addition checked December 28, 2026."
   },
   {
     "slug": "pelvic-organ-prolapse-exercise",
@@ -682,6 +691,11 @@
         "html": "<p>With vaginismus, muscles tighten involuntarily around attempted vaginal insertion. It can happen with penetration, a tampon or an examination, and it is not something a person chooses. The <a href=\"https://www.nhs.uk/conditions/vaginismus/\">NHS explains this automatic response</a> and describes specialist treatment that may combine education, relaxation and other approaches.</p><p>A description that sounds familiar is not a diagnosis. Pain at the vulva can also occur without an obvious visible change; the <a href=\"https://www.nhs.uk/conditions/vulvodynia/\">NHS vulvodynia guide</a> explains why persistent or recurring vulval pain needs assessment. You should not have to see a lesion or swelling before asking for care.</p><p>Our <a href=\"/pelvic_gym/articles/tight-vs-weak-pelvic-floor/\">tight-versus-weak guide</a> explains why squeezing harder is not an appropriate default response to pain. The useful question is what treatment fits the findings.</p>"
       },
       {
+        "id": "vaginismus-time",
+        "title": "How long does vaginismus treatment take to help?",
+        "html": "<p><a href=\"https://my.clevelandclinic.org/health/diseases/15723-vaginismus\">Cleveland Clinic</a> says a person may notice improvement over several weeks to months. That’s a broad estimate for noticing a change. It cannot predict when a particular activity will feel comfortable for you.</p><p>Pick a goal that matters to you. If a medical exam is worrying you, an early goal could be explaining what feels safe and agreeing with the clinician on a signal to pause. At the next visit, discuss whether you felt able to use that signal, what still hurt and how you felt afterward. You can measure progress without testing penetration at home.</p><p>The <a href=\"https://www.nhs.uk/conditions/vaginismus/\">NHS describes treatment guided by specialists</a>, which may include relaxation techniques, psychosexual therapy and gradual practice. Ask, “When should we review this plan, and what should I do if an exercise hurts?” Stop painful practice and contact your clinician if symptoms worsen or the plan isn’t helping. Don’t increase repetitions to meet a deadline.</p>"
+      },
+      {
         "id": "changed-pain",
         "title": "What if the pain after sex is much worse than my usual endometriosis pain?",
         "html": "<p><strong>Seek emergency care now for severe or worsening pelvic pain</strong>, including pain that hurts when you move or touch the area. Other emergency signs with pelvic pain include feeling faint or dizzy, shoulder-tip pain, difficulty breathing, heavy vaginal bleeding or sudden confusion. Don’t drive yourself. See the <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain emergency guidance</a>.</p><p><a href=\"https://www.nhs.uk/conditions/endometriosis/\">Endometriosis can cause pain during or after sex</a>. A previous diagnosis can’t identify the cause of a new, much more intense episode. If the severe pain has eased, seek prompt medical advice about the change instead of waiting for a routine therapy visit. Pelvic pain with possible pregnancy, fever or shivering, unusual vaginal bleeding or discharge, or trouble peeing needs urgent assessment.</p><p>When you call, lead with what is different. “The pain started after sex and was much stronger than anything I usually get. It began at about eight. Right now it feels like this…” Say whether you might be pregnant and whether you have bleeding or feel faint. Get help first, even if you can’t recall the exact time.</p><p>Stop painful activity. A stretch or a set of contractions cannot rule out an urgent cause. Ask about resuming your routine after medical assessment.</p>"
@@ -781,6 +795,10 @@
       {
         "title": "Endometriosis – NHS",
         "url": "https://www.nhs.uk/conditions/endometriosis/"
+      },
+      {
+        "title": "Symptoms and treatment of vaginismus – Cleveland Clinic",
+        "url": "https://my.clevelandclinic.org/health/diseases/15723-vaginismus"
       }
     ],
     "related": [
@@ -791,9 +809,9 @@
     "cta": "assessment",
     "keyword": "painful sex and pelvic floor",
     "researchNote": "Sources checked 2026-10-24. Pain and care-navigation intent; no self-diagnosis, forced penetration, generalized strengthening or claim that all pain is muscular.",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-28",
     "datePublished": "2026-10-24",
-    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. The new Burning at the vaginal entrance: what to explain section was checked against its linked clinical sources October 28, 2026. The Delayed pain after sexual activity section was checked against its linked sources on November 1, 2026. The What if pain has changed your interest in sex or dating? section was checked against its linked sources on November 4, 2026. The Does relief from acupuncture for another condition mean it will help painful penetration? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The When can intimacy resume after a prolapse repair? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. Added urgent care guidance for a change in pain after sex. Sources for this addition checked December 23, 2026."
+    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. The new Burning at the vaginal entrance: what to explain section was checked against its linked clinical sources October 28, 2026. The Delayed pain after sexual activity section was checked against its linked sources on November 1, 2026. The What if pain has changed your interest in sex or dating? section was checked against its linked sources on November 4, 2026. The Does relief from acupuncture for another condition mean it will help painful penetration? section was checked against its linked sources on November 8, 2026; the worked resource is editorial guidance. The When can intimacy resume after a prolapse repair? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. Added urgent care guidance for a change in pain after sex. Sources for this addition checked December 23, 2026. Added a treatment timeline and patient-led review questions for vaginismus. Sources for this addition checked December 28, 2026."
   },
   {
     "slug": "kegel-weights-and-trainers",

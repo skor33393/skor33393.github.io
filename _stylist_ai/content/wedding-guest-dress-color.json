@@ -5,7 +5,7 @@
   "description": "Decide whether a pale dress fits the invitation, keep the silhouette you love and compare clearer color alternatives without buying a whole new look.",
   "category": "Wardrobe & shopping",
   "datePublished": "2026-11-04",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-28",
   "sourcesChecked": "2026-11-04",
   "sortOrder": -10,
   "excerpt": "Decide whether a pale dress fits the invitation, keep the silhouette you love and compare clearer color alternatives without buying a whole new look.",
@@ -25,6 +25,11 @@
       "id": "new-years-eve",
       "title": "What about a New Year’s Eve cocktail reception without sequins?",
       "html": "<p>A December 31 invitation can specify cocktail attire with no holiday theme at all. For a reception-only invitation, read the directions for that event. <a href=\"https://emilypost.com/advice/wedding-guest-attire\">Emily Post points to the invitation, timing and local custom</a> when judging formality. The date alone doesn’t oblige you to wear glitter, velvet or festive colors.</p><p>Try one of these combinations if you want the outfit to feel special without sparkle.</p><ul><li><strong>Color as the detail.</strong> Try a deep raspberry cocktail dress with a smooth finish, dark shoes and a simple bag. If you like the shape but want a quieter color, try the same idea in ink blue.</li><li><strong>Shape as the detail.</strong> Try a dressy pantsuit with a draped top in a neighboring color, such as aubergine under plum. Check the couple’s guidance if you’re unsure about separates.</li></ul><p>Try the outfit under a dining-room light and sit down with the jacket or wrap you expect to keep on. If the part you liked disappears under that layer, bring the color up to the neckline or change the layer. Keep the shoes and bag fixed while you choose between colors. The <a href=\"/stylist_ai/blog/choose-shoe-color-for-dress/\">shoe guide</a> can help if that last detail is still open.</p>"
+    },
+    {
+      "id": "formal-sparkle",
+      "title": "Do I need sequins for a formal New Year’s Eve wedding?",
+      "html": "<p>Suppose the hosts ask for a floor-length dress and suggest a little New Year’s sparkle. You have a plain midnight-blue halter gown and a shorter dress covered in crystals. The halter meets the length request. A drop earring or beaded bag can supply the glint.</p><p><a href=\"https://emilypost.com/advice/black-tie-dress-code\">Emily Post’s guide to creative black tie</a> describes room for color, texture and accessories while keeping the outfit formal. If the invitation simply says formal, check the couple’s own guidance before assuming a particular hem length.</p><p><strong>What if both dresses reach the floor?</strong> Put on the shoes and wrap you plan to wear. Sit at a table and reach across it. Try the bag strap against the beading, then check the halter fastening under the wrap. If one dress needs constant adjustment and the other feels easy, choose the easier one. If both work, decide whether you’d rather see sparkle across the dress or just around your face.</p>"
     },
     {
       "id": "two-decisions",
@@ -89,6 +94,10 @@
     {
       "title": "Adobe: White balance and photographic color",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Black tie dress code – Emily Post",
+      "url": "https://emilypost.com/advice/black-tie-dress-code"
     }
   ],
   "related": [
@@ -106,5 +115,5 @@
     "height": 800,
     "alt": "Rose, medium blue and plum full-skirt midi dresses on a rack, showing three color alternatives with the same basic silhouette."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-11-04. The playful-theme section was checked against Emily Post’s wedding-guest guidance on December 12, 2026. The example theme and clarification message are original editorial resources; earlier source-check dates remain applicable. The New Year’s Eve examples illustrate a reception with a stated cocktail dress code. Sources for this addition checked December 16, 2026. The evening outfit comparison is an original example. Sources for this addition checked December 18, 2026. Added a last-minute winter ceremony and reception example. Sources for this addition checked December 20, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-11-04. The playful-theme section was checked against Emily Post’s wedding-guest guidance on December 12, 2026. The example theme and clarification message are original editorial resources; earlier source-check dates remain applicable. The New Year’s Eve examples illustrate a reception with a stated cocktail dress code. Sources for this addition checked December 16, 2026. The evening outfit comparison is an original example. Sources for this addition checked December 18, 2026. Added a last-minute winter ceremony and reception example. Sources for this addition checked December 20, 2026. Added a comparison of dress length and optional embellishment for a formal celebration. Sources for this addition checked December 28, 2026."
 }

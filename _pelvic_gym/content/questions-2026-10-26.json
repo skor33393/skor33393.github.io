@@ -6,7 +6,7 @@
     "description": "Learn how pelvic floor therapy may fit into endometriosis care, why more Kegels may not help, and what to ask before starting a home exercise routine.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-28",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Understand the role of pelvic health physiotherapy, its limits, and the questions that make a home plan more useful.",
     "quickAnswer": "Pelvic health physiotherapy may help address muscle tension and movement-related problems that accompany endometriosis pain. It does not remove endometriosis or replace assessment and treatment by your medical team. The appropriate plan may focus on relaxation and coordination rather than strengthening. Do not assume that pelvic pain means you need more Kegels.",
@@ -45,6 +45,11 @@
         "id": "activity-flares",
         "title": "Does pain after a workout mean my endometriosis is progressing?",
         "html": "<p>A flare alone can’t tell you whether the disease has progressed. <a href=\"https://mft.nhs.uk/app/uploads/sites/4/2024/04/SMPIL-24-002-Understanding-severe-complex-endo.pdf\">Manchester University NHS Foundation Trust explains</a> why symptoms and the extent of endometriosis don’t always match. Pause the activity that hurts. <strong>Seek emergency care for severe or worsening pelvic pain, pain with movement or touch, faintness or heavy bleeding with pelvic pain.</strong> Check <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">other urgent symptoms</a> before deciding to wait.</p><p>If symptoms keep returning or disrupt daily life, <a href=\"https://www.nhs.uk/conditions/endometriosis/\">arrange a medical review</a>. Think of two recent days you can describe without repeating the painful movement to test it.</p><ul><li>“Last week I walked to the store and felt comfortable for the rest of the evening.”</li><li>“After my longer class, the familiar ache started that evening. I had to cancel my plans and it was still there at breakfast.”</li></ul><p>Tell your clinician what changed in the class, when you recovered and whether the pain felt different from your usual pattern. Ask what needs investigating and whether a shorter session or planned breaks would be appropriate after assessment. <a href=\"https://www.cuh.nhs.uk/patient-information/pacing-for-pain-management/\">This pacing guide</a> explains how to plan activity and rest. Avoid adding strengthening exercises to try to settle a flare.</p>"
+      },
+      {
+        "id": "pain-despite-treatment",
+        "title": "What can I do at home if hormonal treatment hasn’t controlled the pain?",
+        "html": "<p><strong>Check first whether the pain needs urgent care.</strong> Seek emergency help for severe or worsening pelvic pain, pain on movement or touch, or pelvic pain with faintness, breathing difficulty or heavy vaginal bleeding. Get urgent medical advice for pelvic pain with fever, difficulty peeing or a possible pregnancy. See the <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS guide to pelvic pain</a>.</p><p>For a familiar flare without warning signs, follow the plan your clinician gave you. If it feels comfortable, try a warm bath or resting on your side with a pillow between your knees. The <a href=\"https://bwc.nhs.uk/news/endometriosis-selfcare-tips-from-our-clinical-endometriosis-specialists-8089/\">endometriosis team at Birmingham Women’s and Children’s</a> describes these comfort measures. Leave out any exercise that makes the pain worse.</p><p><a href=\"https://www.nhs.uk/conditions/endometriosis/\">Hormonal treatment can ease endometriosis pain</a>, but there’s no current cure. Ask for a treatment review if symptoms still interfere with your day. You can make that request while you wait for physiotherapy.</p><p>Try describing the part that changed and the part that didn’t. “The bleeding has eased. I still have to leave work because of pelvic pain. What should I do during the next flare, and should we review treatment or arrange a specialist referral?”</p>"
       },
       {
         "id": "home-plan",
@@ -121,6 +126,10 @@
       {
         "title": "Pacing for pain management – Cambridge University Hospitals",
         "url": "https://www.cuh.nhs.uk/patient-information/pacing-for-pain-management/"
+      },
+      {
+        "title": "Self-care during endometriosis flares – Birmingham Women’s and Children’s NHS Foundation Trust",
+        "url": "https://bwc.nhs.uk/news/endometriosis-selfcare-tips-from-our-clinical-endometriosis-specialists-8089/"
       }
     ],
     "related": [
@@ -130,6 +139,6 @@
     ],
     "cta": "assessment",
     "keyword": "pelvic floor therapy endometriosis",
-    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026. Added a touch-free option and language for setting boundaries. Sources for this addition checked December 21, 2026. Symptoms, disease extent, medical review and activity pacing. Sources for this addition checked December 25, 2026."
+    "sourceCheckNote": "Existing sources retain their previously recorded check dates. The How should work and pelvic therapy be planned around a laparoscopy? section was checked against its linked sources on November 3, 2026. An example shows how to describe changes over a menstrual cycle. Sources for this addition checked December 17, 2026. Added a touch-free option and language for setting boundaries. Sources for this addition checked December 21, 2026. Symptoms, disease extent, medical review and activity pacing. Sources for this addition checked December 25, 2026. Added a home comfort and treatment review example. Sources for this addition checked December 28, 2026."
   }
 ]
