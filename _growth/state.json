@@ -52,7 +52,7 @@
     "2026-12-26-2200": "completed",
     "2026-12-27-2200": "completed",
     "2026-12-28-2200": "completed",
-    "2026-12-29-2200": "deployment_pending"
+    "2026-12-29-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1518,6 +1518,41 @@
         "run_id": "2026-12-28-2200",
         "status": "update",
         "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yw0ovf/which_dress_gives_more_new_years/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/new-years-eve-outfit-wear-again/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yvsvtv/which_dress_should_i_wear_on_new_years_eve/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/red-or-burgundy-dress/",
+        "run_id": "2026-12-29-2200",
+        "status": "new",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/makeuptips/comments/1yvvfqq/updated_look_any_better/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/HairStyleAdvice/comments/1yv75eh/which_hair_colour_looks_best/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/blonde-or-black-hair/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yw5lo9/how_to_stay_looking_cute_when_performing_multiple/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/makeup-touch-ups-between-shows/",
+        "run_id": "2026-12-29-2200",
+        "status": "new",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2738,6 +2773,41 @@
         "run_id": "2026-12-28-2200",
         "status": "update",
         "verified_at": "2026-12-28T18:23:57.608882+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/NewParents/comments/1yrmrc6/csection_recovery/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-c-section/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Endo/comments/1yul4do/before_you_were_diagnosed_with_endo_what_were_you/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1ywcc6z/pain_from_ovulation_until_my_period_every_cycle/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pain-after-ovulation-until-period/",
+        "run_id": "2026-12-29-2200",
+        "status": "new",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yw1zra/post_op_recovery/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/BabyBumps/comments/1yw6lbn/3rd_trimester_discomfort/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-pain-walking-pregnancy/",
+        "run_id": "2026-12-29-2200",
+        "status": "update",
+        "verified_at": "2026-12-29T18:55:58.612909+00:00"
       }
     ]
   },
