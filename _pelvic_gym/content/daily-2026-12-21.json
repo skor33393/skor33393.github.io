@@ -7,7 +7,7 @@
     "category": "Life stages",
     "keyword": "pelvic pain when walking during pregnancy",
     "datePublished": "2026-12-21",
-    "dateModified": "2026-12-26",
+    "dateModified": "2026-12-29",
     "sourcesChecked": "2026-12-21",
     "excerpt": "Severe or worsening pelvic pain needs emergency care. If getting around has become difficult, tell your maternity team how your movement has changed.",
     "quickAnswer": "Seek emergency help now for severe or worsening pelvic pain, faintness or heavy bleeding. For other new pelvic pain in pregnancy, contact your maternity team promptly. Walking pain can come from the joints around the pelvis, but you need an assessment to find the cause. Stop the painful activity and leave exercises until you have advice.",
@@ -36,6 +36,11 @@
         "id": "after-training",
         "title": "What if the pain starts after exercise and my therapy visit is weeks away?",
         "html": "<p>Stop the activity and get urgent medical advice for pelvic pain in pregnancy. At 20 weeks or more, contact your midwife or maternity unit. <strong>Get emergency help for severe or worsening pain, pain that hurts with movement or touch, faintness or heavy bleeding.</strong> The <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guide</a> sets out when to seek urgent or emergency care. Seek medical advice now, even if you already have a physiotherapy appointment booked.</p><p>Describe the activity and what happened afterward separately. For example, “I’m 27 weeks pregnant. The class included high steps. I could finish the class, but afterward I struggled to walk to the car. The pain is across the front of my pelvis and this is how it feels now.” Tell the team about any bleeding, fluid loss, fever or change in how you feel.</p><p>You don’t need to repeat a step or a stretch for the call. If your team identifies pelvic girdle pain, ask whether to change tasks that put your weight on one leg, such as climbing stairs. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-girdle-pain-and-pregnancy/\">RCOG guidance</a> describes common triggers and how a physiotherapist can help you adjust movement. Follow your maternity team’s advice before resuming exercise. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS pregnancy exercise guide</a> also advises avoiding activities with a risk of falling.</p>"
+      },
+      {
+        "id": "household-tasks",
+        "title": "How can I get things done when standing to cook or clean hurts?",
+        "html": "<p>Get urgent medical advice about pelvic pain in pregnancy. At 20 weeks or later, contact your maternity unit or midwife. Get emergency help for severe or worsening pelvic pain, pain that hurts with movement or touch, faintness or heavy bleeding. See the <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS emergency signs</a>.</p><p>If you’ve been assessed for pelvic girdle pain and your team has advised you to adapt daily tasks, start with the part of the job you find difficult. The <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-girdle-pain-and-pregnancy/\">Royal College of Obstetricians and Gynaecologists</a> recommends avoiding prolonged positions and heavy loads. <a href=\"https://www.cuh.nhs.uk/patient-information/pelvic-girdle-pain-pgp-in-pregnancy/\">Cambridge University Hospitals</a> gives examples of breaking up housework.</p><table><thead><tr><th>Task</th><th>One way to change it</th></tr></thead><tbody><tr><td>Preparing a meal</td><td>Try a short stretch of seated prep at the table if comfortable. Change positions before a long spell in the same chair.</td></tr><tr><td>Doing laundry</td><td>Fold a few light items at a comfortable height. Ask someone else to lift and carry the full basket.</td></tr><tr><td>Cleaning floors</td><td>If vacuuming brings on pain, leave it to someone else. If a short spell is comfortable, split the rooms across different days.</td></tr></tbody></table><p>If even brief tasks are difficult, tell your maternity team what has become hard to do. Ask what support you can get at home and whether a physiotherapy referral would help. Stop activities that increase the pain.</p>"
       },
       {
         "id": "turning-in-bed",
@@ -99,6 +104,10 @@
       {
         "title": "Stomach pain in pregnancy - NHS",
         "url": "https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/"
+      },
+      {
+        "title": "Pelvic girdle pain in pregnancy – Cambridge University Hospitals",
+        "url": "https://www.cuh.nhs.uk/patient-information/pelvic-girdle-pain-pgp-in-pregnancy/"
       }
     ],
     "related": [
@@ -114,6 +123,6 @@
       "alt": "A pregnant woman sits on a bench by the front door, calling for advice with her walking shoes beside her."
     },
     "researchNote": "A practical call example and changes to discuss after clinical assessment. No diagnosis or independent review claimed.",
-    "sourceCheckNote": "Earlier sources checked 2026-12-21. Added a post-activity example for readers awaiting therapy. Sources for this addition checked December 24, 2026. Assessment of pregnancy pain with turning, symptom escalation and supported positioning. Sources for this addition checked December 26, 2026."
+    "sourceCheckNote": "Earlier sources checked 2026-12-21. Added a post-activity example for readers awaiting therapy. Sources for this addition checked December 24, 2026. Assessment of pregnancy pain with turning, symptom escalation and supported positioning. Sources for this addition checked December 26, 2026. Added practical changes to household tasks after assessment. Sources for this addition checked December 29, 2026."
   }
 ]

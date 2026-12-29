@@ -202,7 +202,7 @@
     "description": "Learn why painful periods should not automatically be blamed on a tight pelvic floor, when to seek care and how to discuss symptoms with your clinician.",
     "category": "Bladder & symptoms",
     "datePublished": "2026-10-26",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-29",
     "sourcesChecked": "2026-10-26",
     "excerpt": "Pelvic floor care may be one part of a plan, but severe period pain needs its own explanation.",
     "quickAnswer": "Painful periods and pelvic floor tension can coexist, but cramps alone do not prove a tight pelvic floor. Seek medical advice if pain disrupts daily life or changes. A pelvic health assessment may help identify muscle-related symptoms alongside evaluation of menstrual pain; stronger Kegels are not the default treatment.",
@@ -246,6 +246,11 @@
         "id": "scan-options",
         "title": "Can I get help for severe cramps if I can’t tolerate a vaginal scan?",
         "html": "<p>Yes. Tell the clinician how the pain affects your life and what kind of examination you can manage. When investigating possible endometriosis, an ultrasound may be performed over the lower abdomen or internally through the vagina. Ask what an abdominal scan could show in your situation. <a href=\"https://www.nhs.uk/conditions/endometriosis/\">NHS endometriosis guidance</a> describes the tests a clinician may discuss.</p><p>Try this when booking. “I miss work because of the cramps. I don’t consent to an internal scan. Can we start with an abdominal ultrasound? What will we do if it doesn’t explain the pain?”</p><p>Ask the imaging service to confirm the route and preparation before the appointment. An external pelvic scan may require a full bladder, as in <a href=\"https://www.cuh.nhs.uk/patient-information/ultrasound-scan-of-the-pelvis-gynaecological/\">these hospital instructions</a>. Follow the instructions from your own service. You can ask questions and decline a proposed examination. See the <a href=\"https://www.nhs.uk/conditions/consent-to-treatment/\">NHS guide to consent</a>.</p><p><strong>Get emergency care now for severe or worsening pelvic pain, pain with movement or touch, or pelvic pain with faintness or heavy bleeding.</strong> If none of these signs apply but your period pain is worse than usual and pain relief hasn’t helped, get urgent medical advice. See <a href=\"https://www.nhs.uk/symptoms/period-pain/\">period pain guidance</a> and <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">pelvic pain warning signs</a>.</p>"
+      },
+      {
+        "id": "another-explanation",
+        "title": "What if I was told it was a bowel problem but the cramps keep returning?",
+        "html": "<p>Give the clinician two pieces of information. Explain what improved with the first treatment and what still happens around your period. You can do this even if you don’t know whether the symptoms are connected.</p><p>For example, “My stools are softer now and I rarely strain. I still get pelvic pain when I open my bowels around the start of each period. Last month I missed work. Can we review that part separately?”</p><p>The <a href=\"https://www.nhs.uk/conditions/endometriosis/\">NHS describes overlap between endometriosis and irritable bowel syndrome</a>. A symptom that changes around your period is worth mentioning, but that detail alone cannot establish either diagnosis. Bring previous results and ask what they explain, what remains uncertain and who will follow up.</p><p>If the pain starts midway through your cycle, see <a href=\"/pelvic_gym/articles/pain-after-ovulation-until-period/#timing\">how to describe pain between ovulation and your period</a>. Seek urgent advice for recurring midcycle pain. Get emergency help for <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">severe or worsening pelvic pain</a>.</p>"
       },
       {
         "id": "appointment",
@@ -304,6 +309,10 @@
       {
         "title": "Consent to treatment – NHS",
         "url": "https://www.nhs.uk/conditions/consent-to-treatment/"
+      },
+      {
+        "title": "Ovulation pain – NHS",
+        "url": "https://www.nhs.uk/symptoms/ovulation-pain/"
       }
     ],
     "related": [
@@ -320,6 +329,6 @@
       "width": 1200,
       "height": 800
     },
-    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The Pain triggered by menstrual products rather than assuming ordinary cramps section was checked against its linked sources on November 1, 2026. The What if rectal aching or spasms happen around your period? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. Added guidance on urinary symptoms during a period. Sources for this addition checked December 20, 2026. External ultrasound, consent and escalation of pain. Sources for this addition checked December 25, 2026."
+    "sourceCheckNote": "Existing article sources retain their previously recorded check dates. The Pain triggered by menstrual products rather than assuming ordinary cramps section was checked against its linked sources on November 1, 2026. The What if rectal aching or spasms happen around your period? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. Added guidance on urinary symptoms during a period. Sources for this addition checked December 20, 2026. External ultrasound, consent and escalation of pain. Sources for this addition checked December 25, 2026. Added a way to describe symptoms that persist after bowel treatment. Sources for this addition checked December 29, 2026."
   }
 ]

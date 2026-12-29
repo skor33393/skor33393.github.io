@@ -1,7 +1,7 @@
 {
   "slug": "first-makeup-color-combination",
   "datePublished": "2026-12-17",
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-29",
   "sourcesChecked": "2026-12-17",
   "title": "I’m new to makeup. Which colors should I try together first?",
   "seoTitle": "Beginner Makeup Colors for Eyes and Lips | Stylist AI",
@@ -52,6 +52,11 @@
       "html": "<p>Try asking a friend, “Which do you notice first, the lipstick or the eyes? I’m trying to make the eyes stand out.” Ask in the light where you expect to wear the look. For a photo comparison, use the same spot and avoid filters. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how white balance changes colors across a photograph</a>.</p><p>Keep a short note in your own words. “Taupe with rose for work. Berry for dinner. The shadow feels too shiny under the office lights.” That last detail tells you what to look for the next time you shop.</p>"
     },
     {
+      "id": "undo-one",
+      "title": "I changed my brows, mascara and lip color together. Which change helped?",
+      "html": "<p>Start from the look you like today. Suppose you left your brows natural, wore less mascara and changed your usual pink lipstick to berry. You prefer the result but don’t want to buy three replacements when your samples run out.</p><ol><li>Wear the new look as a reference. Choose one thing you like about it, such as being able to see your eyelid color when your eyes are open.</li><li>Next time, go back to your pink lipstick. Keep the lighter mascara and natural brows. If you still like how the eyes look, you have a reason to keep wearing pink.</li><li>On another day, return to the berry lip and try your previous brow routine. Leave the mascara alone. Decide whether the extra definition is worth the time.</li></ol><p>Use your usual mirror or take pictures in a single spot with the same light, since <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">photographs can differ in color balance</a>. Compare each version with the reference. If they look equally good to you, keep the quicker step.</p>"
+    },
+    {
       "id": "safe-start",
       "title": "What do I need to buy?",
       "html": "<p>Start with what you have, even if it is just one lipstick. If you want to add a shadow, check the label for eye use. <a href=\"https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety\">The FDA advises using cosmetics only where intended</a>. Keep lip pencils away from the eyes, use clean tools and avoid sharing eye products. Stop using a product that irritates your eyes and get medical advice if irritation continues.</p>"
@@ -98,5 +103,5 @@
     "height": 800,
     "alt": "Two illustrated portraits with the same navy top and taupe eye color, one wearing rose lipstick and one wearing berry, with paired swatches below."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026. Added a three-morning comparison of liner and lip intensity. Sources for this addition checked December 24, 2026. Jawline shade check and brow tool safety. Sources for this addition checked December 25, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-17. Added an original soft glam exercise. Sources for this addition checked December 19, 2026. Added a beginner comparison with a colored line and two lip choices. Sources for this addition checked December 20, 2026. Added a three-morning comparison of liner and lip intensity. Sources for this addition checked December 24, 2026. Jawline shade check and brow tool safety. Sources for this addition checked December 25, 2026. Added a way to isolate the effect of several makeup changes. Sources for this addition checked December 29, 2026."
 }

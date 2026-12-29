@@ -5,7 +5,7 @@
   "description": "Compare blonde, black and a middle option with your everyday wardrobe, then prepare a salon brief that includes upkeep and hair condition.",
   "category": "Color analysis",
   "datePublished": "2026-10-29",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-29",
   "sourcesChecked": "2026-10-29",
   "sortOrder": 0,
   "excerpt": "Compare blonde, black and a middle option with your everyday wardrobe, then prepare a salon brief that includes upkeep and hair condition.",
@@ -45,6 +45,11 @@
       "id": "tone",
       "title": "Choose tone after narrowing the depth",
       "html": "<p>Blonde includes many visual directions, and a dark shade can look softer or more inky. Once you have a preferred depth, compare references at roughly that same depth to discuss tone. Changing lightness and warmth together makes it harder to explain what you actually liked.</p><p>For this next decision, use our <a href=\"/stylist_ai/blog/warm-or-cool-hair-color/\">warm versus cool hair color guide</a>. You do not need to force the entire choice into one seasonal label.</p>"
+    },
+    {
+      "id": "keep-the-middle",
+      "title": "What if the lighter and darker previews both look good?",
+      "html": "<p>Put your original picture between the two edits. Cover the hair in all three with pieces of paper. Do your brows, shirt, skin and the wall behind you still match? If a white shirt has turned cream or shadows beneath the eyes have disappeared in one version, you’re choosing between more than hair colors. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe explains how color balance can change a whole photo</a>.</p><p>Now uncover the hair in stages. Look first at the roots and temples, then at the lengths. Maybe you like a little brightness around your face in the lighter picture but miss the deep brown through the ends. The middle photo may already have most of what you want.</p><p>Take a specific question to a stylist. “Could I keep this much depth through the back and try a small amount of lightness near the front? What would that look like as it grows out?” If you only like the lighter version because the whole picture is brighter, take a fresh daylight photo before committing.</p>"
     },
     {
       "id": "salon",
@@ -103,5 +108,5 @@
     "height": 800,
     "alt": "Illustration of blonde, brown and black salon hair swatches beside a mirror and folded fabrics."
   },
-  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions. Weekly outfit example and hair dye precautions. Sources for this addition checked December 26, 2026."
+  "sourceCheckNote": "The new practical comparison was added November 3, 2026. Photographic color guidance was checked against Adobe; the comparison tables are original editorial suggestions. Weekly outfit example and hair dye precautions. Sources for this addition checked December 26, 2026. Added a check for changes outside the hair in digital previews. Sources for this addition checked December 29, 2026."
 }

@@ -1,0 +1,76 @@
+{
+  "slug": "red-or-burgundy-dress",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "sourcesChecked": "2026-12-29",
+  "title": "Should I wear a red or burgundy dress to a party?",
+  "seoTitle": "Red or Burgundy Dress? Compare Three Party Looks | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "red or burgundy dress",
+  "description": "Compare cherry red, matte burgundy and wine satin with the same black shoes. Try two lighting checks to choose a party dress you like in person and in photos.",
+  "excerpt": "The two dark dresses are almost the same color. One looks quiet and the other catches your eye from across the room.",
+  "quickAnswer": "Try cherry red if you want the color itself to stand out, matte burgundy if you want a deeper, quieter look, or wine satin if you like the flash of light when you move. Compare the dresses with the same shoes, then check the neckline in the light you expect at the party.",
+  "sections": [
+    {
+      "id": "finish",
+      "title": "Which part of the dress did you notice first?",
+      "html": "<p>Cover the dress on the right of the illustration. The shapes, earrings and shoes stay almost identical. The choice on the left is a large field of red. In the middle, it’s easier to pick out the gold at the ears and the black at the feet.</p><p>Now cover the red dress instead. Follow the brightest part of the skirt on the right up to the waist. That curved reflection makes the drape much more visible. If that’s the part you like, a brighter red in a flat fabric might leave you disappointed.</p><table><thead><tr><th>If you picked…</th><th>Try this before you decide</th></tr></thead><tbody><tr><td>Cherry red</td><td>Hold your usual bag against the skirt. Do you still want another strong color in the picture?</td></tr><tr><td>Matte burgundy</td><td>Put on a black jacket. Check whether you can still see the wine color between the lapels across a dim room.</td></tr><tr><td>Wine satin</td><td>Turn a quarter turn each way. Does the changing ribbon of light make you like the dress more?</td></tr></tbody></table>"
+    },
+    {
+      "id": "different-cuts",
+      "title": "What if one is a halter and the other has a square neck?",
+      "html": "<p>Suppose the red dress has the square neck you love and the burgundy one ties behind your neck. You keep choosing red in photos but reaching for burgundy on the hanger. Try splitting that decision in two.</p><ol><li>Bring each dress up to the same height in front of a plain top. Fold the fabric into a broad strip so the necklines disappear. Which strip do you like beside your face?</li><li>Try the dresses on again with the same shoes and earrings. Sit down and look at just the upper half. Which neckline would you enjoy wearing through dinner?</li></ol><p>You might discover you like wine better as a color and red better as a finished outfit. For tonight, choose the dress you’re comfortable wearing. For the next shopping trip, write down “wine, square neck, matte” instead of buying another halter.</p>"
+    },
+    {
+      "id": "light",
+      "title": "Why does my burgundy dress look black in photos?",
+      "html": "<p>Take your usual black jacket into the room and lay one sleeve across the dress. Look with your eyes first. Can you make out a red edge where the fabrics meet? Try it again near a window. The black sleeve gives you a familiar reference in both places.</p><p>If you see wine in person and only black on screen, check the two garments together in one unfiltered photo. Separate photos can shift in color as the camera adjusts. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s guide to white balance</a> illustrates how a camera interprets the light in a scene.</p><p>For a dinner where you’ll mostly be seated, ask someone to take a waist-up photo with the wrap or jacket you’ll keep on. It may show only a small triangle of the dress. Decide whether that’s enough color for you.</p>"
+    },
+    {
+      "id": "black",
+      "title": "What if I still prefer my black dress?",
+      "html": "<p>Wear it. Try a red bag at your side, then a wine lip with the bag put away. The bag changes a full-length outfit. The lipstick stays in view at the table. If you liked the satin for its highlights, try a glossy black clutch instead.</p><p>If you’re ordering two dresses to compare, check the <a href=\"https://consumer.ftc.gov/articles/online-shopping\">return deadline and shipping charges</a> first. A sale dress that can’t go back is an expensive color swatch.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need matching red shoes?",
+      "answer": "Black shoes work as a starting point for all three examples. Try your own everyday neutral first and decide whether you want to repeat the red."
+    },
+    {
+      "question": "Can I choose by my color season?",
+      "answer": "Use your palette to find two reds worth trying. Compare the actual fabric at your neckline before ruling either one out."
+    },
+    {
+      "question": "How can I compare colors if I’m shopping online?",
+      "answer": "Look for video of the garment turning and a close-up of a flatter area. If the shade is essential, ask the seller for a swatch or check whether you can return it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "White balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "FTC guide to online shopping",
+      "url": "https://consumer.ftc.gov/articles/online-shopping"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The illustration compares original styling choices. The references cover photography and online returns.",
+  "related": [
+    "color-depth-vs-brightness",
+    "choose-shoe-color-for-dress"
+  ],
+  "ctaTitle": "Bring two reds into the fitting room.",
+  "ctaText": "Install Stylist AI on iPhone and pick a clear red and a deeper shade from your palette. Compare them with a flat area of the fabric, then put the dress on and check the whole look.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/red-or-burgundy-dress.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Three versions of the same draped dress in cherry red, matte burgundy and glossy wine satin, each with black slingbacks."
+  }
+}
