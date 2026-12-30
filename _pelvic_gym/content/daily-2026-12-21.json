@@ -7,7 +7,7 @@
     "category": "Life stages",
     "keyword": "pelvic pain when walking during pregnancy",
     "datePublished": "2026-12-21",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-30",
     "sourcesChecked": "2026-12-21",
     "excerpt": "Severe or worsening pelvic pain needs emergency care. If getting around has become difficult, tell your maternity team how your movement has changed.",
     "quickAnswer": "Seek emergency help now for severe or worsening pelvic pain, faintness or heavy bleeding. For other new pelvic pain in pregnancy, contact your maternity team promptly. Walking pain can come from the joints around the pelvis, but you need an assessment to find the cause. Stop the painful activity and leave exercises until you have advice.",
@@ -36,6 +36,11 @@
         "id": "after-training",
         "title": "What if the pain starts after exercise and my therapy visit is weeks away?",
         "html": "<p>Stop the activity and get urgent medical advice for pelvic pain in pregnancy. At 20 weeks or more, contact your midwife or maternity unit. <strong>Get emergency help for severe or worsening pain, pain that hurts with movement or touch, faintness or heavy bleeding.</strong> The <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guide</a> sets out when to seek urgent or emergency care. Seek medical advice now, even if you already have a physiotherapy appointment booked.</p><p>Describe the activity and what happened afterward separately. For example, “I’m 27 weeks pregnant. The class included high steps. I could finish the class, but afterward I struggled to walk to the car. The pain is across the front of my pelvis and this is how it feels now.” Tell the team about any bleeding, fluid loss, fever or change in how you feel.</p><p>You don’t need to repeat a step or a stretch for the call. If your team identifies pelvic girdle pain, ask whether to change tasks that put your weight on one leg, such as climbing stairs. <a href=\"https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-girdle-pain-and-pregnancy/\">RCOG guidance</a> describes common triggers and how a physiotherapist can help you adjust movement. Follow your maternity team’s advice before resuming exercise. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS pregnancy exercise guide</a> also advises avoiding activities with a risk of falling.</p>"
+      },
+      {
+        "id": "low-seat",
+        "title": "Should I wait it out if I suddenly struggle to get off the sofa?",
+        "html": "<p><strong>Get urgent medical advice for new pelvic pain in pregnancy.</strong> If you’re at least 20 weeks pregnant, contact your midwife or maternity unit. For severe or worsening pain, pain with movement or touch, faintness, heavy bleeding or other <a href=\"#when-to-call\">emergency signs</a>, seek emergency care now. Don’t write off a sudden change as an inevitable part of the third trimester. See the <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance</a>.</p><p>Describe a change in function. “Yesterday I could get up and walk to the kitchen on my own. Today I needed help to stand.” If stairs or turning in bed are difficult too, mention that. The <a href=\"https://www.nhs.uk/pregnancy/common-symptoms/pelvic-pain/\">NHS pregnancy guide</a> explains how a physiotherapist can help with mobility.</p><p>After assessment, if your team advises adapting your seating, compare the sofa with a higher chair you can use safely. The <a href=\"https://dynamichealth.nhs.uk/help-and-advice/pelvic-health/pelvic-girdle-pain-in-pregnancy/\">DynamicHealth physiotherapy service</a> suggests raising the seat with a cushion and keeping your legs uncrossed. Choose a stable seat where your feet are supported. If you’re stuck or unsteady, ask for help instead of practicing repeated stands.</p>"
       },
       {
         "id": "household-tasks",
@@ -108,6 +113,10 @@
       {
         "title": "Pelvic girdle pain in pregnancy – Cambridge University Hospitals",
         "url": "https://www.cuh.nhs.uk/patient-information/pelvic-girdle-pain-pgp-in-pregnancy/"
+      },
+      {
+        "title": "Pelvic girdle pain in pregnancy – DynamicHealth NHS",
+        "url": "https://dynamichealth.nhs.uk/help-and-advice/pelvic-health/pelvic-girdle-pain-in-pregnancy/"
       }
     ],
     "related": [
@@ -123,6 +132,6 @@
       "alt": "A pregnant woman sits on a bench by the front door, calling for advice with her walking shoes beside her."
     },
     "researchNote": "A practical call example and changes to discuss after clinical assessment. No diagnosis or independent review claimed.",
-    "sourceCheckNote": "Earlier sources checked 2026-12-21. Added a post-activity example for readers awaiting therapy. Sources for this addition checked December 24, 2026. Assessment of pregnancy pain with turning, symptom escalation and supported positioning. Sources for this addition checked December 26, 2026. Added practical changes to household tasks after assessment. Sources for this addition checked December 29, 2026."
+    "sourceCheckNote": "Earlier sources checked 2026-12-21. Added a post-activity example for readers awaiting therapy. Sources for this addition checked December 24, 2026. Assessment of pregnancy pain with turning, symptom escalation and supported positioning. Sources for this addition checked December 26, 2026. Added practical changes to household tasks after assessment. Sources for this addition checked December 29, 2026. The seating advice applies after assessment for pelvic girdle pain. Sources for this addition checked December 30, 2026."
   }
 ]

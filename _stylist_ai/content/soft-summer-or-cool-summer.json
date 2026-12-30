@@ -1,0 +1,80 @@
+{
+  "slug": "soft-summer-or-cool-summer",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "sourcesChecked": "2026-12-30",
+  "title": "Am I a Soft Summer or a Cool Summer?",
+  "seoTitle": "Soft Summer vs Cool Summer | Compare Four Colors | Stylist AI",
+  "category": "Color analysis",
+  "keyword": "soft summer vs cool summer",
+  "description": "Compare dusty blue with cornflower and muted rose with raspberry. Learn what to try when two cool palettes look good or your fabric tests give mixed results.",
+  "excerpt": "If you like the gray-blue on the left but the raspberry on the right, you already have a useful answer for your next shopping trip.",
+  "quickAnswer": "Compare two cool colors of similar depth, one grayer and one clearer. If you keep choosing the grayer fabrics, explore Soft Summer. If you prefer distinctly cool shades with a little more color, try Cool Summer. Repeat with a second color family before deciding.",
+  "sections": [
+    {
+      "id": "names",
+      "title": "What do the names mean here?",
+      "html": "<p>In this comparison, Cool Summer means the palette often called True Summer. Check the swatches in the system you’re using, since the names can vary. The Concept Wardrobe puts softness first for <a href=\"https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/soft-summer-a-comprehensive-guide\">Soft Summer</a> and coolness first for <a href=\"https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/true-summer-a-comprehensive-guide\">True Summer</a>. Both palettes contain muted colors.</p><p>That overlap is why a single silver necklace or a favorite navy sweater can leave you undecided. Start with two fabrics that are close enough to wear in the same outfit.</p>"
+    },
+    {
+      "id": "two-pairs",
+      "title": "How do I use the four swatches?",
+      "html": "<p>Read the picture across each row. The dusty blue and rose on the left look as though a little gray has been mixed into them. Their partners on the right have more color. Use these as examples when looking through your closet.</p><table><thead><tr><th>Compare</th><th>Try these together</th><th>Leave this out for now</th></tr></thead><tbody><tr><td>Blues</td><td>A slate-blue tee and a cornflower-blue tee</td><td>Dark navy against ice blue. The difference in depth could make the choice for you.</td></tr><tr><td>Pinks</td><td>A dusty mauve scarf and a cool raspberry scarf</td><td>A peach scarf against raspberry. That introduces warmth at the same time.</td></tr></tbody></table><ol><li>Stand near a window out of direct sun. Start with two matte fabrics and fold them to the same width. Hold the first under your chin, then the second.</li><li>Look at your whole face and the fabric together. Which color would you actually wear in a high neckline? Write down what you liked, even if the answer is “both.”</li><li>Repeat with the roses, then do each pair in reverse order. If the second fabric always wins, leave the choice for another day.</li></ol>"
+    },
+    {
+      "id": "mixed",
+      "title": "What if I pick the left blue and the right pink?",
+      "html": "<p>Imagine that the dusty blue makes a comfortable backdrop for your eyes. The mauve, though, seems to disappear beside your lips. You like a stronger pink in a scarf.</p><p>Try that exact combination. Wear the slate tee and fold the raspberry scarf into a narrow strip at the collar. Now spread the scarf across both shoulders. If you love the narrow strip and find the wider version distracting, you’ve learned something about how much raspberry you like to wear.</p><p>For shopping, save the note “slate for a whole sweater, raspberry for a scarf.” You can use that even if you never settle on a single season.</p>"
+    },
+    {
+      "id": "hair",
+      "title": "Does dyed hair change the comparison?",
+      "html": "<p>If you keep noticing a warm hair color against every drape, pull your hair back for one pass. Let it down for a second pass to see which outfit you’d enjoy wearing today. Keep makeup, light and position the same between the two.</p><p>Check the mirror before comparing phone pictures. <a href=\"https://www.adobe.com/creativecloud/photography/discover/white-balance.html\">Adobe explains how white balance changes the colors in a photograph</a>. If the same white wall looks cream in one shot and blue in the next, take one picture of the two fabrics together. Use the photo as a shopping reference and the mirror to choose.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does liking silver jewelry settle the question?",
+      "answer": "Silver fits either direction in this comparison. A pair of blue tops gives you a larger area of color to compare."
+    },
+    {
+      "question": "What if both sets look too gray?",
+      "answer": "Try one slightly clearer blue at a similar depth. If that works better, keep the fabric as a reference before you try a different palette."
+    },
+    {
+      "question": "Should I buy a draping kit?",
+      "answer": "Start with what you can borrow or already own. Two pillowcases or cotton shirts can be more useful than a collection of tiny, differently lit product photos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Soft Summer – The Concept Wardrobe",
+      "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/soft-summer-a-comprehensive-guide"
+    },
+    {
+      "title": "True Summer – The Concept Wardrobe",
+      "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/true-summer-a-comprehensive-guide"
+    },
+    {
+      "title": "Understanding white balance in photography – Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/white-balance.html"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The palette names follow a styling convention. The fabric exercise and illustrated pairings are original examples.",
+  "related": [
+    "light-summer-or-true-summer",
+    "soft-summer-or-soft-autumn"
+  ],
+  "ctaTitle": "Take your two favorite shades shopping.",
+  "ctaText": "Install Stylist AI on iPhone to explore your palette. Find a blue and a rose close to the fabrics you chose, then compare them with a new garment before you buy it.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/soft-summer-or-cool-summer.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Four folded fabrics in two rows, with dusty blue beside cornflower and muted mauve beside raspberry rose."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "slug": "adapt-a-soft-glam-makeup-look",
   "datePublished": "2026-12-28",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-30",
   "sourcesChecked": "2026-12-28",
   "title": "How do I adapt a soft glam makeup look from a photo?",
   "seoTitle": "Soft Glam Makeup From a Photo With Two Changes | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "balance",
       "title": "What if the brown lip takes over?",
       "html": "<p>Try one light pass of the same lipstick and soften the outline. If that brings the cheeks back into focus, you’ve found a way to wear the color you already own. If you still miss the rose, try a pinkish brown instead of going straight to a darker shade.</p><p>For the opposite problem, imagine the lip looks right but the eyes seem too shiny. Keep the lip. On your next try, put the shimmer on a smaller patch. Look straight ahead, then turn toward a window. Decide how much of that glint you want to see when you move.</p><p><a href=\"/stylist_ai/blog/first-makeup-color-combination/#undo-one\">If you already changed several details, try reversing just one change at a time</a>.</p>"
+    },
+    {
+      "id": "edges",
+      "title": "What if the colors match but my makeup still looks sharper?",
+      "html": "<p>Look at the edges of the color. In your reference, can you tell exactly where the lipstick ends? Is the blush a distinct patch or does it fade out before it reaches the hairline? Try changing one edge while keeping the shade and the rest of your makeup the same.</p><p>Suppose you like your rose lipstick up close but it looks like a hard outline in a photo. On your next try, apply the same lipstick to the center first. With a clean lip brush, spread what’s already there toward the corners. Leave the last little bit of the edge lighter. Compare it with your usual application from across the room.</p><p>If you lose the definition you like, keep the crisp upper edge and soften just the lower one. If the mouth now looks right but the cheek still stands out, save that for the next test. You’ll know which detail was worth the extra minute.</p><p>Follow the <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA’s cosmetic hygiene advice</a>. Wash your hands before applying makeup and use your own products.</p>"
     },
     {
       "id": "shopping",
@@ -58,6 +63,10 @@
     {
       "title": "Stylist AI on the App Store",
       "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    },
+    {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely"
     }
   ],
   "sourceNote": "The portraits illustrate color and finish choices. They show no specific products.",
@@ -72,5 +81,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Two portraits compare a matte taupe lid and rose lipstick with champagne lid shimmer and a warmer cinnamon lip."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-28. The edge comparison is a styling exercise. The FDA reference covers cosmetic hygiene. Sources for this addition checked December 30, 2026."
 }

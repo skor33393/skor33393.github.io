@@ -1,7 +1,7 @@
 {
   "slug": "does-this-outfit-work",
   "datePublished": "2026-12-21",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-30",
   "sourcesChecked": "2026-12-21",
   "title": "How can I tell if an outfit works without knowing my body type?",
   "seoTitle": "Does This Outfit Work? A Three-Look Mirror Test | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "photos",
       "title": "What if I like it in the mirror but dislike the picture?",
       "html": "<p>Leave your phone in one place, keep the shoes in frame and take both versions from the same spot. Use the same light. <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">Adobe’s white balance guide</a> illustrates how an indoor bulb and daylight can give an outfit different color casts.</p><p>Look at the pictures side by side. Finish this sentence in ordinary words. “I would wear the second one because ___.” If your reason is “I’m standing straighter,” try the first outfit in that same relaxed stance before you rule it out.</p>"
+    },
+    {
+      "id": "belt",
+      "title": "Do my belt and shoes have to match?",
+      "html": "<p>With casual trousers, you can choose which part of the outfit the belt repeats. Try a tucked pale blue shirt, navy chinos and dark brown loafers. Stand far enough from the mirror to see your shoes.</p><table><thead><tr><th>Try</th><th>Notice</th></tr></thead><tbody><tr><td>A dark brown belt</td><td>The shoes and waist echo each other. You may like the two brown lines even if the leathers differ a little.</td></tr><tr><td>A navy woven belt</td><td>The belt almost disappears into the trousers. Look at the shirt collar and shoes again. Does the outfit feel calmer?</td></tr><tr><td>A tan belt</td><td>The light stripe at the waist could be a detail you enjoy. If it’s all you see, put the darker belt back on.</td></tr></tbody></table><p>Keep your favorite belt in place and try the shirt untucked, if its hem works that way. If you like both versions and the belt is completely hidden in one, you can probably skip buying a closer match. For a formal event, check the dress code before using this casual example.</p>"
     },
     {
       "id": "feedback",
@@ -61,12 +66,13 @@
     "add-waist-detail-to-outfit",
     "petite-oversized-outfit-proportions"
   ],
-  "ctaTitle": "Try the outfit for your occasion.",
-  "ctaText": "Use Rate My Look in Stylist AI on iPhone for feedback on your outfit. Explore a second color pairing with the trousers you already own.",
+  "ctaTitle": "Try the colors you already own.",
+  "ctaText": "Install Stylist AI on iPhone to explore the neutrals in your palette. Compare them with a smooth section of your shoes and belt, then try one combination with your usual trousers.",
   "illustration": {
     "src": "/stylist_ai/blog/assets/illustrations/does-this-outfit-work.webp",
     "width": 1200,
     "height": 800,
     "alt": "Three looks with navy trousers and an ivory tee show a red cardigan buttoned, the same red cardigan open and a navy cardigan open."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-12-21. The shirt, belt and loafer comparison is an original example. Sources for this addition checked December 30, 2026."
 }
