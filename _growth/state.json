@@ -54,7 +54,7 @@
     "2026-12-28-2200": "completed",
     "2026-12-29-2200": "completed",
     "2026-12-30-2200": "completed",
-    "2026-12-31-2200": "deployment_pending"
+    "2026-12-31-2200": "completed"
   },
   "articles": {
     "stylist_ai": [
@@ -1590,6 +1590,41 @@
         "run_id": "2026-12-30-2200",
         "status": "new",
         "verified_at": "2026-12-30T18:23:53.263647+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yxcl3d/will_this_look_nice_for_nye_club_night_with_high/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/ankle-or-knee-high-boots-with-skirt/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yy4xrq/happy_nye_makeup_recommendations/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/choose-peach-rose-blush/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yxfc3g/cool_summer_but_make_it_alternative/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/cool-summer-alternative-outfits/",
+        "run_id": "2026-12-31-2200",
+        "status": "new",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yxmqtj/nye_bar_hopping_outfit_which_one/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/winter-bar-hopping-outfit/",
+        "run_id": "2026-12-31-2200",
+        "status": "new",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yxtvpb/winter_spring_autumn_help/",
+        "article_url": "https://bestme.mobi/stylist_ai/blog/bright-spring-or-bright-winter/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
       }
     ],
     "pelvic_gym": [
@@ -2880,6 +2915,41 @@
         "run_id": "2026-12-30-2200",
         "status": "update",
         "verified_at": "2026-12-30T18:23:53.263647+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/Perimenopause/comments/1yxrhyt/urinary_leakage_cant_tolerate_estrogen/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-menopause/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yxn3z5/question_about_agefitness_level_prior_to_surgery/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/preparing-for-hysterectomy-fitness/",
+        "run_id": "2026-12-31-2200",
+        "status": "new",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/endometriosis/comments/1yxti8d/debilitating_period_cramps_but_no_endometriosis/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yxunbl/pregnant_with_weak_and_hypertonic_pelvic_floor/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/tight-vs-weak-pelvic-floor/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
+      },
+      {
+        "question_url": "https://www.reddit.com/r/BabyBumpsandBeyondAu/comments/1yvcs0a/how_was_your_post_partum_journey_when_did_your/",
+        "article_url": "https://bestme.mobi/pelvic_gym/articles/postpartum-pelvic-floor-recovery/",
+        "run_id": "2026-12-31-2200",
+        "status": "update",
+        "verified_at": "2026-12-31T19:06:01.084065+00:00"
       }
     ]
   },
