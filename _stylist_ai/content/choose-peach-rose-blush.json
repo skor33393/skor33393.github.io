@@ -1,7 +1,7 @@
 {
   "slug": "choose-peach-rose-blush",
   "datePublished": "2026-12-16",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-31",
   "sourcesChecked": "2026-12-16",
   "title": "How do I choose between peach, rose and peach-rose blush?",
   "seoTitle": "Peach vs. Rose Blush | How to Choose a Powder Shade | Stylist AI",
@@ -25,6 +25,11 @@
       "id": "peach-brown",
       "title": "Why does every brownish peach blush turn orange on me?",
       "html": "<p>First check how much color you actually want. Use your own peach blush over your regular base. Apply a light layer on one side. On the other, build it up the way you normally would. Check both in the same mirror. If orange only bothers you on the more built-up side, try wearing the lighter amount for a day.</p><p>If even the light layer feels too orange, bring the shade you own as a reference. Ask to see a muted beige peach and a rosy brown next to it. The first keeps the warmth but gives you a softer option. The second tests whether you prefer a little red or pink in the mix. Shade names vary by brand, so describe the difference you see.</p><p>Take the same cream or navy shirt from your Stylist AI palette to each comparison. If your target is a photo, look at the whites in the picture. An ivory cast across everything could be the light or the camera’s <a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">white balance</a>. A picture is a starting point for the look you want, even when it can’t identify a particular blush.</p>"
+    },
+    {
+      "id": "too-much",
+      "title": "Would a cooler blush help if I look bare without blush and overdone with it?",
+      "html": "<p>First check what changes when you use less of the shade you own. If you’ve been putting a second blush over the first to tone it down, leave the second one closed for this comparison.</p><table><thead><tr><th>Try</th><th>What to check</th></tr></thead><tbody><tr><td>Same shade, less product</td><td>Start with a light layer on a clean brush. If the color looks right now, you have a useful answer without a new purchase.</td></tr><tr><td>Same amount, smaller area</td><td>Next time, keep the color on a smaller part of your cheek. Look at it alongside your usual lip color from two steps away.</td></tr><tr><td>A cooler rose</td><td>If you still see more orange than you want, try a cooler rose with similar depth and finish. Keep the lipstick and base the same.</td></tr></tbody></table><p>Suppose you prefer a lighter layer at a distance but still want a stronger cheek in evening light. Try adding a little of that same color just where you want it. You can decide about a cooler shade separately.</p><p>Use clean tools and your own products. The <a href=\"https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely\">FDA recommends washing your hands and keeping makeup to yourself</a>.</p>"
     },
     {
       "id": "two-candidates",
@@ -70,5 +75,5 @@
     "height": 800,
     "alt": "Three illustrated powder blushes with feathered swatches, from apricot peach through coral peach-rose to dusty pink."
   },
-  "sourceCheckNote": "Earlier sources checked 2026-12-16. Added a comparison for peach blush that looks too orange. Sources for this addition checked December 21, 2026."
+  "sourceCheckNote": "Earlier sources checked 2026-12-16. Added a comparison for peach blush that looks too orange. Sources for this addition checked December 21, 2026. The comparison separates amount, placement and color. The FDA reference covers hygiene. Sources for this addition checked December 31, 2026."
 }

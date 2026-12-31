@@ -1,0 +1,76 @@
+{
+  "slug": "winter-bar-hopping-outfit",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "sourcesChecked": "2026-12-31",
+  "title": "What should I wear for a night of bar hopping in winter?",
+  "seoTitle": "What to Wear Bar Hopping in Winter | Stylist AI",
+  "category": "Everyday style",
+  "keyword": "what to wear bar hopping in winter",
+  "description": "Plan a casual winter night out with one outfit that works on the walk and inside. Compare boots, a removable hood and a small bag at three stops.",
+  "excerpt": "You have a seat at the first place, a line at the second and nowhere to leave your coat at the third. Dress for all three before you leave.",
+  "quickAnswer": "Start with the shoes you can walk in between venues. Add dark jeans, a top you like on its own and a coat that closes comfortably. A small crossbody keeps a hand free for your coat. Check the dress code of the most formal stop before settling on jeans or boots.",
+  "sections": [
+    {
+      "id": "stops",
+      "title": "Where does your outfit have to work hardest?",
+      "html": "<p>Imagine dinner at a quiet bar, a short walk to a music venue and a last stop where everyone stands. The busiest moment might be the doorway, when you’re holding a coat, looking for your ticket and trying to get out of the way.</p><table><thead><tr><th>Stop</th><th>Try this at home</th></tr></thead><tbody><tr><td>Dinner</td><td>Sit down and take off your coat. Check the top from the table up. If you miss the color of your scarf, try a richer knit or earrings you like.</td></tr><tr><td>Waiting outside</td><td>Zip or button the coat over your actual layers. Reach for your phone and keys with your gloves on.</td></tr><tr><td>Standing room only</td><td>Carry the folded coat over one arm. Can you open the bag and put the phone away with the other hand?</td></tr></tbody></table><p>Check bag size rules and coat storage with the venue if either affects your choice. A clutch you love at a seated dinner can become awkward to hold for a whole set.</p>"
+    },
+    {
+      "id": "color",
+      "title": "How do I look a little dressed up at a casual bar?",
+      "html": "<p>Look at the bag in both halves of the illustration. Outside, burgundy stands out against the navy coat. Inside, the same bag nearly blends into the plum top. Its glossy finish is still visible against the ribbed knit.</p><p>To use that idea with a black coat, try a deep green top and a bottle-green bag. Keep your usual straight jeans and flat boots. If you’d prefer a brighter detail indoors, carry a lighter bag and leave the top dark. Pick the version you like in the mirror without your coat, since that’s how friends will see you for most of the evening.</p>"
+    },
+    {
+      "id": "hood",
+      "title": "Should I unzip the hood from my jacket?",
+      "html": "<p>Lay the hood across the back of a chair as it would sit when you take the jacket off. If it adds bulk but you’ll want it on the walk home, keep it attached. A detachable hood needs somewhere to go once it comes off. If you have a warm hat and the forecast allows, try removing the hood at home and see whether the simpler collar works better with your scarf.</p><p>If the jacket itself is what makes the outfit interesting, ask whether you’d still like the shirt underneath at a warm second stop. Swap the shirt first.</p>"
+    },
+    {
+      "id": "walk",
+      "title": "What if the route or weather changes?",
+      "html": "<p>Choose boots for the longest walk and the actual pavement. Try walking briskly in the hallway, turning and sitting down. If the trouser hem catches under your heel or the shaft pinches behind your knee, change that combination before you go.</p><p>Check the forecast for the journey home too. The <a href=\"https://www.weather.gov/safety/cold-wind-chill-chart\">National Weather Service explains how wind affects exposed skin</a>. In extreme cold, follow its <a href=\"https://www.weather.gov/safety/cold-during\">layering and shelter advice</a>. Keep the warm outerwear, change the route or arrange transport if the original plan would leave you outside too long.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I wear sneakers instead?",
+      "answer": "If all the venues allow them and conditions suit them, try a clean pair you’re comfortable walking in. Check the trouser length again when changing from boots."
+    },
+    {
+      "question": "What if there’s no coat check?",
+      "answer": "Try carrying the coat while wearing your bag. If that feels awkward, choose an equally warm, less bulky coat or pick a venue with somewhere to put it."
+    },
+    {
+      "question": "What if the last place has a dress code?",
+      "answer": "Start with its published requirements. Swap the jeans for tailored trousers if needed. Check the footwear policy too."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wind chill safety – National Weather Service",
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+    },
+    {
+      "title": "Staying safe in extreme cold – National Weather Service",
+      "url": "https://www.weather.gov/safety/cold-during"
+    },
+    {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502"
+    }
+  ],
+  "sourceNote": "The three stops and two color combinations are illustrative. The weather guidance covers exposure to cold.",
+  "related": [
+    "winter-outfits-indoors-and-outdoors",
+    "choose-handbag-color"
+  ],
+  "ctaTitle": "Find a color that works at both stops.",
+  "ctaText": "Install Stylist AI on iPhone to explore color combinations with your winter coat. Compare one bag color with the coat and again with the top underneath.",
+  "illustration": {
+    "src": "/stylist_ai/blog/assets/illustrations/winter-bar-hopping-outfit.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A navy coat and violet scarf outdoors, then a plum knit indoors, with the same burgundy bag, black jeans and ankle boots."
+  }
+}

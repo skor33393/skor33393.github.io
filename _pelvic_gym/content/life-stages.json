@@ -147,6 +147,11 @@
         "html": "<p>After birth, the pelvic floor can feel weak or difficult to activate. Sensation and control may change, and some women need pelvic health physiotherapy. <a href=\"https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/your-pelvic-floor/\">RCOG describes these early changes.</a> A friend’s quick return to running tells you very little about what your body needs.</p><p>Write down what you notice in ordinary life: a leak when standing up with your baby, pressure after a walk, discomfort on the toilet, or pain when sitting. Record the activity and what happened afterward. Specific examples are easier to discuss than “I do not feel normal,” and they can help you describe the support you need.</p><p><a href=\"/pelvic_gym/articles/pelvic-floor-exercises-after-c-section/#getting-out-of-bed\">After a cesarean, see how to plan getting out of bed and when to call the maternity team</a>.</p>"
       },
       {
+        "id": "good-morning",
+        "title": "It’s only been a few days and I feel good. How much should I do?",
+        "html": "<p>After a straightforward birth, the <a href=\"https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/\">NHS says gentle activity can begin when you feel ready</a>. If you had a cesarean or a more complicated birth, ask your maternity team before strenuous activity and follow your discharge advice.</p><p>Suppose you want to walk to a shop, stand in line and bring a full bag home. Those are three different demands. If a short walk feels comfortable and fits your care plan, you might take a brief stroll close to home and let someone else handle the errand. Rest is also a reasonable choice. Tell your team if you develop pressure, discomfort or leakage. Ask for advice before high-impact exercise such as running.</p><p>Some changes need immediate medical care. The <a href=\"https://www.cdc.gov/hearher/maternal-warning-signs/index.html\">CDC’s urgent warning signs after birth</a> include bleeding through at least one pad in an hour, passing a clot larger than an egg, a headache that won’t go away, fever of 100.4°F (38°C) or higher, chest pain or trouble breathing. Call emergency services for severe symptoms. Tell the clinician when you gave birth.</p>"
+      },
+      {
         "id": "late-start",
         "title": "I missed the first six weeks. Is it still worth starting?",
         "html": "<p>Yes, it is still worth asking about a plan. The six-week check is an opportunity to talk about recovery. You do not owe anyone six weeks of repetitions. The <a href=\"https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/\">NHS guide to activity after birth</a> distinguishes a gentle start after a straightforward birth from a return to high-impact activity.</p><p>Two people at the same point after birth might need very different conversations.</p><ul><li><strong>“I feel comfortable but I never learned the movement.”</strong> Ask someone to check that you can lift and fully release the muscles, then agree on a manageable starting routine. <a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises\">NIDDK explains why it helps to check technique</a>.</li><li><strong>“I tried yesterday and felt pressure or pain.”</strong> Stop the exercise and ask for assessment before trying again. Mention any wound concerns or trouble emptying your bladder or bowel.</li></ul><p>If you had surgery, a significant tear or specific restrictions, check with your care team first. If a clinician recommends practice, use one Pelvic Gym reminder for a time that tends to work for you. Keep to the agreed plan and leave missed sessions in the past.</p>"
@@ -272,6 +277,10 @@
       {
         "title": "Return to exercise – Calderdale and Huddersfield NHS Foundation Trust",
         "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/womens-health/perinatal-pelvic-health-service/return-to-exercise"
+      },
+      {
+        "title": "Urgent maternal warning signs – CDC",
+        "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
       }
     ],
     "related": [
@@ -282,8 +291,8 @@
     "cta": "assessment",
     "keyword": "postpartum pelvic floor recovery",
     "researchNote": "Researched 2026-10-24. Search intent: recovery after birth and when to seek help. No fixed recovery timetable or generic clearance; RCOG and NHS sources support cautious symptom-led planning.",
-    "dateModified": "2026-12-22",
-    "sourceCheckNote": "The section on persistent urgent leaks months after birth was checked October 31, 2026 against NHS incontinence treatment guidance. No recovery deadline or individualized training dose is prescribed. The Leakage specifically after leaving the toilet section was checked against its linked sources on November 1, 2026. The Recurrent abdominal pain beyond initial postpartum recovery section was checked against its linked sources on November 2, 2026. Expanded the existing leakage section for new symptoms after an earlier postpartum assessment, with a then/now/change handover. Checked November 13, 2026; this does not imply a new review of every earlier section. The lifting and return-to-work discussion was added using NHS prolapse and postnatal activity guidance. Sources checked November 24, 2026; no independent clinical review is claimed. Added a new-onset persistent leakage scenario after birth. Sources for this addition checked December 20, 2026. Added two possible conversations for starting after six weeks. Sources for this addition checked December 22, 2026.",
+    "dateModified": "2026-12-31",
+    "sourceCheckNote": "The section on persistent urgent leaks months after birth was checked October 31, 2026 against NHS incontinence treatment guidance. No recovery deadline or individualized training dose is prescribed. The Leakage specifically after leaving the toilet section was checked against its linked sources on November 1, 2026. The Recurrent abdominal pain beyond initial postpartum recovery section was checked against its linked sources on November 2, 2026. Expanded the existing leakage section for new symptoms after an earlier postpartum assessment, with a then/now/change handover. Checked November 13, 2026; this does not imply a new review of every earlier section. The lifting and return-to-work discussion was added using NHS prolapse and postnatal activity guidance. Sources checked November 24, 2026; no independent clinical review is claimed. Added a new-onset persistent leakage scenario after birth. Sources for this addition checked December 20, 2026. Added two possible conversations for starting after six weeks. Sources for this addition checked December 22, 2026. The first errand illustrates different everyday activity demands. Sources for this addition checked December 31, 2026.",
     "datePublished": "2026-10-24"
   },
   {
@@ -314,6 +323,11 @@
         "id": "symptoms",
         "title": "Can symptoms tell me whether my pelvic floor is weak?",
         "html": "<p>Symptoms can show that you need help, but they cannot reliably measure pelvic floor strength or resting tension. <a href=\"https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor\">Cleveland Clinic describes pain, urinary frequency and emptying difficulties with hypertonic pelvic floor</a>. That does not mean everyone with those symptoms has the same condition.</p><table><thead><tr><th>What you notice</th><th>What to report</th><th>What not to conclude alone</th></tr></thead><tbody><tr><td>Leakage with coughing or movement</td><td>When it happens and whether urgency comes first</td><td>That more repetitions are automatically the right treatment</td></tr><tr><td>Difficulty emptying urine or stool</td><td>Hesitancy, straining and the feeling of incomplete emptying</td><td>That the problem is simply weak muscles</td></tr><tr><td>Pain, burning or a clenched feeling</td><td>Location, duration and activities that change it</td><td>That the sensation measures muscle strength or identifies a nerve problem</td></tr></tbody></table><p><a href=\"https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis\">NIDDK explains that assessment for bladder-control problems uses history, examination and, when needed, tests</a>. Ask the clinician to explain what they found about contraction, relaxation and coordination, and which finding the plan addresses.</p><p>A useful request is: “Could you show me what you assessed and explain whether the first goal is better relaxation, strength, coordination or another treatment?” Do not repeatedly squeeze or interrupt urine flow to assign yourself a category. Pelvic Gym can support an agreed strengthening routine when appropriate; it cannot perform this assessment.</p><p><a href=\"/pelvic_gym/articles/urinary-hesitancy-in-women/#unfamiliar-toilet\">If starting the stream is harder away from home, see what to mention at an appointment</a>.</p>"
+      },
+      {
+        "id": "expecting",
+        "title": "I’m pregnant and squeezes make the tightness worse. Will I be able to push?",
+        "html": "<p>A difficult squeeze at home can’t predict how labor will go. Pause the exercise that makes symptoms worse. Tell your midwife or obstetrician and ask for a pelvic health assessment before trying a different routine. The <a href=\"https://www.nhs.uk/pregnancy/keeping-well/exercise/\">NHS advises stopping exercise when you feel uncomfortable or unwell</a>.</p><p>Say what happens at each stage. “I can start a squeeze. When I try to let go, I still feel clenched several minutes later. I’m worried about pushing. Can we talk about how I can get help with release and what support I’ll have in labor?” You can describe what you remember without repeating a painful exercise.</p><p><a href=\"https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor\">Cleveland Clinic describes physical therapy for coordination and relaxation</a>. Ask your team to tailor any advice to pregnancy. For new pelvic pain in pregnancy, <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">seek urgent medical advice</a>. Get emergency help for severe or worsening pelvic pain, pain with movement or touch, or pelvic pain with faintness or heavy bleeding. <a href=\"https://www.cdc.gov/hearher/maternal-warning-signs/index.html\">Other urgent maternal warning signs</a> include leaking fluid or a change such as your baby moving less. Seek care immediately.</p>"
       },
       {
         "id": "different-assessments",
@@ -419,6 +433,14 @@
       {
         "title": "Urinary retention symptoms and causes – NIDDK",
         "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+      },
+      {
+        "title": "Exercise in pregnancy – NHS",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+      },
+      {
+        "title": "Urgent maternal warning signs – CDC",
+        "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
       }
     ],
     "related": [
@@ -430,8 +452,8 @@
     "keyword": "tight vs weak pelvic floor",
     "researchNote": "Researched 2026-10-24. Search intent: differentiating muscle tension and weakness without self-diagnosis. Overlap and assessment emphasized; no internal self-exam, forceful stretch or strengthening CTA for pain.",
     "datePublished": "2026-10-24",
-    "dateModified": "2026-12-23",
-    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. The new Does burning prove that my pelvic floor is tight section was checked against its linked clinical sources October 28, 2026. The Different assessments and a written interim plan section was checked against its linked sources on November 1, 2026. The Standing posture and limits of self-assessment section was checked against its linked sources on November 2, 2026. The If muscles are tight and weak, which part do you work on first? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. The Can symptoms tell me whether my pelvic floor is weak? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. The treatment-order section now provides a stalled-plan review table, checked against Royal Berkshire and NHS Fife. Sources checked November 24, 2026; no independent clinical review is claimed. Added a comparison of urinary symptoms and when to seek care. Sources for this addition checked December 23, 2026."
+    "dateModified": "2026-12-31",
+    "sourceCheckNote": "Original guidance sources were consulted October 24, 2026. The new Does burning prove that my pelvic floor is tight section was checked against its linked clinical sources October 28, 2026. The Different assessments and a written interim plan section was checked against its linked sources on November 1, 2026. The Standing posture and limits of self-assessment section was checked against its linked sources on November 2, 2026. The If muscles are tight and weak, which part do you work on first? section was checked on November 6, 2026. Its examples and appointment prompts are editorial resources. The Can symptoms tell me whether my pelvic floor is weak? section was checked against its linked clinical sources on November 9, 2026. Its appointment questions are editorial resources; no independent clinical review is claimed. The treatment-order section now provides a stalled-plan review table, checked against Royal Berkshire and NHS Fife. Sources checked November 24, 2026; no independent clinical review is claimed. Added a comparison of urinary symptoms and when to seek care. Sources for this addition checked December 23, 2026. The pregnancy example addresses a symptom that worsens with practice. Sources for this addition checked December 31, 2026."
   },
   {
     "slug": "pelvic-floor-exercises-menopause",
@@ -481,6 +503,11 @@
         "id": "beyond-exercises",
         "title": "Dryness and irritation need their own treatment discussion",
         "html": "<p>Moisturizers, lubricants and prescription treatments address different aspects of GSM. NICE recommends discussing vaginal estrogen for menopause-associated genitourinary symptoms and also describes non-hormonal options. Individual medical history matters; a history of breast cancer calls for a more specific discussion, sometimes with the cancer team. <a href=\"https://www.nice.org.uk/guidance/ng23/chapter/Recommendations#genitourinary-symptoms-associated-with-menopause\">Read NICE’s recommendations.</a></p><p>Pelvic floor squeezing is not a treatment for thinning or dryness of vaginal tissue. Ask which symptom each proposed treatment is intended to improve, how you will use it and when to review. You do not have to choose between discussing exercise and discussing tissue comfort; both can be part of the appointment.</p>"
+      },
+      {
+        "id": "other-options",
+        "title": "Can I get help for leaks if I’m having trouble tolerating estrogen?",
+        "html": "<p>Yes. Tell the prescriber which product you used, when you started it and what you noticed. Ask for advice about the treatment itself, especially if symptoms are severe. The <a href=\"https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/side-effects-of-hormone-replacement-therapy-hrt/\">NHS guidance on HRT side effects</a> explains when to contact your doctor. You can ask for a bladder assessment at the same time.</p><p>It helps to describe a recent leak without guessing what caused it.</p><table><thead><tr><th>What you noticed</th><th>What to ask</th></tr></thead><tbody><tr><td>“I leak when I sneeze, without feeling a need to go first.”</td><td>“Could you assess how my muscles contract and release? Would supervised training fit this pattern?”</td></tr><tr><td>“I get a sudden urge on the way home and leak before I reach the toilet.”</td><td>“What needs checking first? If this is urge incontinence, could someone guide me through bladder training?”</td></tr></tbody></table><p>If both happen, mention which one changes your day more. <a href=\"https://www.nhs.uk/conditions/urinary-incontinence/treatment/\">NHS guidance on non-surgical treatments</a> describes how bladder training and pelvic floor muscle training can be used together for mixed symptoms. Get prompt care for a <a href=\"#sudden-change\">sudden change in leakage</a>. Avoid increasing contractions when they hurt or you struggle to release.</p>"
       },
       {
         "id": "daily-plan",
@@ -555,6 +582,14 @@
       {
         "title": "Urinary tract infections – NHS",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "Non-surgical treatment for urinary incontinence – NHS",
+        "url": "https://www.nhs.uk/conditions/urinary-incontinence/treatment/"
+      },
+      {
+        "title": "Side effects of HRT – NHS",
+        "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/side-effects-of-hormone-replacement-therapy-hrt/"
       }
     ],
     "related": [
@@ -566,8 +601,8 @@
     "keyword": "pelvic floor exercises menopause",
     "researchNote": "Researched 2026-10-24. Search intent: menopause, leaks and exercises. Distinguishes muscle training from GSM treatment; no hormone prescription or universal training claim. NICE NG23 is distinct from reserved NG123/NG210 sources.",
     "datePublished": "2026-10-24",
-    "dateModified": "2026-12-26",
-    "sourceCheckNote": "Original sources were checked October 24, 2026. The section on asking for help with bladder leaks was checked against its linked NHS and NIDDK sources on November 10, 2026. The appointment wording is an editorial example; no independent clinical review is claimed. The example distinguishes urgency, leakage and emptying symptoms. Sources for this addition checked December 16, 2026. Sudden leakage, small voids and overlapping symptoms around menopause. Sources for this addition checked December 26, 2026."
+    "dateModified": "2026-12-31",
+    "sourceCheckNote": "Original sources were checked October 24, 2026. The section on asking for help with bladder leaks was checked against its linked NHS and NIDDK sources on November 10, 2026. The appointment wording is an editorial example; no independent clinical review is claimed. The example distinguishes urgency, leakage and emptying symptoms. Sources for this addition checked December 16, 2026. Sudden leakage, small voids and overlapping symptoms around menopause. Sources for this addition checked December 26, 2026. The examples distinguish a medication review from a bladder assessment. Sources for this addition checked December 31, 2026."
   },
   {
     "slug": "pelvic-floor-relaxation",
@@ -636,7 +671,7 @@
       {
         "id": "assessment",
         "title": "When breathing practice is not enough",
-        "html": "<p>Pelvic pain has many potential causes, and NHS Fife advises checking with a doctor to rule out other explanations. Physiotherapy may include relaxation teaching and other individualized approaches. <a href=\"https://www.nhsfife.org/services/all-services/patient-advice/overactive-pelvic-floor-muscles/\">Read its guidance on overactive pelvic floor muscles.</a></p><p>Book an assessment for persistent pain, painful sex or difficulty emptying. Seek emergency medical care now for severe or worsening pelvic pain, fainting, or heavy vaginal bleeding. Pelvic pain with fever, blood in urine or difficulty passing urine needs urgent medical advice. <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance explains warning signs.</a></p><p>This is a gentle educational practice, not a diagnosis or treatment promise. The right next step for painful symptoms is professional assessment, even if a few breaths temporarily make you feel more comfortable.</p><p>If you are pregnant, distinguish treatment for pain or tension from <a href=\"/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/#perineal-massage\">antenatal perineal massage for birth preparation</a>; ask your maternity team which advice applies.</p><p>If you want help but prefer to stay clothed, see <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/#without-internal-work\">how to agree on a treatment goal without internal work</a>.</p>"
+        "html": "<p>Pelvic pain has many potential causes, and NHS Fife advises checking with a doctor to rule out other explanations. Physiotherapy may include relaxation teaching and other individualized approaches. <a href=\"https://www.nhsfife.org/services/all-services/patient-advice/overactive-pelvic-floor-muscles/\">Read its guidance on overactive pelvic floor muscles.</a></p><p>Book an assessment for persistent pain, painful sex or difficulty emptying. Seek emergency medical care now for severe or worsening pelvic pain, fainting, or heavy vaginal bleeding. Pelvic pain with fever, blood in urine or difficulty passing urine needs urgent medical advice. <a href=\"https://www.nhs.uk/symptoms/pelvic-pain/\">NHS pelvic pain guidance explains warning signs.</a></p><p>This is a gentle educational practice, not a diagnosis or treatment promise. The right next step for painful symptoms is professional assessment, even if a few breaths temporarily make you feel more comfortable.</p><p>If you are pregnant, distinguish treatment for pain or tension from <a href=\"/pelvic_gym/articles/pelvic-floor-exercises-during-pregnancy/#perineal-massage\">antenatal perineal massage for birth preparation</a>; ask your maternity team which advice applies.</p><p>If you want help but prefer to stay clothed, see <a href=\"/pelvic_gym/articles/pelvic-floor-therapy-what-to-expect/#without-internal-work\">how to agree on a treatment goal without internal work</a>.</p><p>If you’re pregnant and squeezes leave you more tense, <a href=\"/pelvic_gym/articles/tight-vs-weak-pelvic-floor/#expecting\">describe the change to your maternity team</a> before continuing.</p>"
       },
       {
         "id": "less-tight-still-sore",

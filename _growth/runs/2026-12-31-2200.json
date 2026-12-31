@@ -1,0 +1,744 @@
+{
+  "run_id": "2026-12-31-2200",
+  "status": "deployment_pending",
+  "scheduled_for": "2026-12-31T22:00:00+04:00",
+  "started_at": "2026-12-31T18:06:13Z",
+  "timezone": "Asia/Dubai",
+  "actual_publication_date": "2026-12-31",
+  "scan": {
+    "watermark_before": "2026-11-09T18:00:45.494Z",
+    "complete": false,
+    "watermark_advanced": false,
+    "windows": [
+      "The Nov 9 watermark is unchanged. Reviewed dated questions after that cutoff, prioritizing Dec 31, then Dec 25–31.",
+      "Selected questions carry Dec 25–31 original blocks or a recent relative label with visible Dec 25–31 activity, using public web search as fallback. Questions are editorial paraphrases."
+    ],
+    "method": "Public web index and limited accessible direct pages. Selected results were indexed extracts. Ranked dated useful questions by visible score and reply activity within the same platform. Scores are indexed snapshots. Reply counts are lower bounds on visible entries, including follow-ups or moderation. Indexed score may change. No reply total inferred from a partial thread."
+  },
+  "access_limits": [
+    "Quora originals blocked by robots for both searches. Undated or irrelevant snippets excluded.",
+    "Direct originals accessible for the high boots, evening blush and postpartum HIIT questions. Other selected direct opens unavailable. Dated indexed question text used where identified.",
+    "US English Google search showed a traffic challenge on the first query. No further searches for either niche on that service. Stopped without requesting further results. No PAA, related searches or confirmed rising queries."
+  ],
+  "google_trends": {
+    "status": "rate_limited",
+    "http_status": 429,
+    "observed_at": "2026-12-31T18:07:44.679Z",
+    "explore_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=color%20analysis,pelvic%20floor&hl=en",
+    "seeds": [
+      "color analysis",
+      "pelvic floor"
+    ],
+    "seed_type": "search terms",
+    "country": [
+      "US"
+    ],
+    "window": "past 7 days",
+    "category": "All",
+    "search_type": "Web Search",
+    "comparison_window": null,
+    "query": null,
+    "growth": null,
+    "breakout": null,
+    "top_score": null,
+    "data_sufficiency": "unknown",
+    "unattempted_after_stop": [
+      "Top and Rising unavailable on first US load",
+      "Canada",
+      "30 days",
+      "seasonality"
+    ]
+  },
+  "google": {
+    "status": "automated_traffic_challenge",
+    "observed_at": "2026-12-31T18:07:57.442Z",
+    "url": "https://www.google.com/search?q=how+to+find+my+personal+style&hl=en&gl=us",
+    "people_also_ask": null,
+    "language": "en",
+    "country": "US"
+  },
+  "measurement": {
+    "status": "authentication_required",
+    "private_snapshot": "../seo-analytics/snapshots/2026-12-31-2200/snapshot.json",
+    "private_report": "../seo-analytics/snapshots/2026-12-31-2200/report.html",
+    "method": "Isolated persistent headless Playwright"
+  },
+  "source_checks": {
+    "storeP": {
+      "title": "Pelvic Gym on the App Store",
+      "url": "https://apps.apple.com/us/app/pelvic-gym-kegel-trainer/id6478076577",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "storeS": {
+      "title": "Stylist AI on the App Store",
+      "url": "https://apps.apple.com/us/app/stylist-ai-color-analysis/id6739435502",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "cool": {
+      "title": "True Summer – The Concept Wardrobe",
+      "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/true-summer-a-comprehensive-guide",
+      "checked": "2026-12-31",
+      "method": "Read as a seasonal styling convention."
+    },
+    "fda": {
+      "title": "Using cosmetics safely – FDA",
+      "url": "https://www.fda.gov/cosmetics/resources-consumers-cosmetics/using-cosmetics-safely",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "bright": {
+      "title": "Bright Winter – The Concept Wardrobe",
+      "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/bright-winter-a-comprehensive-guide",
+      "checked": "2026-12-31",
+      "method": "Read as a seasonal styling convention."
+    },
+    "winter": {
+      "title": "Staying safe in extreme cold – National Weather Service",
+      "url": "https://www.weather.gov/safety/cold-during",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "weather": {
+      "title": "Wind chill safety – National Weather Service",
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "gyn": {
+      "title": "Preparing for gynaecology surgery – UCLH",
+      "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/preparing-gynaecology-surgery-and-your-recovery",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "hys": {
+      "title": "Hysterectomy preparation and procedure – NHS",
+      "url": "https://www.nhs.uk/tests-and-treatments/hysterectomy/what-happens/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "heavy": {
+      "title": "Heavy periods – NHS",
+      "url": "https://www.nhs.uk/conditions/heavy-periods/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "recovery": {
+      "title": "Hysterectomy recovery – NHS",
+      "url": "https://www.nhs.uk/tests-and-treatments/hysterectomy/recovery/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "anaemia": {
+      "title": "Perioperative anaemia service – University Hospital Southampton",
+      "url": "https://www.uhs.nhs.uk/departments/perioperative-care/perioperative-anaemia-service",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "urgent": {
+      "title": "Shortness of breath – NHS",
+      "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "pain": {
+      "title": "Pelvic pain – NHS",
+      "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "hormones": {
+      "title": "Side effects of HRT – NHS",
+      "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/side-effects-of-hormone-replacement-therapy-hrt/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "leaks": {
+      "title": "Non-surgical treatment for urinary incontinence – NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-incontinence/treatment/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "scan": {
+      "title": "Endometriosis – Leeds Teaching Hospitals NHS",
+      "url": "https://www.leedsth.nhs.uk/patients/resources/endometriosis-2/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "period": {
+      "title": "Period pain – NHS",
+      "url": "https://www.nhs.uk/conditions/period-pain/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "tight": {
+      "title": "Hypertonic pelvic floor – Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "preg2": {
+      "title": "Exercise in pregnancy – NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "post": {
+      "title": "Keeping fit after birth – NHS",
+      "url": "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    },
+    "alerts": {
+      "title": "Urgent maternal warning signs – CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "checked": "2026-12-31",
+      "method": "Opened official source and checked the relevant passages."
+    }
+  },
+  "selected": [
+    {
+      "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yxcl3d/will_this_look_nice_for_nye_club_night_with_high/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:09:58Z",
+      "posted": "2026-12-30",
+      "publication_label": "yesterday",
+      "votes": 3871,
+      "comments": null,
+      "visible_reply_minimum": 68,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. Also checked question on accessible original.",
+      "question": "Can I wear tall boots with tailored shorts on a night out, and how do I pick a bag?",
+      "slug": "ankle-or-knee-high-boots-with-skirt",
+      "anchor": "shorts",
+      "reader_decision": "Decide if a short hem and high boots need any more accessories.",
+      "overlap": "Use the hem and boot-height comparison. A closely related short hem is an extension.",
+      "original_resource": "Three-stage boot, tights and bag check with black shorts and a light top.",
+      "app_role": "Compare a bag with the outfit neutral and an accent from the palette.",
+      "reason": "Largest clear question score. A party example adds specificity to the existing skirt guide.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/ankle-or-knee-high-boots-with-skirt/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yy4xrq/happy_nye_makeup_recommendations/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:09:58Z",
+      "posted": "2026-12-31",
+      "publication_label": "today",
+      "votes": 203,
+      "comments": null,
+      "visible_reply_minimum": 1,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. Also checked question on accessible original.",
+      "question": "If blush feels too strong but my face feels bare without it, would a cooler shade help?",
+      "slug": "choose-peach-rose-blush",
+      "anchor": "too-much",
+      "reader_decision": "Choose whether to change amount, placement or hue.",
+      "overlap": "Add a controlled wear comparison to the blush guide.",
+      "original_resource": "Three trials using one lipstick and measuring the difference between a lighter layer and a cooler rose.",
+      "app_role": "Use palette swatches to choose comparable warm and cool blush candidates.",
+      "reason": "High daily score with a specific question about layering color.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/choose-peach-rose-blush/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yxfc3g/cool_summer_but_make_it_alternative/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:08:41Z",
+      "posted": "2026-12-30",
+      "publication_label": "yesterday",
+      "votes": 165,
+      "comments": null,
+      "visible_reply_minimum": 6,
+      "last_visible_activity": "2026-12-30",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "Can I wear Cool Summer colors and keep my alternative style?",
+      "slug": "cool-summer-alternative-outfits",
+      "anchor": "looks",
+      "reader_decision": "Translate cool midtones into outfits built around existing black boots.",
+      "overlap": "New. The black wardrobe guide covers replacement neutrals. The season dissatisfaction guide uses a Spring accent. This builds a dark Cool Summer wardrobe from three distinct styles.",
+      "original_resource": "Three illustrated looks using layering, plum lace and a slate check, with a crossover outfit.",
+      "app_role": "Compare small samples to a seasonal palette, then pair one with an owned item.",
+      "reason": "Strong specific demand for wearable examples rather than more typing.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/cool-summer-alternative-outfits/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yxmqtj/nye_bar_hopping_outfit_which_one/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:09:58Z",
+      "posted": "2026-12-30",
+      "publication_label": "today",
+      "votes": 132,
+      "comments": null,
+      "visible_reply_minimum": 35,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "What can I wear to several casual bars in winter without looking overdressed?",
+      "slug": "winter-bar-hopping-outfit",
+      "anchor": "stops",
+      "reader_decision": "Plan an outfit for changing venues, queuing and carrying outerwear.",
+      "overlap": "New. Separate from buying for New Year’s Eve and daytime temperature changes. Includes what to remove at each venue and what to do without a coat check.",
+      "original_resource": "Follow the same outfit between stops and rehearse a hands-full exit.",
+      "app_role": "Connect a coat and a top with a bag color that works in both looks.",
+      "reason": "High visible score and several dozen replies tied to a concrete multiple-stop choice.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/winter-bar-hopping-outfit/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yxtvpb/winter_spring_autumn_help/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:08:41Z",
+      "posted": "2026-12-31",
+      "publication_label": "today",
+      "votes": 19,
+      "comments": null,
+      "visible_reply_minimum": 18,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "How can I make sense of an Autumn result followed by Bright Spring or Bright Winter?",
+      "slug": "bright-spring-or-bright-winter",
+      "anchor": "conflict",
+      "reader_decision": "Test softness first, then compare warmer and cooler bright options.",
+      "overlap": "Use existing Bright sister-season comparison for a third previous result.",
+      "original_resource": "One favorite sweater and two paired drape comparisons, plus a question for the analyst.",
+      "app_role": "Shortlist a clear warm and clear cool swatch to try with actual fabrics.",
+      "reason": "Most useful new conflict among seasonal typing questions. More engagement than generic Summer checks.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/stylist_ai/blog/bright-spring-or-bright-winter/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Perimenopause/comments/1yxrhyt/urinary_leakage_cant_tolerate_estrogen/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:10:00Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 8,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. No unambiguous dated submission score used. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "What bladder treatment options can I discuss if I have trouble tolerating estrogen?",
+      "slug": "pelvic-floor-exercises-menopause",
+      "anchor": "other-options",
+      "reader_decision": "Bring medication concerns and leakage patterns to the clinician as separate questions.",
+      "overlap": "Menopause guide covers broad symptoms. Add a focused non-drug consultation example.",
+      "original_resource": "Two different histories and the first question each suggests asking.",
+      "app_role": "Only support a supervised muscle routine when recommended.",
+      "reason": "Recent specific treatment decision with a lively discussion. Only reply scores were visible.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-menopause/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/hysterectomy/comments/1yxn3z5/question_about_agefitness_level_prior_to_surgery/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:10:02Z",
+      "posted": "2026-12-30",
+      "publication_label": "today",
+      "votes": 8,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-30",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "Does my fitness before a hysterectomy determine recovery if heavy periods make exercise difficult?",
+      "slug": "preparing-for-hysterectomy-fitness",
+      "anchor": "limits",
+      "reader_decision": "Prepare for surgery with an appropriate medical and activity discussion.",
+      "overlap": "New. The existing recovery guide concerns restarting after surgery. Preoperative health, anemia and practical preparation are distinct.",
+      "original_resource": "One-page visit preparation example with a change in walking tolerance and a handoff plan.",
+      "app_role": "Use timed cues only for an approved routine, separate from surgical preparation and postoperative clearance.",
+      "reason": "Clear recent question about a modifiable preparation decision. More specific than general recovery stories.",
+      "outcome": "new",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/preparing-for-hysterectomy-fitness/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/endometriosis/comments/1yxti8d/debilitating_period_cramps_but_no_endometriosis/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:10:02Z",
+      "posted": "2026-12-31",
+      "publication_label": "today",
+      "votes": 4,
+      "comments": null,
+      "visible_reply_minimum": 8,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "What if cramps stop me going to school or work but no endometriosis was found?",
+      "slug": "painful-periods-pelvic-floor",
+      "anchor": "normal-scan",
+      "reader_decision": "Check which test was performed and ask for a plan for disabling symptoms.",
+      "overlap": "Existing scan discussion needs a decision after a normal result.",
+      "original_resource": "A script to ask about the report, next investigation and safe follow-up.",
+      "app_role": "Separate symptom investigation from any later approved exercise routine.",
+      "reason": "Substantial current discussion and a common misunderstanding about scan limits.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/painful-periods-pelvic-floor/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/PelvicFloor/comments/1yxunbl/pregnant_with_weak_and_hypertonic_pelvic_floor/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:10:00Z",
+      "posted": "2026-12-31",
+      "publication_label": "today",
+      "votes": 4,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "If Kegels make tightness worse in pregnancy, what should I do about preparing for labor?",
+      "slug": "tight-vs-weak-pelvic-floor",
+      "anchor": "expecting",
+      "reader_decision": "Pause aggravating exercise and request individual maternity guidance.",
+      "overlap": "Expand tight versus weak guide on coordination. Link to the prenatal birth-plan guidance instead of duplicating it.",
+      "original_resource": "Describe the difference between symptoms during a squeeze and afterwards.",
+      "app_role": "Hold guided sessions until a clinician confirms an appropriate plan.",
+      "reason": "Direct current question about using an exercise despite worsening symptoms. A safety distinction outweighs generic testimonials.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/tight-vs-weak-pelvic-floor/"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/BabyBumpsandBeyondAu/comments/1yvcs0a/how_was_your_post_partum_journey_when_did_your/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:11:23Z",
+      "posted": "2026-12-28",
+      "publication_label": "3 days ago",
+      "votes": 3,
+      "comments": null,
+      "visible_reply_minimum": 11,
+      "last_visible_activity": "2026-12-29",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "I feel surprisingly well a few days after giving birth. How much can I do?",
+      "slug": "postpartum-pelvic-floor-recovery",
+      "anchor": "good-morning",
+      "reader_decision": "Separate an easy first task from readiness for strenuous activity.",
+      "overlap": "Early return belongs in the existing postpartum recovery guide.",
+      "original_resource": "An example of choosing a short walk or rest when planning a first errand and identifying reasons to call.",
+      "app_role": "Optional cues only for individually suitable practice, no return-to-sport assessment.",
+      "reason": "More visible replies than overlapping high-impact fitness questions in the week.",
+      "outcome": "update",
+      "article_url": "https://bestme.mobi/pelvic_gym/articles/postpartum-pelvic-floor-recovery/"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "question_url": "https://www.reddit.com/r/OUTFITS/comments/1yx4u4h/nye_house_party_going_out_help/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:09:58Z",
+      "posted": "2026-12-30",
+      "publication_label": "yesterday",
+      "votes": 84,
+      "comments": null,
+      "visible_reply_minimum": 13,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "What can I wear between a house party and going out?",
+      "reason": "The more detailed casual bar question has higher visible attention and serves the same multiple venue task.",
+      "outcome": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yxip1i/am_i_really_a_soft_summer/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:08:41Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": 7,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. No unambiguous dated submission score used. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "Is Soft Summer the right palette?",
+      "reason": "Soft and Cool Summer and Soft Autumn comparisons already cover the task. Avoid individual typing.",
+      "outcome": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/coloranalysis/comments/1yy1kk3/cant_tell_colour_temperatures_very_well_any_tips/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:08:41Z",
+      "posted": null,
+      "publication_label": "today",
+      "votes": null,
+      "comments": null,
+      "visible_reply_minimum": null,
+      "last_visible_activity": null,
+      "views": null,
+      "answers": null,
+      "app": "stylist_ai",
+      "evidence": "Indexed public question and visible dated entries. No unambiguous dated submission score used. No direct page evidence used.",
+      "question": "How can I see color temperature?",
+      "reason": "No confirmed engagement in the indexed snippet. Existing warmth comparisons, including today’s Autumn conflict, serve the core task.",
+      "outcome": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/FitPostpartumJourney/comments/1yvj53w/how_slowly_do_i_really_need_to_ease_back_into/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:11:23Z",
+      "posted": "2026-12-28",
+      "publication_label": "3 days ago",
+      "votes": 2,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-29",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. Also checked question on accessible original.",
+      "question": "How quickly may I return to hard workouts after birth?",
+      "reason": "Less visible attention than the early recovery question. Existing running guide covers gradual return.",
+      "outcome": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/Interstitialcystitis/comments/1yy3pr8/help_chronic_utilike_symptoms_negative_cultures/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:10:48Z",
+      "posted": "2026-12-31",
+      "publication_label": "today",
+      "votes": 1,
+      "comments": null,
+      "visible_reply_minimum": 5,
+      "last_visible_activity": "2026-12-31",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "Why do urinary symptoms persist with negative cultures?",
+      "reason": "Overlap with flare and UTI testing guide. A personal cause cannot be inferred.",
+      "outcome": "skip"
+    },
+    {
+      "question_url": "https://www.reddit.com/r/WomensHealth/comments/1yxamqh/having_to_pee_after_peeing_not_a_uti/",
+      "platform": "Reddit",
+      "observed_at": "2026-12-31T18:08:45Z",
+      "posted": "2026-12-30",
+      "publication_label": "yesterday",
+      "votes": 2,
+      "comments": null,
+      "visible_reply_minimum": 2,
+      "last_visible_activity": "2026-12-30",
+      "views": null,
+      "answers": null,
+      "app": "pelvic_gym",
+      "evidence": "Indexed public question and visible dated entries. Score from the dated submission block. Conservative lower bound on visible replies, including possible follow-ups and moderation. No direct page evidence used.",
+      "question": "What if I have the urge to urinate again right after using the toilet?",
+      "reason": "Existing urgency and emptying pages cover this situation and the need for review.",
+      "outcome": "skip"
+    }
+  ],
+  "shortfall": {
+    "stylist_ai": {
+      "target": 5,
+      "new": 2,
+      "updated": 3,
+      "unfilled": 0
+    },
+    "pelvic_gym": {
+      "target": 5,
+      "new": 1,
+      "updated": 4,
+      "unfilled": 0
+    }
+  },
+  "review_status": "No clinician review claimed. No draft diary published.",
+  "supporting_updated_urls": [
+    "https://bestme.mobi/stylist_ai/blog/choose-handbag-color/",
+    "https://bestme.mobi/stylist_ai/blog/first-makeup-color-combination/",
+    "https://bestme.mobi/stylist_ai/blog/soft-summer-or-cool-summer/",
+    "https://bestme.mobi/stylist_ai/blog/winter-outfits-same-coat/",
+    "https://bestme.mobi/stylist_ai/blog/is-professional-color-analysis-worth-it/",
+    "https://bestme.mobi/pelvic_gym/articles/mixed-urinary-incontinence-in-women/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-exercises-after-hysterectomy/",
+    "https://bestme.mobi/pelvic_gym/articles/pain-after-ovulation-until-period/",
+    "https://bestme.mobi/pelvic_gym/articles/pelvic-floor-relaxation/",
+    "https://bestme.mobi/pelvic_gym/articles/running-and-pelvic-floor/"
+  ],
+  "publication_summary": {
+    "new": 3,
+    "updated": 7,
+    "stylist_ai": 5,
+    "pelvic_gym": 5,
+    "stylist_ai_unfilled": 0,
+    "pelvic_gym_unfilled": 0,
+    "supporting_link_updates": 10
+  },
+  "capacity": {
+    "measurement": "Working files excluding Git/runtime/build caches; includes source and research files normally excluded by Jekyll, so this overestimates the static payload. Git object storage is measured separately.",
+    "working_file_bytes": 64680435,
+    "git_object_bytes": 118105088,
+    "published_site_limit_bytes": 1000000000,
+    "illustration_stop_threshold_bytes": 800000000,
+    "can_add_illustrations": true,
+    "remaining_to_site_limit_bytes": 935319565,
+    "reference": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  },
+  "validation": {
+    "checked_layouts": 20,
+    "protected_files_unchanged": 199,
+    "publication_dates_preserved": 192,
+    "journal_validators": "passed for 64 Pelvic Gym pages and 145 Stylist AI pages",
+    "other_checks": [
+      [
+        "python3",
+        "_pelvic_gym/tools/validate.py"
+      ],
+      [
+        "python3",
+        "_growth/validate.py"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "stylist_ai/blog/assets/analytics.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/site.js"
+      ],
+      [
+        "node",
+        "--check",
+        "pelvic_gym/assets/analytics.js"
+      ],
+      [
+        "node",
+        "_pelvic_gym/tools/test-analytics.cjs"
+      ],
+      [
+        "node",
+        "_stylist_ai/test-analytics.cjs"
+      ],
+      [
+        "python3",
+        "_stylist_ai/test-city-guides.py"
+      ],
+      [
+        "python3",
+        "_stylist_ai/audit-city-editorials.py"
+      ],
+      [
+        "git",
+        "diff",
+        "--check"
+      ]
+    ],
+    "incoming_links": {
+      "ankle-or-knee-high-boots-with-skirt": [
+        "choose-handbag-color"
+      ],
+      "choose-peach-rose-blush": [
+        "first-makeup-color-combination"
+      ],
+      "cool-summer-alternative-outfits": [
+        "soft-summer-or-cool-summer"
+      ],
+      "winter-bar-hopping-outfit": [
+        "winter-outfits-same-coat"
+      ],
+      "bright-spring-or-bright-winter": [
+        "is-professional-color-analysis-worth-it"
+      ],
+      "pelvic-floor-exercises-menopause": [
+        "mixed-urinary-incontinence-in-women"
+      ],
+      "preparing-for-hysterectomy-fitness": [
+        "pelvic-floor-exercises-after-hysterectomy"
+      ],
+      "painful-periods-pelvic-floor": [
+        "pain-after-ovulation-until-period"
+      ],
+      "tight-vs-weak-pelvic-floor": [
+        "pelvic-floor-relaxation"
+      ],
+      "postpartum-pelvic-floor-recovery": [
+        "running-and-pelvic-floor"
+      ]
+    },
+    "visual_review": "Desktop and mobile illustration layouts, all ten mobile sections, badges, Smart App Banner metadata, FAQ controls, topic hubs, Pelvic Gym search and filters, and private historical charts passed.",
+    "build": "57 Pelvic Gym and 138 Stylist AI article records, including separate city collection."
+  },
+  "illustrations": {
+    "new": 3,
+    "method": "built-in image_gen",
+    "production_assets": [
+      {
+        "path": "stylist_ai/blog/assets/illustrations/cool-summer-alternative-outfits-400.webp",
+        "bytes": 10004
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/cool-summer-alternative-outfits-800.webp",
+        "bytes": 27684
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/cool-summer-alternative-outfits.webp",
+        "bytes": 67214
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/winter-bar-hopping-outfit-400.webp",
+        "bytes": 23968
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/winter-bar-hopping-outfit-800.webp",
+        "bytes": 73480
+      },
+      {
+        "path": "stylist_ai/blog/assets/illustrations/winter-bar-hopping-outfit.webp",
+        "bytes": 162412
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/preparing-for-hysterectomy-fitness-400.webp",
+        "bytes": 29036
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/preparing-for-hysterectomy-fitness-800.webp",
+        "bytes": 96874
+      },
+      {
+        "path": "pelvic_gym/assets/illustrations/preparing-for-hysterectomy-fitness.webp",
+        "bytes": 222590
+      }
+    ],
+    "master_location": "Outside publishing repository",
+    "prompt_record": "_growth/illustration-prompts/2026-12-31.json"
+  },
+  "prepared_at": "2026-12-31T18:32:55.106568+00:00"
+}

@@ -5,7 +5,7 @@
   "description": "Compare Bright Spring and Bright Winter with clear warm and cool fabrics, a simple repeatable setup and two outfit trials before buying a new palette.",
   "category": "Color analysis",
   "datePublished": "2026-11-06",
-  "dateModified": "2026-11-06",
+  "dateModified": "2026-12-31",
   "sourcesChecked": "2026-11-06",
   "sortOrder": -1,
   "excerpt": "When vivid colors work but the season stays unclear, compare temperature without changing everything else.",
@@ -25,6 +25,11 @@
       "id": "short-session",
       "title": "Make one short comparison you can repeat",
       "html": "<ol><li>Use even light and the same camera position, background and hair arrangement.</li><li>Try the first fabric, then the second, then the first again.</li><li>Check that the unchanged wall and the repeated fabric still look alike.</li><li>Look in the mirror as well as at the photos. Write which combination you would actually wear.</li></ol><p><a href=\"https://www.adobe.com/creativecloud/photography/technique/white-balance.html\">White balance changes photographed color</a>, so a warmer-looking selfie is not independent evidence of warm coloring. If the scene shifts between frames, follow our <a href=\"/stylist_ai/blog/color-analysis-photo-lighting/\">photo setup checklist</a> before collecting more opinions.</p><p>For your note, describe something concrete: “I prefer the raspberry with this neckline” is useful. “This proves I am Winter forever” asks the comparison to establish much more than it can.</p>"
+    },
+    {
+      "id": "conflict",
+      "title": "What if one analysis said Autumn and another said Bright?",
+      "html": "<p>Put the Spring versus Winter choice on hold for a moment. You have two separate questions. Do you prefer a clearer color or an earthier version? And within the clearer group, do you like a warmer or cooler hue?</p><p>Start with a warm sweater you love. If it’s muted terracotta, find a clearer tomato red of roughly the same depth. Fold both to hide their necklines. Compare them in the same light, then reverse the order. If you keep choosing terracotta, take that result seriously. Check the same preference with moss and a clearer leaf green before changing your wardrobe.</p><p>If the clearer shades win, try the warm and cool pair above. <a href=\"https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/bright-winter-a-comprehensive-guide\">The Concept Wardrobe’s Bright Winter comparison</a> explains where the two Bright palettes overlap. It’s possible to like clear color in both directions.</p><p>Ask the analyst, “Could you show me the two fabrics where you saw the biggest difference between muted and clear? Which one would you use for a coat?” That gives you a shopping decision even if the two reports still disagree.</p>"
     },
     {
       "id": "features",
@@ -64,6 +69,10 @@
     {
       "title": "Adobe: White balance",
       "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+    },
+    {
+      "title": "Bright Winter – The Concept Wardrobe",
+      "url": "https://theconceptwardrobe.com/colour-analysis-comprehensive-guides/bright-winter-a-comprehensive-guide"
     }
   ],
   "related": [
@@ -80,5 +89,6 @@
     "width": 1200,
     "height": 800,
     "alt": "Warm clear coral, green and turquoise fabrics beside cooler raspberry, blue-green and cobalt fabrics, arranged as styling comparisons."
-  }
+  },
+  "sourceCheckNote": "Earlier sources checked 2026-11-06. The two-step sweater comparison is a styling example. Sources for this addition checked December 31, 2026."
 }
